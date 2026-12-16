@@ -1,0 +1,160 @@
+{
+  "id": 236,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "slay-the-spire-board-game-sleeve-guide",
+  "primaryKeyword": "slay the spire board game sleeve size",
+  "secondaryKeywords": [
+    "slay the spire board game sleeve size chart",
+    "slay the spire board game sleeve size guide",
+    "730 std + 110 mini",
+    "board game sleeves archival"
+  ],
+  "title": "Slay the Spire: The Board Game Sleeve Size & Replacement Guide",
+  "metaDescription": "Exact 63.5×88 mm and 44×68 mm counts—plus why opaque-backed standard sleeves are required for dual-sided card upgrades.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-10",
+  "publishedAt": "2027-06-10",
+  "updatedAt": "2027-06-10",
+  "wordCount": 1334,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "730 Std + 110 Mini",
+  "directAnswer": "The exact slay the spire board game sleeve size covers 840 cards: 730 Standard cards (63.5 × 88 mm / 2.5\" × 3.5\") and 110 Mini Euro cards (45 × 68 mm / 1.77\" × 2.68\"). Buy 8 boxes of Dragon Shield Dual Matte for opaque, flip-safe player decks and 1 pack of Sleeve Kings Mini Euro 45x68mm (110 count) for relics and potions.",
+  "keyTakeaways": [
+    "Total card count is 730 Std + 110 Mini (840 cards), spanning 63.5 × 88 mm Standard TCG and 45 × 68 mm Mini Euro formats.",
+    "Double-sided upgrade cards demand opaque black-lined backs like Dragon Shield Dual Matte to prevent marked-card bleed inside your draw pile.",
+    "One pack of Sleeve Kings Mini Euro 45x68mm holds 110 sleeves, giving exact 1:1 coverage for relics, boss relics, and potions.",
+    "Press air from fresh 120-micron sleeves overnight so stacked player decks sit flush inside the factory plastic tray."
+  ],
+  "comparisonTable": {
+    "caption": "Slay the Spire: The Board Game Sleeve Size Chart & Pack Math (730 Std + 110 Mini)",
+    "headers": [
+      "Deck / Component Pool",
+      "Card Dimensions",
+      "Card Count",
+      "Recommended Sleeve & Gauge",
+      "Pack Math & Stack Impact"
+    ],
+    "rows": [
+      [
+        "Active Player Decks (4 Classes, Colorless, Curses, Statuses)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "~450 cards",
+        "Dragon Shield Dual Matte (120 µm / 4.7 mil)",
+        "5 boxes (500 sleeves); +0.24 mm/card"
+      ],
+      [
+        "Encounter, Event, Boss & Reference Decks",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "~280 cards",
+        "Dragon Shield Dual Matte or 60 µm Clear",
+        "3 boxes (8 total); +0.12 to +0.24 mm/card"
+      ],
+      [
+        "Full Standard Card Pool (Complete Replacement)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "730 cards",
+        "Dragon Shield Dual Matte (66 × 91 mm outer)",
+        "8 boxes (800 sleeves, 70 spares); +175.2 mm total"
+      ],
+      [
+        "Relics, Boss Relics, Potions & Neow's Blessings",
+        "45 × 68 mm (1.77\" × 2.68\")",
+        "110 cards",
+        "Sleeve Kings Mini Euro 45x68mm (60 µm / 2.4 mil)",
+        "1 pack (110 count, exact fit); +13.2 mm total"
+      ],
+      [
+        "Total Core Box Archival Plan",
+        "2 Formats (Std + Mini)",
+        "840 cards",
+        "Acid-Free, PVC-Free Polypropylene",
+        "8 Std boxes + 1 Mini pack (910 total sleeves)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "730 Standard (63.5 × 88 mm): Ironclad, Silent, Defect, and Watcher pools, plus Colorless, Curses, Statuses, Events, Encounters, Bosses, and Summons.",
+        "110 Mini Euro (45 × 68 mm): Relics, Boss Relics, Potions, and Neow's Blessings kept in tabletop supply stacks."
+      ],
+      "heading": "Slay the Spire Board Game Sleeve Size Chart & Card Breakdown",
+      "id": "slay-the-spire-card-size-breakdown",
+      "paragraphs": [
+        "Any accurate slay the spire board game sleeve size guide starts with the core box's two-format split: 730 Std + 110 Mini, totaling 840 cards. Combat, reward, enemy, and event cards follow the standard American/TCG footprint at 63.5 × 88 mm (2.5\" × 3.5\"), fitting outer sleeves labeled 66 × 91 mm. Compact utility components measure 45 × 68 mm (1.77\" × 2.68\"), the Mini Euro standard.",
+        "While the retail box includes starter art sleeves for player decks, repeated multi-act campaigns often split laminated corners and peel outer artwork. Upgrading to archival polypropylene keeps shuffle tension consistent and prevents edge wear from telegraphing your next draw."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avoid giving each character a separate sleeve color unless you sleeve Curses, Statuses, and Colorless cards in matching backs. Those neutral cards shuffle straight into your draw pile mid-combat—mismatched sleeves immediately mark your deck.",
+        "title": "Collector Pro-Tip: Match Your Curses, Statuses & Colorless Cards"
+      },
+      "heading": "Why Double-Sided Upgrade Cards Require True Opaque Backs",
+      "id": "why-opaque-sleeves-matter-for-upgrades",
+      "paragraphs": [
+        "Slay the Spire: The Board Game prints upgraded '+' abilities directly on the reverse face of every player Attack, Skill, and Power. When you Smith at a Rest Site or trigger an in-combat upgrade, you pull the card out, flip it, and reinsert it into the same sleeve. Because upgraded and base cards mingle face-down in your draw pile, clear or lightly frosted sleeves expose border differences and spoil hidden draws.",
+        "Dragon Shield Dual Matte solves this mechanical requirement with a textured matte exterior bonded to a solid black interior lining. At 120 microns (4.7 mil), that black core blocks 100% of light bleed while giving double-sided cards crisp tactile snap during riffle or mash shuffles."
+      ]
+    },
+    {
+      "bullets": [
+        "Full 840-Card Replacement: 8 boxes of Dragon Shield Dual Matte (800 sleeves, 70 spares) + 1 pack of Sleeve Kings Mini Euro 45x68mm (110 sleeves).",
+        "Player-Pool Upgrade Only: 5 boxes of Dragon Shield Dual Matte (500 sleeves for ~450 player, Colorless, Curse, and Status cards) + 1 pack of Sleeve Kings Mini Euro 45x68mm.",
+        "Spare Insurance: Add a second Mini Euro pack if your group plays weekly and wants instant replacements for bent relic corners."
+      ],
+      "heading": "Pack Math: Full 840-Card Replacement vs. High-Wear Only",
+      "id": "pack-math-and-budget-strategies",
+      "paragraphs": [
+        "When reading a slay the spire board game sleeve size chart, your pack math depends on whether you want uniform protection across all 840 cards or targeted sleeves for high-wear decks. Dragon Shield Dual Matte ships in 100-count boxes, while Sleeve Kings Mini Euro 45x68mm packs hold 110 sleeves—matching the 110 mini cards with zero leftover waste.",
+        "To keep Act trays lighter, consider a hybrid setup. Because Encounters, Events, and Bosses never mix with player upgrades, thinner 60-micron clear sleeves protect their corners without crowding the Act wells."
+      ]
+    },
+    {
+      "bullets": [
+        "Burp New Stacks: Press freshly sleeved 100-card piles under heavy hardcover books for 12–24 hours before loading the tray to prevent lid lift.",
+        "Inspect Seam Stress: Check bottom corners after 15 hours of play; side mash-shuffling prevents corner splits.",
+        "Store Flat & Dry: Keep the box away from direct heat so thick matte sleeves do not warp against tray dividers."
+      ],
+      "heading": "Box Insert Fit, Stack Height & Board Game Sleeves Archival Care",
+      "id": "box-insert-fit-and-archival-care",
+      "paragraphs": [
+        "Thick sleeves change vertical deck volume quickly. Unsleeved 310 gsm cardstock measures roughly 0.31 mm per card, putting a 100-card stack near 31 mm tall. Adding 120-micron Dragon Shield Dual Matte adds 0.24 mm across two plastic walls per card, expanding that 100-card pile to 55 mm—an extra 175.2 mm of plastic across all 730 standard cards. By contrast, 60-micron Sleeve Kings Mini Euro 45x68mm sleeves add just 0.12 mm per card (+13.2 mm total).",
+        "Contention Games molded the factory tray around sleeved player decks, so character wells hold Dragon Shield Dual Matte cleanly once trapped air is compressed. Reliable board game sleeves archival care also demands 100% acid-free, PVC-free polypropylene so long-term storage never clouds sleeve faces or lifts card ink."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "The core box contains 840 total cards split into 730 Standard TCG cards (63.5 × 88 mm) and 110 Mini Euro cards (45 × 68 mm). To sleeve every card in the game, buy 8 boxes of 100-count Standard sleeves such as Dragon Shield Dual Matte (giving you 70 spare sleeves) and 1 pack of 110-count Sleeve Kings Mini Euro 45x68mm for exact 1:1 coverage of relics and potions.",
+      "question": "How many sleeves do I need for Slay the Spire: The Board Game?"
+    },
+    {
+      "answer": "Yes, every player-accessible deck card requires an opaque back. Player cards are double-sided, printing the base ability on the front and the upgraded '+' version on the back. Because you flip cards inside their sleeves and shuffle them back into your draw pile, clear or semi-translucent sleeves leak border contrast and spoil upcoming draws. Dragon Shield Dual Matte uses a black inner layer for 100% opacity.",
+      "question": "Do I need opaque sleeves for Slay the Spire: The Board Game?"
+    },
+    {
+      "answer": "Yes, the factory insert accommodates Dragon Shield Dual Matte sleeves once fresh air pockets are pressed out. Each 120-micron sleeve adds 0.24 mm per card, which initially causes new decks to puff up inside the character wells. Compressing sleeved piles under heavy books overnight flattens trapped air so decks sit flush, while 60-micron Sleeve Kings Mini Euro 45x68mm sleeves fit the relic and potion slots immediately.",
+      "question": "Will Dragon Shield Dual Matte sleeves fit in the Slay the Spire box insert?"
+    },
+    {
+      "answer": "Only if you keep spare matching sleeves or sleeve shared pools in the same color. During an Act run, Colorless cards, Curses, and Status cards (such as Burn, Dazed, and Wound) shuffle directly into your character's draw pile. If your Ironclad cards sit in red sleeves while Statuses sit in black sleeves, you will immediately spot upcoming dead draws before drawing your hand.",
+      "question": "Can I use different sleeve colors for each character class?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "dune-imperium-uprising-sleeve-size-guide",
+    "everdell-card-sleeve-size-and-expansions",
+    "paladin-vs-sleeve-kings-board-game-sleeves",
+    "brass-birmingham-card-sleeve-size-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "Sleeve Kings Mini Euro 45x68mm"
+  ]
+}

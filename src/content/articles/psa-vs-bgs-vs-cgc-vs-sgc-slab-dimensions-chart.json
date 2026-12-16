@@ -1,0 +1,176 @@
+{
+  "id": 77,
+  "type": "informational",
+  "cluster": "toploaders-grading-protection",
+  "slug": "psa-vs-bgs-vs-cgc-vs-sgc-slab-dimensions-chart",
+  "primaryKeyword": "psa bgs cgc sgc slab dimensions",
+  "secondaryKeywords": [
+    "psa bgs cgc sgc slab dimensions chart",
+    "psa bgs cgc sgc slab dimensions guide",
+    "4-grader slab specs",
+    "toploaders grading protection archival"
+  ],
+  "title": "PSA vs. BGS vs. CGC vs. SGC Graded Slab Dimensions Chart",
+  "metaDescription": "Exact millimeter width, height, and thickness of all four major grading slabs so you buy exact-fit slab sleeves, bumpers, and display cases.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "wordCount": 1441,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "4-Grader Slab Specs",
+  "directAnswer": "Standard PSA, BGS, CGC, and SGC slabs differ significantly in footprint and depth. PSA measures 80.5 × 135.4 × 6.2 mm, CGC measures 81.5 × 134.8 × 6.5 mm, BGS measures 84.3 × 131.6 × 8.1 mm, and SGC measures 85.7 × 136.5 × 7.6 mm. These 4-grader slab specs govern sleeve girth, GradedGuard bumper fit, and hard-case row capacity.",
+  "keyTakeaways": [
+    "PSA (6.2 mm) and CGC (6.5 mm) have the slimmest profiles, fitting 39–40 bare slabs per 10-inch storage row.",
+    "BGS (8.1 mm deep) and SGC (85.7 mm wide) require 20–24% more linear case depth and wider foam slots than PSA holders.",
+    "Ultra PRO Graded Card Sleeves (3-3/8\" × 5-7/16\") fit PSA and CGC cleanly, but split side seams on wider BGS and SGC slabs.",
+    "GradedGuard Slab Bumpers add ~5.0 mm to width/height and ~2.4 mm to depth, trimming case row capacity by roughly 25%."
+  ],
+  "comparisonTable": {
+    "caption": "PSA vs. BGS vs. CGC vs. SGC Slab Dimensions Chart (Standard Card Thickness)",
+    "headers": [
+      "Grader / Setup",
+      "Width (mm / in)",
+      "Height (mm / in)",
+      "Depth (mm / in)",
+      "Min Flat Sleeve Width",
+      "Bare Slabs / 10\" Row"
+    ],
+    "rows": [
+      [
+        "PSA (Standard)",
+        "80.5 mm (3.17\")",
+        "135.4 mm (5.33\")",
+        "6.2 mm (0.24\")",
+        "86.7 mm (3.41\")",
+        "40 slabs"
+      ],
+      [
+        "CGC (Standard)",
+        "81.5 mm (3.21\")",
+        "134.8 mm (5.31\")",
+        "6.5 mm (0.26\")",
+        "88.0 mm (3.46\")",
+        "39 slabs"
+      ],
+      [
+        "SGC (Standard)",
+        "85.7 mm (3.37\")",
+        "136.5 mm (5.37\")",
+        "7.6 mm (0.30\")",
+        "93.3 mm (3.67\")",
+        "33 slabs"
+      ],
+      [
+        "BGS (Standard)",
+        "84.3 mm (3.32\")",
+        "131.6 mm (5.18\")",
+        "8.1 mm (0.32\")",
+        "92.4 mm (3.64\")",
+        "31 slabs"
+      ],
+      [
+        "PSA + GradedGuard",
+        "85.5 mm (3.37\")",
+        "140.4 mm (5.53\")",
+        "8.6 mm (0.34\")",
+        "Oversized (95+ mm)",
+        "29 slabs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "PSA Standard: 80.5 × 135.4 × 6.2 mm; stepped perimeter ridge prevents lateral slide when stacked.",
+        "CGC Standard: 81.5 × 134.8 × 6.5 mm; crystal-clear polymer frame with tight front-to-back nesting.",
+        "BGS Standard: 84.3 × 131.6 × 8.1 mm; shortest height, thickest wall profile, and sealed inner Mylar sleeve.",
+        "SGC Standard: 85.7 × 136.5 × 7.6 mm; widest 'tuxedo' insert footprint, requiring wide box channels."
+      ],
+      "heading": "4-Grader Slab Specs: Exact Footprint and Construction Differences",
+      "id": "psa-bgs-cgc-sgc-slab-dimensions-breakdown",
+      "paragraphs": [
+        "Evaluating psa bgs cgc sgc slab dimensions begins with how each company engineers its ultrasonic shell. Although a standard trading card inside measures 63.5 × 88.9 mm (2.5 × 3.5 inches), outer slab dimensions diverge by over 5 mm in width and nearly 2 mm in thickness. Those millimeter gaps determine whether a holder drops smoothly into a foam slot or binds against rigid dividers.",
+        "PSA and CGC use slim perimeter frames with interlocking stacking lips, keeping depth under 6.6 mm. Beckett (BGS) encloses cards inside a protective inner polypropylene sleeve before welding a heavy 8.1 mm acrylic shell—making BGS the thickest standard holder. SGC uses a rigid black foam-style insert that pushes its outer shell to 85.7 × 136.5 mm, the widest and tallest footprint across all four graders."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Use standard Ultra PRO Graded Card Sleeves (3-3/8\" wide) for PSA and CGC slabs, then step up to BGS/SGC-cut graded bags (3-5/8\" to 3-3/4\" wide) for Beckett and SGC holders. Forcing tight seams over sharp corners causes tears and scuffs acrylic faces during box pulls.",
+        "title": "Pro Tip: Match Sleeve Girth to Slab Width + Depth"
+      },
+      "heading": "Sleeve Girth Math: Fitting Ultra PRO Graded Card Sleeves",
+      "id": "sleeve-girth-math-and-graded-bag-fit",
+      "paragraphs": [
+        "Choosing protective outer bags requires checking perimeter girth rather than face width alone. To find the minimum flat sleeve width a slab needs, add holder width plus holder depth (W + D). A PSA slab requires 86.7 mm (80.5 + 6.2 mm) and a CGC slab requires 88.0 mm (81.5 + 6.5 mm). Standard Ultra PRO Graded Card Sleeves measure 3-3/8\" × 5-7/16\" (85.7 × 138 mm) with a resealable lip, flexing cleanly over both PSA and CGC cases.",
+        "BGS and SGC holders exceed standard sleeve tolerances. Adding width plus depth yields 92.4 mm for BGS and 93.3 mm for SGC—more than 6.5 mm wider than a standard graded sleeve's flat seam. Sliding a BGS or SGC slab into a PSA-sized bag strains the heat-welded edges, splits side seams, and leaves too little flap overlap for a secure seal."
+      ]
+    },
+    {
+      "bullets": [
+        "PSA GradedGuard: Molded for 80.5 × 135.4 mm PSA cases; increases total thickness from 6.2 mm to ~8.6 mm.",
+        "CGC, BGS, and SGC Bumpers: Cut individually for each company's corner bevel and wall depth.",
+        "Display & Binder Clearances: Confirm 9+ mm slot thickness before buying acrylic stands or zippered slab pages."
+      ],
+      "heading": "GradedGuard Slab Bumpers and Cross-Brand Clearances",
+      "id": "gradedguard-slab-bumpers-and-fit-tolerances",
+      "paragraphs": [
+        "TPU edge protectors like GradedGuard Slab Bumpers absorb drop impacts and lift acrylic faces off table surfaces, but they are never cross-compatible across graders. Even a 1.0 mm width change or slight corner-bevel difference prevents secure seating. A PSA bumper bows outward or slips off a CGC slab, and it cannot stretch around wider SGC or thicker BGS frames.",
+        "Always consult a psa bgs cgc sgc slab dimensions chart before ordering display stands or zippered slab binders for bumpered cards. Installing GradedGuard Slab Bumpers adds roughly 5.0 mm to overall width and height and 2.4 mm to depth. That pushes a PSA slab to 85.5 × 140.4 × 8.6 mm—occupying slightly more row thickness than a bare BGS holder."
+      ]
+    },
+    {
+      "bullets": [
+        "Single-Row Vault Boxes: Look for ≥88 mm internal channel width when storing sleeved SGC slabs.",
+        "Two-Row Graded Shoeboxes: Plan for ~60–64 BGS slabs versus ~76–80 PSA slabs per box.",
+        "Thick Patch & Booklet Slabs: Budget 9.5–11.0 mm of linear row depth per memorabilia holder."
+      ],
+      "heading": "Storage Box Channels, Foam Inserts, and Row Capacity Math",
+      "id": "storage-box-channels-and-pack-math",
+      "paragraphs": [
+        "Mixed-grader collections expose case tolerances immediately. Most hard-shell Pelican-style slab cases cut EVA foam channels between 83 and 84 mm wide. PSA (80.5 mm) and CGC (81.5 mm) drop in cleanly, whereas BGS (84.3 mm) compresses foam dividers and SGC (85.7 mm) either bows walls or refuses to sit flush without custom trimming.",
+        "Linear depth math dictates exact storage counts per 10-inch (254 mm) case row. Dividing 254 mm by slab depth yields 40 bare PSA slabs or 39 CGC slabs per row, compared to just 33 SGC slabs and 31 BGS slabs. Adding Ultra PRO Graded Card Sleeves trims row capacity by 1–2 slabs from folded flap thickness, while GradedGuard bumpers drop a 10-inch PSA row to 29 slabs."
+      ]
+    },
+    {
+      "heading": "Toploaders, Grading Protection, and Archival Storage Habits",
+      "id": "archival-toploaders-and-slab-preservation",
+      "paragraphs": [
+        "A complete toploaders grading protection archival workflow covers raw card prep as well as encapsulated storage. Before submitting cards to any of the four graders, stage raw singles in acid-free penny sleeves paired with semi-rigid holders or properly gauged toploaders (35pt for standard stock, 55pt–180pt for chrome and relics). Once graded, keep every slab inside a polypropylene sleeve so box-pull friction scuffs replaceable plastic rather than permanent acrylic.",
+        "Stable storage conditions safeguard both the outer shell and the card inside. Keep graded storage vaults at 35–45% relative humidity and away from direct UV light, which yellows older polymer holders and fades autographs. Humidity control is particularly important for BGS slabs, where rapid temperature shifts can create faint Newton-ring condensation patterns against the inner Mylar sleeve."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Standard Ultra PRO Graded Card Sleeves (3-3/8\" × 5-7/16\") fit PSA and CGC holders cleanly because both require under 88 mm of flat sleeve width. They do not fit BGS or SGC slabs safely. BGS (92.4 mm girth width) and SGC (93.3 mm girth width) stretch the polypropylene side seams past their weld limit, causing seam splits and exposed flap corners. Use oversized BGS/SGC-cut bags for those two graders.",
+      "question": "Do Ultra PRO Graded Card Sleeves fit PSA, BGS, CGC, and SGC slabs?"
+    },
+    {
+      "answer": "No. GradedGuard Slab Bumpers are precision-molded for each grader's exact width, depth, and corner radius. A PSA bumper will not seat flush on a CGC slab—despite only a 1.0 mm width difference—and cannot stretch over thicker BGS (8.1 mm) or wider SGC (85.7 mm) holders. Always match the grader label on the bumper packaging before ordering for mixed-brand slab collections.",
+      "question": "Are GradedGuard Slab Bumpers interchangeable across PSA, BGS, CGC, and SGC slabs?"
+    },
+    {
+      "answer": "A standard 10-inch (254 mm) storage channel holds 40 bare PSA slabs (6.2 mm deep) or 39 bare CGC slabs (6.5 mm deep). Because BGS holders measure 8.1 mm thick, the same 10-inch row holds only 31 bare BGS slabs—a 22.5% drop in capacity. Wrapping PSA slabs in GradedGuard Slab Bumpers (~8.6 mm thick) similarly reduces a 10-inch row to roughly 29 slabs.",
+      "question": "How many PSA vs. BGS slabs fit in a standard 10-inch storage box row?"
+    },
+    {
+      "answer": "Yes. Standard 4-grader slab specs apply only to base paper, foil, and 35pt–55pt chrome issues. Thick relic, jersey patch, and booklet cards require deep-cavity holders. PSA thick holders maintain the 80.5 × 135.4 mm face while expanding from 6.2 mm to 9.5–10.5 mm in depth. BGS and SGC thick slabs similarly gain 2–4 mm in thickness, reducing row capacity and requiring oversized sleeves.",
+      "question": "Do thick patch or memorabilia cards change standard graded slab dimensions?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-semi-rigid-card-holders-for-psa-grading",
+    "best-graded-card-slab-sleeves-and-bumpers",
+    "should-you-put-a-penny-sleeve-inside-a-toploader",
+    "magnetic-one-touch-vs-toploader-protection-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Graded Card Sleeves",
+    "GradedGuard Slab Bumpers"
+  ]
+}

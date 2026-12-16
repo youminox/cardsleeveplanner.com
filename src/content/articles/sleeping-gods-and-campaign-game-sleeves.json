@@ -1,0 +1,181 @@
+{
+  "id": 283,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "sleeping-gods-and-campaign-game-sleeves",
+  "primaryKeyword": "sleeping gods card sleeve size",
+  "secondaryKeywords": [
+    "sleeping gods card sleeve size chart",
+    "sleeping gods card sleeve size guide",
+    "campaign bulk math",
+    "board game sleeves archival"
+  ],
+  "title": "Sleeping Gods & Tainted Grail Campaign Card Sleeve Guide",
+  "metaDescription": "Dual-size pack math for 400+ card Sleeping Gods and 625+ card Tainted Grail campaigns using 60μm Sleeve Kings.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-27",
+  "publishedAt": "2027-07-27",
+  "updatedAt": "2027-07-27",
+  "wordCount": 1432,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Campaign Bulk Math",
+  "directAnswer": "The primary sleeping gods card sleeve size requirements are 63.5 × 88 mm (2.5\" × 3.46\" Standard) for Adventure, Event, and Enemy decks and 45 × 68 mm (1.77\" × 2.68\" Mini Euro) for Ability, Market, and Quest cards. For massive campaign boxes like Sleeping Gods and Tainted Grail, 60-micron archival polypropylene sleeves in 110-count packs prevent tray overflow.",
+  "keyTakeaways": [
+    "Core Sleeping Gods requires roughly 295 Standard (63.5 × 88 mm) sleeves and 235 Mini Euro (45 × 68 mm) sleeves; adding Tides of Ruin and Dungeons crosses 700 total cards.",
+    "Tainted Grail: The Fall of Avalon scales from ~895 cards in the core box to over 1,700 cards with stretch-goal campaigns across Standard, Mini Euro, and 80 × 120 mm Location footprints.",
+    "Selecting 60-micron archival polypropylene over 100-micron heavy sleeves saves 14.4 mm of stack height per 180 cards, keeping stock campaign save trays usable.",
+    "110-count packs like Sleeve Kings Standard 63.5x88mm and Sleeve Kings Mini Euro 45x68mm eliminate frustrating 5-to-15-card shortages common with standard 100-count packs."
+  ],
+  "comparisonTable": {
+    "caption": "Sleeping Gods & Tainted Grail Campaign Card Sleeve Size Chart & Bulk Pack Math",
+    "headers": [
+      "Campaign Box / Deck Segment",
+      "Metric Size (mm)",
+      "Imperial Size (in)",
+      "Approx. Card Count",
+      "110-Count Pack Math",
+      "Insert Fit & Shuffle Priority"
+    ],
+    "rows": [
+      [
+        "Sleeping Gods Core (Adventure, Event, Enemy)",
+        "63.5 × 88 mm",
+        "2.50\" × 3.46\"",
+        "~295 cards",
+        "3 packs (330 sleeves)",
+        "High (Events/Enemies); tight divider channel"
+      ],
+      [
+        "Sleeping Gods Core (Ability, Market, Quest)",
+        "45 × 68 mm",
+        "1.77\" × 2.68\"",
+        "~235 cards",
+        "3 packs (330 sleeves)",
+        "High (Market/Ability); fits tucked crew slots"
+      ],
+      [
+        "Sleeping Gods: Tides of Ruin + Dungeons",
+        "63.5 × 88 mm & 45 × 68 mm",
+        "Mixed Std / Mini",
+        "~190 cards",
+        "+1 Std & +1 Mini pack",
+        "Integrates directly into core dividers"
+      ],
+      [
+        "Tainted Grail Core (Combat, Diplomacy, Events)",
+        "63.5 × 88 mm",
+        "2.50\" × 3.46\"",
+        "~600 cards",
+        "6 packs (660 sleeves)",
+        "Critical; 60 µm required for save tray wells"
+      ],
+      [
+        "Tainted Grail Core (Items, Secrets, Traits)",
+        "45 × 68 mm",
+        "1.77\" × 2.68\"",
+        "~190 cards",
+        "2 packs (220 sleeves)",
+        "High; constant handling in save trays"
+      ],
+      [
+        "Tainted Grail Core (Location Map Grid)",
+        "80 × 120 mm",
+        "3.15\" × 4.72\"",
+        "~105 cards",
+        "1–2 oversized packs",
+        "Low (static map grid; optional protection)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Sleeping Gods Card Sleeve Size Guide & Core Breakdown",
+      "id": "sleeping-gods-card-sleeve-size-breakdown",
+      "paragraphs": [
+        "Any practical sleeping gods card sleeve size guide starts by separating the box into its two primary card footprints: Standard Card Game (63.5 × 88 mm) and Mini European (45 × 68 mm). In the core retail edition, roughly 295 standard-sized cards cover the 180 numbered Adventure cards, 54 Event cards, and 58 Enemy cards, while roughly 235 mini cards cover the Ability, Market, and Quest decks.",
+        "Table wear hits those decks unevenly. Market and Event decks get shuffled repeatedly across a 15-hour campaign, and Ability cards are tucked beneath crew boards and handled constantly, making Sleeve Kings Mini Euro 45x68mm and Standard 63.5 × 88 mm sleeves vital for preventing whitened borders. Notably, Sleeping Gods: Distant Skies shares these same two primary footprints, letting leftover packs carry seamlessly between campaigns."
+      ]
+    },
+    {
+      "bullets": [
+        "Tainted Grail Core Standard (63.5 × 88 mm): ~600 Combat, Diplomacy, Event, and Encounter cards requiring 6 packs of Sleeve Kings Standard 63.5x88mm (660 sleeves).",
+        "Tainted Grail Core Mini Euro (45 × 68 mm): ~190 Item, Secret, and Trait cards requiring 2 packs of Sleeve Kings Mini Euro 45x68mm (220 sleeves).",
+        "Stretch-Goal Campaigns (Age of Legends & The Last Knight): Adds roughly 600+ Standard and 160+ Mini Euro cards, doubling your pack order if sleeving everything simultaneously."
+      ],
+      "callout": {
+        "body": "Tainted Grail's 80 × 120 mm Location cards sit flat on the table as an interconnected world map and are never shuffled. Skipping sleeves on Location cards—or sleeving only your active chapter's zone—saves over $15 and keeps the oversized plastic map tray sitting flush inside the box.",
+        "title": "Pro Tip: Leave Static Map Grids Unsleeved When Space Is Tight"
+      },
+      "heading": "Tainted Grail Sleeve Sizing Across Core & Expansions",
+      "id": "tainted-grail-sizing-and-stretch-goal-scale",
+      "paragraphs": [
+        "Where Sleeping Gods peaks around 720 cards with expansions, Awaken Realms' Tainted Grail: The Fall of Avalon pushes card counts dramatically higher. The core box alone approaches 900 cards, and adding stretch-goal campaigns drives totals past 1,700 cards across three distinct dimensions.",
+        "Combat and Diplomacy decks take relentless shuffle wear during every character turn, demanding durable 63.5 × 88 mm protection from session one. Meanwhile, smaller Item and Secret cards sit packed inside tight save-state trays between sessions, where finger oils and tight plastic dividers quickly fray raw cardstock edges."
+      ]
+    },
+    {
+      "bullets": [
+        "Divide your target deck count by 105 instead of 110 to guarantee a 4–5% spare-sleeve buffer for promo cards and split seams.",
+        "Standardize on 63.5 × 88 mm and 45 × 68 mm across your campaign shelf so leftover sleeves from Sleeping Gods roll directly into Tainted Grail."
+      ],
+      "heading": "Campaign Bulk Math: Why 110-Count Packs Matter",
+      "id": "campaign-bulk-math-110-packs",
+      "paragraphs": [
+        "Evaluating campaign bulk math exposes a hidden cost in traditional 50-count and 100-count sleeve packs. Campaign publishers rarely design decks in neat multiples of 100. A 235-card Mini Euro pool forces buyers purchasing 100-count packs to buy three packs for 65 wasted extras, while a 610-card Standard pool triggers an awkward seventh pack purchase just to cover ten cards.",
+        "Switching to 110-count bulk packs like Sleeve Kings Standard 63.5x88mm and Sleeve Kings Mini Euro 45x68mm solves those edge-case shortages cleanly. Six 110-count packs yield 660 sleeves—covering a 600-card Tainted Grail core pool with 60 spares left over for expansions or replacement sleeves without extra shipping fees."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avoid 40-micron \"penny\" sleeves on multi-session campaign decks. Their thin seams split rapidly during mash shuffles, oversized cuts snag against plastic tray lips, and flimsy corners crease when pulling indexed cards out of tight dividers.",
+        "title": "Collector Warning: Skip 40-Micron Penny Sleeves for Campaigns"
+      },
+      "heading": "Micron Gauge, Stack Height, and Box-Insert Fit",
+      "id": "thickness-and-box-insert-fit",
+      "paragraphs": [
+        "Understanding board game sleeves archival thickness prevents expensive storage headaches. Unsleeved 300–350 gsm cards measure roughly 0.30 mm thick (~11.8 pt), putting a 180-card stack at 54 mm tall. Wrapping those cards in 100-micron heavy matte sleeves adds 0.20 mm per card, inflating the stack to 90 mm (+67%) and causing tall draw piles to topple mid-game.",
+        "By comparison, 60-micron (0.06 mm per wall, ~2.36 mil) mid-weight sleeves add just 0.12 mm per card, keeping that 180-card stack at 75.6 mm (+40%). Both Sleeping Gods' numbered divider channel and Tainted Grail's molded save wells accommodate 60-micron profiles with minimal lid lift, whereas 100-micron bricks force you to gut the original inserts."
+      ]
+    },
+    {
+      "heading": "Archival Chemistry & Selective Sleeving for Multi-Year Campaigns",
+      "id": "archival-chemistry-and-selective-sleeving",
+      "paragraphs": [
+        "Campaign boxes differ from standard Eurogames because cards remain compressed inside save-state trays for months or years between chapters. Certified acid-free, PVC-free polypropylene stops plasticizer migration, edge yellowing, and ink sticking during warm seasonal storage.",
+        "For collectors managing multiple massive campaigns, selective sleeving maximizes both budget and box fit. Sleeve every high-shuffle and hand-held deck immediately out of the shrink wrap using clear 60-micron sleeves, then evaluate whether indexed reference decks like Sleeping Gods' Adventure cards truly need sleeves based on your table's beverage habits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Core Sleeping Gods uses two main dimensions: 63.5 × 88 mm (2.5\" × 3.46\" Standard) for the 180 Adventure cards, 54 Event cards, and 58 Enemy cards, plus 45 × 68 mm (1.77\" × 2.68\" Mini Euro) for Ability, Market, and Quest cards. Both Tides of Ruin and Dungeons stick strictly to those same two footprints, keeping expansion organization simple without hunting for specialty sizes.",
+      "question": "What is the exact sleeping gods card sleeve size for every deck?"
+    },
+    {
+      "answer": "Yes, 60-micron sleeves like Sleeve Kings Standard 63.5x88mm and Sleeve Kings Mini Euro 45x68mm fit inside Sleeping Gods' divided card channel and Tainted Grail's vacuum-formed save trays with minimal lid lift. By contrast, 100-micron heavy matte sleeves thicken decks by roughly 67%, forcing Tainted Grail players to abandon stock plastic inserts or move overflow decks into secondary storage boxes.",
+      "question": "Do 60-micron sleeves fit inside Tainted Grail and Sleeping Gods box inserts?"
+    },
+    {
+      "answer": "Using 110-count bulk packs, the Sleeping Gods base game requires 3 packs of Sleeve Kings Standard 63.5x88mm (~295 cards) and 3 packs of Sleeve Kings Mini Euro 45x68mm (~235 cards). Adding the Tides of Ruin and Dungeons expansions brings the total to 4 Standard packs (440 sleeves) and 4 Mini Euro packs (440 sleeves), leaving comfortable spare buffers for split seams.",
+      "question": "How many packs of sleeves do I need for Sleeping Gods plus expansions?"
+    },
+    {
+      "answer": "Neither deck undergoes regular shuffling during play—Adventure cards are pulled sequentially from numbered dividers, and Tainted Grail's 80 × 120 mm Location cards stay flat as a map grid. If your group keeps drinks on the table, sleeve Adventure cards in 60-micron Standard sleeves for spill defense while leaving Location cards unsleeved to preserve the plastic map tray fit.",
+      "question": "Should I sleeve numbered Adventure cards in Sleeping Gods or Location cards in Tainted Grail?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-bulk-board-game-sleeves-for-large-collections",
+    "7-wonders-duel-card-sleeve-size-guide",
+    "dixit-card-sleeve-size-guide",
+    "gamegenic-matte-vs-arcane-tinmen-board-game-sleeves",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard 63.5x88mm",
+    "Sleeve Kings Mini Euro 45x68mm"
+  ]
+}

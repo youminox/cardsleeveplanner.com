@@ -1,0 +1,171 @@
+{
+  "id": 88,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+  "primaryKeyword": "deck box for triple sleeved commander deck",
+  "secondaryKeywords": [
+    "deck box for triple sleeved commander deck chart",
+    "deck box for triple sleeved commander deck guide",
+    "84 mm triple-sleeve fit",
+    "deck boxes storage archival"
+  ],
+  "title": "Can a Triple-Sleeved 100-Card Deck Fit in a 100+ Box?",
+  "metaDescription": "Stack height math (~84 mm) showing why triple-sleeved art decks require 133+ XL boxes like Gamegenic Academic 133+ XL.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "wordCount": 1195,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "84 mm Triple-Sleeve Fit",
+  "directAnswer": "No, a triple-sleeved 100-card Commander deck will not fit inside a standard 100+ deck box. Layering inner, standard, and outer sleeves builds an 84 mm compressed stack (up to 94 mm with trapped air) and expands card footprints to 69 x 94 mm. You need an oversized 133+ XL deck box offering at least 90 mm of internal depth.",
+  "keyTakeaways": [
+    "An 84 mm triple-sleeve fit is the baseline compressed thickness for 100 cards, assuming 50-micron inner sleeves, 120-micron matte sleeves, and 100-micron outer sleeves.",
+    "Standard 100+ deck boxes only provide 68 mm to 75 mm of internal depth, leaving triple-sleeved decks 10 mm to 20 mm too thick to close.",
+    "Outer sleeve footprints measure roughly 69 x 94 mm, causing tight rigid boxes to pinch top corners or catch on inner tray lips.",
+    "Oversized compartments like the Gamegenic Academic 133+ XL give triple-sleeved Commander builds proper depth and side clearance for tokens and commanders."
+  ],
+  "comparisonTable": {
+    "caption": "Deck Box for Triple Sleeved Commander Deck Chart: Stack Thickness & Fit",
+    "headers": [
+      "Sleeving Setup",
+      "Per-Card Thickness",
+      "100-Card Stack (Compressed)",
+      "Unpressed / Air Stack",
+      "Outer Footprint",
+      "Recommended Box Tier"
+    ],
+    "rows": [
+      [
+        "Unsleeved (Raw Cardstock)",
+        "0.31 mm (12 pt)",
+        "31 mm (1.22 in)",
+        "32 mm (1.26 in)",
+        "63 x 88 mm",
+        "100+ Standard (Loose)"
+      ],
+      [
+        "Single-Sleeved (120-Micron Matte)",
+        "0.55 mm",
+        "55 mm (2.17 in)",
+        "58–62 mm",
+        "66 x 91 mm",
+        "100+ Standard (Ample Room)"
+      ],
+      [
+        "Double-Sleeved (Inner + Matte)",
+        "0.65 mm",
+        "65 mm (2.56 in)",
+        "70–75 mm",
+        "66 x 91 mm",
+        "100+ Standard or 100+ XL"
+      ],
+      [
+        "Triple-Sleeved (Standard Inner + Matte + Outer)",
+        "0.84 mm",
+        "84 mm (3.31 in)",
+        "90–94 mm",
+        "69 x 94 mm",
+        "133+ XL (e.g., Academic 133+ XL)"
+      ],
+      [
+        "Triple-Sleeved (Hard Inner + Matte + Outer)",
+        "0.94 mm",
+        "94 mm (3.70 in)",
+        "98–104 mm",
+        "69 x 94 mm",
+        "150+ / 160+ Dual-Bay or Custom"
+      ],
+      [
+        "Standard 100+ Box Interior Limit",
+        "N/A",
+        "68–75 mm max",
+        "68–75 mm max",
+        "68 x 93 mm max",
+        "Fails Triple-Sleeve Clearance"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why an 84 mm Triple-Sleeve Fit Breaks Standard 100+ Boxes",
+      "id": "why-an-84-mm-triple-sleeve-fit-breaks-standard-100-plus-boxes",
+      "paragraphs": [
+        "Most players buy a deck box for triple sleeved commander deck builds expecting a \"100+\" rating to cover any 100-card setup. Manufacturers actually calculate 100+ capacity from double-sleeved baselines averaging 64 mm to 68 mm compressed. Adding a third sleeve layer breaks both the depth and lateral clearance of standard molded trays.",
+        "Millimeter stack math shows why. Raw cardstock measures 0.31 mm (12 pt). A 50-micron inner sleeve adds 0.10 mm, a 120-micron middle sleeve adds 0.24 mm, and a 100-micron outer sleeve adds 0.20 mm. Across 100 cards, that 0.84 mm per-card stack reaches an 84 mm triple-sleeve fit only after thorough air purging—unpressed decks easily expand to 94 mm, dwarfing 68 mm to 75 mm 100+ boxes."
+      ]
+    },
+    {
+      "bullets": [
+        "Internal width (71+ mm): Oversleeves need lateral breathing room so side welds do not buckle during insertion.",
+        "Lid clearance (96+ mm height): A 94 mm outer sleeve catches on magnetic flaps or snap rims without extra vertical margin.",
+        "Removable dividers: Acrylic or plastic dividers steal 1.5 mm to 3 mm of usable cavity depth inside compact shells."
+      ],
+      "callout": {
+        "body": "Place your freshly sleeved 100-card stack under two hardcover books for 24 hours before testing box fit. Purging trapped air drops stack thickness by 6 mm to 10 mm safely.",
+        "title": "Archival Pro Tip: Press Before Measuring"
+      },
+      "heading": "Box-Insert Fit and Footprint Clearance Realities",
+      "id": "box-insert-fit-and-footprint-clearance-realities",
+      "paragraphs": [
+        "Depth is only half the problem when selecting deck boxes storage archival hardware. Single- and double-sleeved cards top out at 66 x 91 mm, fitting snugly inside narrow trays.",
+        "Oversleeves expand each card to 69 x 94 mm, creating immediate friction inside rigid cases and tray dividers. Forcing a 69 mm oversleeve into a 68 mm channel ripples side seams."
+      ]
+    },
+    {
+      "bullets": [
+        "Inner layer (1 pack): Standard perfect-fit packs contain 100 sleeves; buy one pack for the mainboard.",
+        "Middle layer (1 box): Standard matte boxes hold 100 to 102 sleeves, matching a 100-card Commander list.",
+        "Outer layer (1 box or 2 packs): Buy 1 box of Dragon Shield Outer Sleeves (100 count), or 2 packs of 60- or 80-count character guards (120 to 160 sleeves)."
+      ],
+      "heading": "Real Pack Math for Triple-Sleeving a 100-Card Deck",
+      "id": "real-pack-math-for-triple-sleeving-a-100-card-deck",
+      "paragraphs": [
+        "Budgeting sleeves requires verifying exact pack counts across brands, since oversleeves do not always ship in 100-count boxes. Running short mid-build risks mixing batches with mismatched gloss or height.",
+        "Inner and standard sleeves align cleanly with 100-card math, while outer sleeves split into two packaging formats. Dragon Shield Outer Sleeves ship 100 matte clear sleeves per box, covering one deck cleanly, whereas Japanese character-guard oversleeves typically ship 60 or 80 per pack."
+      ]
+    },
+    {
+      "heading": "Choosing the Right Deck Box for Triple-Sleeved Builds",
+      "id": "choosing-the-right-deck-box-for-triple-sleeved-builds",
+      "paragraphs": [
+        "Any reliable deck box for triple sleeved commander deck guide points past \"100+\" labels toward true cavity millimeters. Even upgraded 100+ XL boxes average 78 mm to 80 mm deep—great for thick sealable double-sleeves, yet 4 mm to 10 mm too tight for triple-sleeved stacks.",
+        "Stepping up to a 133+ XL enclosure solves both depth and footprint limits. The Gamegenic Academic 133+ XL delivers roughly 94 mm to 96 mm of main deck cavity depth with wide lateral clearance, letting an 84 mm compressed deck sit comfortably beside your commander and tokens.",
+        "If you pair 100-micron hard inner sleeves with oversleeves, compressed thickness reaches 94 mm (100+ mm unpressed). Skip single-bay boxes and use a 150+ or 160+ dual-bay case."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Usually no. Most 100+ XL boxes are engineered with 78 mm to 80 mm of internal depth to accommodate thick double-sleeved decks using sealable or hard inner sleeves. A standard triple-sleeved 100-card deck compresses to roughly 84 mm and sits closer to 90 mm during normal play. Unless you split cards into a separate token tray, the main compartment will pinch your outermost cards or prevent the magnetic lid from sealing flush.",
+      "question": "Will a triple-sleeved Commander deck fit in a 100+ XL box?"
+    },
+    {
+      "answer": "Dragon Shield Outer Sleeves feature a 120-micron textured matte back and clear front, adding roughly 0.22 mm to 0.24 mm per card over your existing double-sleeved setup. Across 100 cards, that single third layer adds 22 mm to 24 mm of compressed height alone. Because they ship 100 per box, you only need one box per deck, though you will still need a 133+ XL enclosure to house the finished 84 mm to 88 mm stack.",
+      "question": "How do Dragon Shield Outer Sleeves affect deck thickness?"
+    },
+    {
+      "answer": "No, physical material limits make a 75 mm fit impossible for 100 triple-sleeved cards. Even with zero trapped air, the combined cardstock and six layers of polypropylene and polyethylene walls measure around 84 mm thick. Forcing an 84 mm stack into a 75 mm rigid shell bows the cards, crimps sleeve bottoms, and accelerates corner creasing on foils. Always match box cavity depth to at least 90 mm.",
+      "question": "Can I compress a triple-sleeved deck down to fit a 75 mm box?"
+    },
+    {
+      "answer": "Yes. Beyond stack depth, outer sleeves enlarge each card from the raw 63 x 88 mm standard to roughly 69 x 94 mm. Many compact deck boxes use tight 68 mm internal trays that buckle oversleeve side welds or leave less than 1 mm under the lid. Look for archival cases with at least 71 mm of interior width and 96 mm of vertical clearance so sleeve tops never fray.",
+      "question": "Does a triple-sleeved deck need extra width and height clearance?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "best-mtg-commander-deck-boxes",
+    "best-multi-deck-cube-storage-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Academic 133+ XL",
+    "Dragon Shield Outer Sleeves"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 197,
+  "type": "informational",
+  "cluster": "toploaders-grading-protection",
+  "slug": "raw-vs-graded-card-storage-cost-breakdown",
+  "primaryKeyword": "cost to protect a trading card collection",
+  "secondaryKeywords": [
+    "cost to protect a trading card collection chart",
+    "cost to protect a trading card collection guide",
+    "protection budget math",
+    "toploaders grading protection archival"
+  ],
+  "title": "Raw vs. Graded Card Protection Cost Breakdown (Per 100 Cards)",
+  "metaDescription": "Realistic USD budgets comparing penny+toploader, Pro-Mold UV magnetic, toploader binders, and crushproof graded slab cases.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-02",
+  "publishedAt": "2027-05-02",
+  "updatedAt": "2027-05-02",
+  "wordCount": 1261,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Protection Budget Math",
+  "directAnswer": "Protecting 100 raw standard cards (63.5 mm × 88.9 mm) in penny sleeves and Ultra PRO 35pt Toploaders (0.89 mm cavity) costs $18 to $24 total, or $0.18–$0.24 per card including box storage. Protecting 100 graded slabs costs $75 to $110 for slab bags and a CASEMATIX Graded Slab Case—or $1,725 to $2,850 total when including $15–$25 per-card grading fees.",
+  "keyTakeaways": [
+    "Raw toploader math: Four 25-count packs of Ultra PRO 35pt Toploaders ($14–$18), 100 penny sleeves ($1.50), and box space ($3–$4) average $0.21 per card.",
+    "Triple shelf volume: 100 cards in 35pt toploaders span ~200 mm linearly, whereas 100 PSA slabs require ~650 mm inside rigid cases.",
+    "Storage vs. grading fees: Slab bags and a CASEMATIX Graded Slab Case add $0.75–$1.10 per slab; grading fees represent 94%+ of total cost.",
+    "Equity rule: Keep raw supplies under 10% of card value, and grade only when expected upside clears $25 overhead by 2×."
+  ],
+  "comparisonTable": {
+    "caption": "Protection Budget Math: Cost to Protect a Trading Card Collection Chart (Per 100 Standard 63.5 × 88.9 mm Cards)",
+    "headers": [
+      "Protection Tier",
+      "Packs / Units (100 Cards)",
+      "Stack Depth",
+      "Supplies & Storage Cost",
+      "Total Cost (incl. Grading)"
+    ],
+    "rows": [
+      [
+        "Penny Sleeve + 2-Row Box (Raw Bulk)",
+        "1 × 100-ct sleeve pack (67 × 92 mm) + box share",
+        "~55 mm",
+        "$2.50–$3.50 ($0.03/card)",
+        "$2.50–$3.50"
+      ],
+      [
+        "Penny Sleeve + Semi-Rigid (Pre-Grading)",
+        "1 × 100-ct sleeve pack + 1 × 100-ct Card Saver I",
+        "~135 mm",
+        "$14.00–$18.00 ($0.16/card)",
+        "$14.00–$18.00"
+      ],
+      [
+        "Penny Sleeve + Ultra PRO 35pt Toploader",
+        "1 × 100-ct sleeve + 4 × 25-ct 35pt packs + box share",
+        "~200 mm",
+        "$18.00–$24.00 ($0.21/card)",
+        "$18.00–$24.00"
+      ],
+      [
+        "35pt UV Magnetic One-Touch + Team Bag",
+        "100 × 35pt mag cases + 1 × 100-ct resealable bag pack",
+        "~780 mm",
+        "$205.00–$255.00 ($2.30/card)",
+        "$205.00–$255.00"
+      ],
+      [
+        "Graded Slab + Bag + CASEMATIX Case",
+        "1 × 100-ct slab bag pack + 1 × 100+ slab hard case",
+        "~650 mm (PSA)",
+        "$75.00–$110.00 ($0.90/slab)",
+        "$1,725–$2,850 ($15–$25 tier)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Gauge match: Use 35pt for 20pt (0.51 mm) base or chrome stock; upgrade to 55pt (1.40 mm) or 75pt (1.91 mm) for thick memorabilia cards.",
+        "Channel width: Standard 800-count boxes (73 mm wide) jam 76.2 mm toploaders; buy 82–85 mm two-row shoeboxes."
+      ],
+      "heading": "Raw Card Protection Budget Math: Sleeves, Toploaders, and Boxes",
+      "id": "raw-card-protection-pack-math",
+      "paragraphs": [
+        "Calculating the real cost to protect a trading card collection starts with standard 2.5\" × 3.5\" (63.5 mm × 88.9 mm) cards and a two-layer barrier. First, a 100-count pack of acid-free polypropylene penny sleeves (67 mm × 92 mm, ~1.5 mil) runs $1.25–$1.50. Never skip this soft layer, because glossy foil and chrome cards scratch easily against rigid outer plastic.",
+        "Second, Ultra PRO 35pt Toploaders (76.2 mm × 101.6 mm exterior, 0.89 mm cavity) provide crush-resistant rigidity. Retail 25-count packs average $3.50–$4.50, so 100 cards need four packs ($14–$18), while 100-count bulk cases trim that to $12–$15. Adding $3–$4 for shared two-row cardboard shoebox space puts raw protection at $18–$24 per 100 cards."
+      ]
+    },
+    {
+      "callout": {
+        "body": "A PSA slab measures 81 mm × 136.5 mm × 6.4 mm, whereas a BGS slab is 7.9 mm thick and 83 mm wide. Confirm your CASEMATIX Graded Slab Case offers at least 84 mm channel width and adjustable EVA foam before mixing slabs.",
+        "title": "Pro Tip: Check EVA Slot Width for Mixed Slabs"
+      },
+      "heading": "Graded Card Costs: Encapsulation Fees vs. Slab Storage",
+      "id": "graded-card-protection-and-slab-storage-costs",
+      "paragraphs": [
+        "A complete cost to protect a trading card collection guide separates one-time encapsulation fees from ongoing slab storage. Bulk grading tiers at PSA, CGC, or SGC cost $15–$25 per card before insured round-trip shipping ($1.50–$2.50 per card) and semi-rigid Card Saver I prep packs ($14–$18 per 100). Grading 100 raw cards totals $1,650 to $2,750 before buying a storage case.",
+        "Once graded, ultrasonic-welded slabs still need scratch and impact defense. Resealable polypropylene slab bags ($3–$4 per 100) stop acrylic scuffing. Housing 100 slabs in a foam-lined CASEMATIX Graded Slab Case ($65–$100 for a 90-to-120-slab waterproof hard shell, or two 45-to-50-slab cases) adds $75–$110 per 100 slabs—just $0.75–$1.10 per card."
+      ]
+    },
+    {
+      "heading": "Linear Stack Depth and Box-Insert Fit Realities",
+      "id": "linear-stack-depth-and-box-fit-realities",
+      "paragraphs": [
+        "Protection budget math tracks shelf footprint as closely as unit price. One hundred 20pt cards (0.51 mm each) inside penny sleeves form a compact 55 mm stack that fits inside a standard deck box. Moving those same 100 cards into Ultra PRO 35pt Toploaders (~2.0 mm outer thickness) expands the linear stack to 200 mm (nearly 8 inches).",
+        "Graded slabs triple that storage volume. One hundred PSA slabs stacked face-to-back measure roughly 640–660 mm (25.5 inches) before divider foam, while 100 BGS slabs stretch to 790 mm. A 100-card toploader stack fits one lane of a tabletop shoebox, whereas 100 slabs fill an entire multi-row hard case weighing 12–15 pounds."
+      ]
+    },
+    {
+      "bullets": [
+        "Binder savings: Side-loading 9-pocket zip binders hold 360 sleeved cards for $25–$35 (~$8–$10 per 100 cards), cutting both cost and shelf width.",
+        "UV defense: Clear toploaders block minimal UV light; keep storage boxes lidded or use UV-rated acrylic for display cards.",
+        "Moisture control: Add two 5-gram silica gel packs inside closed slab cases to keep internal humidity near 35%–45%."
+      ],
+      "heading": "Archival Safety, Mid-Tier Holders, and Card Value Thresholds",
+      "id": "archival-safety-and-value-tier-selection",
+      "paragraphs": [
+        "Reliable archival standards for toploaders and grading protection setups depend on plastic chemistry. Inner sleeves and outer team bags must be 100% acid-free, PVC-free polypropylene or Mylar so plasticizers never cloud card ink. Because Ultra PRO 35pt Toploaders use rigid PVC for structural snap resistance, the inner penny sleeve remains mandatory for multi-decade safety.",
+        "Between $20 toploaders and $1,725+ graded slabs sit 35pt UV-blocking magnetic One-Touch holders. At $2.00–$2.50 each plus $0.03 outer bags, 100 magnetic cases cost $205–$255 and consume 780 mm of depth. Follow a 10% cost ceiling: use toploaders on $3+ cards, bulk penny-sleeved rows on $0.25 set filler, and grade only when upside clears $25 overhead by 2×."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Semi-rigid holders like Card Saver I typically cost $12–$15 per 100-pack, making them $2–$4 cheaper per 100 cards than buying four 25-count packs of Ultra PRO 35pt Toploaders ($14–$18). Semi-rigids also pack 32% thinner (~135 mm vs. ~200 mm) and are required by most grading companies. However, 35pt rigid toploaders resist corner bending far better during frequent shipping, box sorting, and trades, making them the stronger everyday option for raw collections.",
+      "question": "Is it cheaper to protect 100 cards in toploaders or semi-rigid card savers?"
+    },
+    {
+      "answer": "A standard 800-count single-row cardboard box has an interior channel width of roughly 72–73 mm (2.85 inches), built specifically for unsleeved or penny-sleeved 63.5 mm cards. Ultra PRO 35pt Toploaders measure 76.2 mm (3 inches) wide externally, causing them to bow or jam vertically. To store 100 toploaders upright without warping edges, use a wider two-row shoebox with 82–85 mm channels or a dedicated toploader storage box.",
+      "question": "Why do 100 toploaders not fit inside a standard 800-count cardboard card box?"
+    },
+    {
+      "answer": "Depending on capacity, a large waterproof CASEMATIX Graded Slab Case holding 90 to 120 slabs typically costs $65 to $100, which adds $0.65 to $1.00 per slab across a 100-slab collection. Pairing that case with a $3–$4 pack of 100 resealable graded slab bags brings total post-grading storage to $0.75–$1.10 per slab—a small fraction of the $15–$25 grading fee while protecting brittle ultrasonic seams from drops and moisture.",
+      "question": "How much extra does a CASEMATIX Graded Slab Case add to my per-slab budget?"
+    },
+    {
+      "answer": "Never skip the penny sleeve. Rigid 35pt toploaders are manufactured from rigid PVC, which can both scratch glossy foil surfaces during insertion and leach trace plasticizers over years of direct contact. An acid-free, PVC-free polypropylene penny sleeve (67 mm × 92 mm) costs just $0.015 per card, slides smoothly inside a 35pt cavity, and is also mandatory to prevent surface scuffs when inserting cards into semi-rigid grading sleeves.",
+      "question": "Should I skip penny sleeves if I am using 35pt toploaders or slabbing cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-remove-a-stuck-card-from-a-toploader-safely",
+    "how-to-inspect-and-prep-cards-before-psa-submission",
+    "best-magnetic-holders-for-thick-jersey-cards",
+    "why-scotch-tape-ruins-toploaders-and-card-edges",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO 35pt Toploaders",
+    "CASEMATIX Graded Slab Case"
+  ]
+}

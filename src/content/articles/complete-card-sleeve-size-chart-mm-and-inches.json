@@ -1,0 +1,206 @@
+{
+  "id": 32,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "complete-card-sleeve-size-chart-mm-and-inches",
+  "primaryKeyword": "card sleeve size chart mm",
+  "secondaryKeywords": [
+    "card sleeve size chart mm chart",
+    "card sleeve size chart mm guide",
+    "11 card standards · mm chart",
+    "tcg card sleeves archival"
+  ],
+  "title": "Complete Card Sleeve Size Chart (mm, Inches & Codes)",
+  "metaDescription": "Master reference chart converting all 11 TCG and board game card sizes from millimeters to inches with Gamegenic/FFG color codes and Sleeve Kings SKUs.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1273,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "11 Card Standards · mm Chart",
+  "directAnswer": "Most trading card games use Standard TCG sleeves for 63.5 × 88 mm (2.50\" × 3.46\") cards, while small TCGs like Yu-Gi-Oh! need 59 × 86 mm sleeves. Board games span nine more standards from 41 × 63 mm Mini American to 80 × 120 mm oversized cards. Choose acid-free, PVC-free polypropylene at 60–120 microns for reliable archival protection.",
+  "keyTakeaways": [
+    "Measure bare cards in millimeters first: 63.5 × 88 mm cards need ~66 × 91 mm outer sleeves for 2–3 mm weld clearance.",
+    "Verify color codes against mm specs, since 'Standard' can mean 63.5 × 88 mm, 56 × 87 mm, or 59 × 92 mm.",
+    "120-micron Dragon Shield Matte Standard sleeves double stack height, while 60-micron Sleeve Kings Standard 63.5x88mm preserve tight box inserts.",
+    "Use acid-free, PVC-free polypropylene for tcg card sleeves archival storage to prevent ink lift and clouding."
+  ],
+  "comparisonTable": {
+    "caption": "11 Card Standards · mm Chart: Card Sizes, Inches, Outer Sleeves, and Codes",
+    "headers": [
+      "Card Standard",
+      "Card (mm)",
+      "Card (Inches)",
+      "Outer Sleeve (mm)",
+      "Code & Example Games"
+    ],
+    "rows": [
+      [
+        "Standard TCG / Poker",
+        "63.5 × 88",
+        "2.50\" × 3.46\"",
+        "66 × 91",
+        "Gray · MTG, Pokémon, Lorcana"
+      ],
+      [
+        "Japanese / Small TCG",
+        "59 × 86",
+        "2.32\" × 3.39\"",
+        "62 × 89",
+        "Small · Yu-Gi-Oh!, Cardfight!! Vanguard"
+      ],
+      [
+        "Standard American",
+        "56 × 87",
+        "2.20\" × 3.43\"",
+        "59 × 89",
+        "Green · Ticket to Ride, Twilight Imperium"
+      ],
+      [
+        "Standard European",
+        "59 × 92",
+        "2.32\" × 3.62\"",
+        "61 × 94",
+        "Purple · Dominion, Agricola, Brass"
+      ],
+      [
+        "Chimera / Bridge",
+        "57.5 × 89",
+        "2.26\" × 3.50\"",
+        "60 × 91",
+        "Blue · Citadels, Scythe, Elder Sign"
+      ],
+      [
+        "Mini American",
+        "41 × 63",
+        "1.61\" × 2.48\"",
+        "43.5 × 65.5",
+        "Yellow · X-Wing, Eldritch Horror"
+      ],
+      [
+        "Mini European",
+        "44 × 68",
+        "1.73\" × 2.68\"",
+        "46 × 70",
+        "Red · Gloomhaven Items, 7 Wonders Duel"
+      ],
+      [
+        "Mini Chimera",
+        "43 × 65",
+        "1.69\" × 2.56\"",
+        "45 × 68",
+        "White · Blood Rage, Rising Sun"
+      ],
+      [
+        "7 Wonders / Large",
+        "65 × 100",
+        "2.56\" × 3.94\"",
+        "67.5 × 102.5",
+        "Gold · 7 Wonders, Coup"
+      ],
+      [
+        "Tarot",
+        "70 × 120",
+        "2.76\" × 4.72\"",
+        "72.5 × 122.5",
+        "Orange · War of the Ring, Century"
+      ],
+      [
+        "Dixit / Oversized",
+        "80 × 120",
+        "3.15\" × 4.72\"",
+        "82.5 × 122.5",
+        "Magnum Silver · Dixit, Mysterium"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card footprint (63.5 × 88 mm): Measure bare cards, never existing sleeves.",
+        "Inner fit (64 × 89 mm): Snug barrier layer worn inside an outer sleeve.",
+        "Outer sleeve (66 × 91 mm): Primary shuffle shell with reinforced seams."
+      ],
+      "heading": "How to Read a Card Sleeve Size Chart (mm vs. Inches)",
+      "id": "reading-a-card-sleeve-size-chart-mm",
+      "paragraphs": [
+        "Millimeters are the precision baseline in any card sleeve size chart mm guide. Imperial labels round 63.5 × 88 mm to 2.5\" × 3.5\", masking a 0.9 mm gap that bows tight sleeves. Regional print runs also shift by 1–2 mm between US and European presses, making a metric ruler essential.",
+        "Always distinguish card dimensions from sleeve dimensions. Outer sleeves add 2–3 mm in width and height so corners clear heat-sealed welds. Measure a bare card across its center and pick sleeves leaving at least 2 mm of top lip above the card edge to block dust."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Anti-glare matte fronts soften overhead light but mute foils. For binders and double-sleeved decks, pair clear-front matte-back outer sleeves with crystal-clear inner sleeves to keep art sharp.",
+        "title": "Pro Tip: Pair Matte Backs With Clear Fronts"
+      },
+      "heading": "Manufacturer Color Codes and Archival Material Chemistry",
+      "id": "sleeve-codes-and-archival-plastics",
+      "paragraphs": [
+        "Legacy color codes—popularized by Fantasy Flight Games—map exact mm cuts to labels like Gray (63.5 × 88 mm), Green (56 × 87 mm), Purple (59 × 92 mm), Yellow (41 × 63 mm), and Red (44 × 68 mm). Cross-check codes against our card sleeve size chart mm chart before ordering.",
+        "For tcg card sleeves archival longevity, use 100% polypropylene labeled acid-free and PVC-free. Soft PVC sleeves leach plasticizers over time, lifting foil ink and clouding fronts. Textured matte backs break surface suction, keep tall stacks upright, and resist fingerprints."
+      ]
+    },
+    {
+      "bullets": [
+        "60-card deck + 15 sideboard (75 cards): 1 × 100-count Dragon Shield Matte Standard box.",
+        "100-card Commander + 10 tokens (110 cards): 1 × 110-count Sleeve Kings Standard 63.5x88mm pack, or 2 × 100-count boxes double-sleeved.",
+        "360-card Cube + 180 lands (540 cards): 6 × 100-count boxes (600) or 5 × 110-count packs (550)."
+      ],
+      "heading": "Pack Math and Micron Thickness for Real Decks",
+      "id": "pack-math-and-micron-thickness-planning",
+      "paragraphs": [
+        "Sleeve gauge controls shuffle feel and pack math. Penny sleeves run 30–40 microns, mid-weight sleeves run 60 microns, and tournament sleeves hit 100–120 microns. One 100-count Dragon Shield Matte Standard box (120 microns) covers a 75-card Constructed deck with 25 spares, but leaves a 100-card Commander deck zero extras for tokens.",
+        "Board games and 500-card cubes benefit from 110-count packs like Sleeve Kings Standard 63.5x88mm (60 microns). Five packs yield 550 sleeves—covering 500 cards plus 50 spares for split seams at roughly half the stack thickness."
+      ]
+    },
+    {
+      "heading": "Box-Insert Fit and Stack Height Realities",
+      "id": "box-insert-fit-and-stack-height",
+      "paragraphs": [
+        "Every sleeved card adds twice the sleeve's micron thickness to stack height. An unsleeved 100-card deck sits around 31 mm tall. Adding 60-micron sleeves grows that stack to ~44 mm, while 120-micron Dragon Shield Matte Standard sleeves push it to 57–60 mm before air settles.",
+        "Factory plastic trays rarely clear that added height or the 2.5–3 mm width gain of 66 × 91 mm sleeves. Measure well widths in millimeters first; tight vacuum-formed trays pinch corners, requiring tray removal or dedicated 100+ capacity deck boxes."
+      ]
+    },
+    {
+      "heading": "Double-Sleeving and Japanese TCG Fit Tolerances",
+      "id": "double-sleeving-and-japanese-tcg-tolerances",
+      "paragraphs": [
+        "Double-sleeving seals expensive cards against spills: slide the card upside-down into a 64 × 89 mm inner sleeve, then right-side up into a 66 × 91 mm outer sleeve. Outer sleeves narrower than 65.5 mm pinch inner sleeves and bunch corners.",
+        "Japanese TCGs like Yu-Gi-Oh! and Cardfight!! Vanguard use 59 × 86 mm cards that shift loosely inside Standard sleeves. Use 62 × 89 mm Small outer sleeves and 60 × 87 mm inner sleeves to keep edges centered."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "63.5 × 88 mm is the bare card dimension for Magic: The Gathering, Pokémon, and Lorcana, whereas 64 × 89 mm is the size of an inner perfect-fit sleeve built to hug that card tightly. Standalone outer sleeves measure around 66 × 91 mm so they clear both the card and an inner sleeve. Never buy 64 × 89 mm inner sleeves intending to use them as outer shuffle protection.",
+      "question": "What is the difference between 63.5 × 88 mm and 64 × 89 mm sleeves?"
+    },
+    {
+      "answer": "Usually not without removing or trimming the plastic tray. Dragon Shield Matte Standard sleeves measure roughly 66.5 × 91.5 mm externally and 120 microns thick, which nearly doubles deck stack height and adds 3 mm to card width. Most factory inserts are molded strictly to raw card footprints. For tight trays, thinner 60-micron Sleeve Kings Standard 63.5x88mm sleeves or third-party deck boxes fit far more reliably.",
+      "question": "Do Dragon Shield Matte Standard sleeves fit inside board game box inserts?"
+    },
+    {
+      "answer": "They fit physically, but shuffle performance and corner protection suffer. Placing a 59 × 86 mm Yu-Gi-Oh! card inside a 66 × 91 mm Standard outer sleeve leaves 7 mm of extra horizontal play and 5 mm of vertical slack. That gap lets cards shift diagonally during mash shuffles, bending corners and trapping dust. Always pair 59 × 86 mm cards with dedicated 62 × 89 mm Small sleeves.",
+      "question": "Can I put 59 × 86 mm Japanese cards in Standard TCG sleeves?"
+    },
+    {
+      "answer": "Use exclusively acid-free, PVC-free polypropylene sleeves and store decks away from direct sunlight and high humidity. Cloudiness and surface tackiness happen when cheap PVC plasticizers break down or hand oils accumulate on glossy film. Replace heavy-play tournament outer sleeves periodically, press excess air out of newly double-sleeved stacks under light weight, and tuck silica gel packets inside sealed long-term storage boxes.",
+      "question": "How do I stop archival TCG sleeves from turning cloudy or sticky?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mtg-card-sleeve-size-and-deck-count-guide",
+    "pokemon-card-sleeve-size-and-jumbo-guide",
+    "yugioh-card-sleeve-size-and-konami-rules",
+    "best-mtg-card-sleeves",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Matte Standard",
+    "Sleeve Kings Standard 63.5x88mm"
+  ]
+}

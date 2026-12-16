@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   CardSleevePlanner.com Design System
+   Visual Direction: motionsites.ai/design/podcast-agency ("Onair / Lumen & Co.")
+   Retention Engine: 60fps GPU-accelerated patterns from prunex1.com
+   ========================================================================== */
+:root {
+  --surface-light: #f4f6fa;
+  --surface-card: #ffffff;
+  --surface-midnight: #070b16;
+  --surface-navy: #0a0f1d;
+  --ink: #0c1328;
+  --ink-muted: #4b5565;
+  --cobalt: #0d33f2;
+  --cobalt-bright: #1b43ff;
+  --cobalt-deep: #0925b8;
+  --track-gray: #d8dde8;
+  --line: #dfe4ee;
+  --font-editorial: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+  --font-ui: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-spec: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1220px;
+}
+
+@theme inline {
+  --color-alabaster: #f4f6fa;
+  --color-midnight: #070b16;
+  --color-navyink: #0c1328;
+  --color-slatecopy: #4b5565;
+  --color-cobalt: #0d33f2;
+  --color-cobaltbright: #1b43ff;
+  --color-trackgray: #d8dde8;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 88px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-ui);
+    color: var(--ink);
+    background: var(--surface-light);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(18px, 4.5vw, 36px);
+    padding-right: clamp(18px, 4.5vw, 36px);
+  }
+  :focus-visible {
+    outline: 3px solid var(--cobalt-bright);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .font-editorial {
+    font-family: var(--font-editorial);
+    letter-spacing: -0.025em;
+    line-height: 1.02;
+  }
+  .font-spec {
+    font-family: var(--font-spec);
+  }
+
+  /* Pill CTAs (Onair Cobalt Style) */
+  .btn-cobalt {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 0.9rem 1.65rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.93rem;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--cobalt) 0%, var(--cobalt-bright) 100%);
+    box-shadow: 0 14px 32px -12px rgba(13, 51, 242, 0.55);
+    transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.2s ease, opacity 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn-cobalt:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 38px -12px rgba(13, 51, 242, 0.72);
+  }
+  .btn-outline-ink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.88rem 1.5rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--ink);
+    border: 1.5px solid rgba(12, 19, 40, 0.22);
+    background: rgba(255, 255, 255, 0.85);
+    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn-outline-ink:hover {
+    border-color: var(--cobalt);
+    color: var(--cobalt);
+    background: #ffffff;
+    transform: translateY(-2px);
+  }
+  .btn-glass-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.85rem 1.45rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(8px);
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    text-decoration: none;
+  }
+  .btn-glass-dark:hover {
+    background: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-1px);
+  }
+
+  /* Editorial Cards + GPU Spotlight */
+  .editorial-card {
+    position: relative;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    box-shadow: 0 12px 32px -22px rgba(12, 19, 40, 0.2);
+    transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+  }
+  .editorial-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(13, 51, 242, 0.32);
+    box-shadow: 0 24px 48px -24px rgba(13, 51, 242, 0.24);
+  }
+  .spot {
+    overflow: hidden;
+  }
+  .spot::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    background: radial-gradient(
+      420px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(13, 51, 242, 0.08),
+      transparent 60%
+    );
+  }
+  .spot:hover::before {
+    opacity: 1;
+  }
+
+  /* Diagonal Archival Cobalt Ribbon (Onair SPONSORED /// Motif) */
+  .archival-tape {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.35rem 0.95rem;
+    background: var(--cobalt);
+    color: #ffffff;
+    font-family: var(--font-spec);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    transform: rotate(-2.5deg);
+    box-shadow: 0 10px 24px -8px rgba(13, 51, 242, 0.65);
+  }
+
+  /* Scroll reveal (GPU transform + opacity) */
+  [data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  [data-reveal].is-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  [data-reveal-delay="1"] { transition-delay: 80ms; }
+  [data-reveal-delay="2"] { transition-delay: 160ms; }
+  [data-reveal-delay="3"] { transition-delay: 240ms; }
+
+  /* Kinetic Serif Marquee (Onair Frame 2) */
+  .kinetic-marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.5rem;
+  }
+  .kinetic-track {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 2.5rem;
+    min-width: 100%;
+    animation: kineticScroll 34s linear infinite;
+  }
+  .kinetic-marquee:hover .kinetic-track {
+    animation-play-state: paused;
+  }
+
+  /* 3D Rotating Metric Prism (Onair Frame 2 Centerpiece) */
+  .prism-stage {
+    perspective: 1100px;
+    width: 260px;
+    height: 280px;
+    margin: 0 auto;
+  }
+  .prism-cube {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: prismSpin 16s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  }
+  .prism-cube:hover {
+    animation-play-state: paused;
+  }
+  .prism-face {
+    position: absolute;
+    inset: 0;
+    border-radius: 22px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    backface-visibility: hidden;
+    box-shadow: 0 28px 60px -20px rgba(7, 11, 22, 0.45);
+  }
+  .prism-front  { transform: rotateY(0deg) translateZ(130px); }
+  .prism-right  { transform: rotateY(90deg) translateZ(130px); }
+  .prism-back   { transform: rotateY(180deg) translateZ(130px); }
+  .prism-left   { transform: rotateY(-90deg) translateZ(130px); }
+
+  /* Rotating Circular Typographic Seal */
+  .seal-spin {
+    animation: slowRotate 22s linear infinite;
+  }
+}
+
+@keyframes kineticScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-100% - 2.5rem)); }
+}
+
+@keyframes prismSpin {
+  0%, 18%   { transform: rotateY(0deg); }
+  25%, 43%  { transform: rotateY(-90deg); }
+  50%, 68%  { transform: rotateY(-180deg); }
+  75%, 93%  { transform: rotateY(-270deg); }
+  100%      { transform: rotateY(-360deg); }
+}
+
+@keyframes slowRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kinetic-track,
+  .prism-cube,
+  .seal-spin {
+    animation: none !important;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": 59,
+  "type": "informational",
+  "cluster": "playmats-displays-care",
+  "slug": "how-to-safely-clean-dirty-trading-cards-and-used-sleeves",
+  "primaryKeyword": "how to clean dirty trading cards",
+  "secondaryKeywords": [
+    "how to clean dirty trading cards chart",
+    "how to clean dirty trading cards guide",
+    "safe surface cleaning",
+    "playmats displays care archival"
+  ],
+  "title": "How to Safely Clean Dirty Trading Cards & Used Sleeves",
+  "metaDescription": "Dry microfiber wiping for surface grit, why liquid cleaners ruin PSA grades, and when cloudy matte sleeves should be retired.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1222,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Safe Surface Cleaning",
+  "directAnswer": "How to clean dirty trading cards safely starts with dry dusting via an air blower, then buffing glossy cardstock with a microfiber cloth or barely damp distilled-water swab. Never use solvents on 63.5 x 88.9 mm (35 pt) cardstock. Wipe 120-micron Dragon Shield Matte Standard sleeves (66 x 91 mm) with mild soap, and replace scratched 2-mil Ultra PRO Soft Penny Sleeves.",
+  "keyTakeaways": [
+    "Never use alcohol, acetone, or glass cleaner; solvents strip UV coatings and cause 'Altered' grading flags.",
+    "Apply distilled water only via squeezed swabs, staying 3 mm clear of exposed 35 pt edges.",
+    "Wipe 120-micron Dragon Shield Matte Standard sleeves (66 x 91 mm) with diluted soap; discard split sleeves.",
+    "Replace cloudy 2-mil Ultra PRO Soft Penny Sleeves (67 x 92 mm) instead of washing them."
+  ],
+  "comparisonTable": {
+    "caption": "How to Clean Dirty Trading Cards Chart: Finishes, Sleeve Specs & Pack Math",
+    "headers": [
+      "Card or Sleeve Type",
+      "Dimensions (mm / in)",
+      "Gauge / Thickness",
+      "Safe Surface Cleaning Method",
+      "Pack & Stack Math"
+    ],
+    "rows": [
+      [
+        "Glossy TCG Card (MTG, Pokémon)",
+        "63.5 x 88.9 mm (2.5 x 3.5 in)",
+        "35 pt (0.30 mm)",
+        "Air blower + dry microfiber; barely damp distilled swab on spots",
+        "100 raw cards = 30 mm stack"
+      ],
+      [
+        "Uncoated Vintage Cardstock",
+        "63.5 x 88.9 mm (2.5 x 3.5 in)",
+        "30–35 pt (0.28–0.30 mm)",
+        "Soft brush + white vinyl eraser on unprinted borders only",
+        "Zero moisture; sleeve immediately"
+      ],
+      [
+        "Holofoil / Etched Foil Cards",
+        "63.5 x 88.9 mm (2.5 x 3.5 in)",
+        "35 pt + metallic laminate",
+        "Air bulb + single-direction plush microfiber buff",
+        "Keep water 3+ mm from edges"
+      ],
+      [
+        "Dragon Shield Matte Standard Sleeves",
+        "66 x 91 mm (2.60 x 3.58 in)",
+        "120 microns (4.7 mil) PP",
+        "Empty sleeve; wipe exterior with mild soapy distilled water, dry 24 hrs",
+        "100-box covers 100-card EDH (56 mm)"
+      ],
+      [
+        "Ultra PRO Soft Penny Sleeves",
+        "67 x 92 mm (2.64 x 3.62 in)",
+        "50 microns (2 mil) PP",
+        "Replace only; trapped grit scratches cards upon re-entry",
+        "100-pack; 750 fit 800-ct box row"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Optical air bulb blower: dislodges abrasive grit without surface contact.",
+        "Lint-free 200+ GSM microfiber cloth: buffs smudges dry without streaking.",
+        "Pointed cosmetic cotton swabs: targets millimeter-wide specks safely.",
+        "Distilled water: prevents mineral rings left by tap water."
+      ],
+      "heading": "Safe Surface Cleaning Fundamentals for Trading Cards",
+      "id": "safe-surface-cleaning-fundamentals",
+      "paragraphs": [
+        "Learning how to clean dirty trading cards starts with cardstock anatomy. Standard cards measure 63.5 x 88.9 mm (2.5 x 3.5 in) on 35 pt (0.30 mm) paperboard sealed under a thin UV gloss coat. While that top film blocks skin oils, cut borders expose raw pulp that swells irreversibly when soaked.",
+        "Safe surface cleaning removes dry grit before any liquid touches the card. Use a rubber air blower to lift dust and table crumbs without contact; wiping particles across black borders or holofoil grinds micro-scratches. Inspect stubborn grime under raking LED light before spot-treating."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Third-party graders tolerate gentle removal of loose surface grime with distilled water and microfiber when zero residues remain. Chemical sprays, soaps, or pressing waxes trigger immediate 'Altered' designations.",
+        "title": "Grading Alert: Dry Cleaning vs. Alteration"
+      },
+      "heading": "How to Clean Dirty Trading Cards Guide: Step by Step",
+      "id": "how-to-clean-dirty-trading-cards-guide",
+      "paragraphs": [
+        "When dry buffing misses dried residue, use controlled spot moisture. Dip a pointed cotton swab in distilled water, squeeze it in a paper towel until barely cool, and roll lightly in small circles—stopping 3 mm clear of borders.",
+        "Buff dry immediately with a fresh swab tip so water evaporates within two seconds. For uncoated 1990s vintage cards, skip water altogether. Dab a white vinyl eraser strictly on unprinted white borders—never over ink or foil—and brush crumbs away.",
+        "Never use isopropyl alcohol, acetone, glass spray, or wax polishes. Solvents dissolve gloss coats and smear ink, while residues fail blacklight checks at PSA, BGS, and CGC, earning 'Altered' designations."
+      ]
+    },
+    {
+      "bullets": [
+        "Empty Dragon Shield Matte Standard sleeves completely before wiping exteriors with one drop of mild dish soap in 250 ml distilled water.",
+        "Buff dry immediately and stand sleeves upright over dowels for 24 hours.",
+        "Discard split, creased, or stretched Ultra PRO Soft Penny Sleeves."
+      ],
+      "heading": "Cleaning vs. Replacing Used Dragon Shield and Penny Sleeves",
+      "id": "cleaning-vs-replacing-used-sleeves",
+      "paragraphs": [
+        "Dirty sleeves re-contaminate clean cards quickly. Sweat, skin oils, and playmat grit gather along top openings and rub onto borders. Deciding to wash or discard depends on sleeve thickness and pack math.",
+        "Rigid 120-micron (4.7 mil) Dragon Shield Matte Standard sleeves (66 x 91 mm) cost roughly $10–$12 per 100-count box—covering a 75-card deck with 25 spares or one 100-card Commander deck—and tolerate mild exterior wiping. Conversely, 2-mil (50-micron) Ultra PRO Soft Penny Sleeves (67 x 92 mm) cost pennies each; washing stretches seams and traps grit."
+      ]
+    },
+    {
+      "heading": "Pack Math, Stack Height & Deck Box Insert Realities",
+      "id": "pack-math-and-deck-box-clearance",
+      "paragraphs": [
+        "Re-sleeving cleaned cards changes stack height significantly. A hundred raw 35 pt cards (0.30 mm) stack to 30 mm. Sleeving them in 120-micron Dragon Shield Matte Standard expands height to 56–58 mm, while adding 60-micron inner sleeves pushes double-sleeved Commander decks to 68–72 mm.",
+        "Check molded deck box inserts before re-sleeving. Boxes marked '100+ cards' often measure 58–60 mm inside, crushing double-sleeved stacks or moisture-swollen borders. For bulk boxes, 2-mil Ultra PRO Soft Penny Sleeves add 0.10 mm per card, fitting roughly 750 sleeved cards per 800-count row."
+      ]
+    },
+    {
+      "heading": "Playmats, Displays & Archival Care After Cleaning",
+      "id": "playmats-displays-care-archival",
+      "paragraphs": [
+        "Clean cards stay spotless only when play surfaces and storage remain clean. Neoprene playmats absorb hand oils and dust, transferring residue straight onto sleeve edges. Hand-wash fabric-top playmats every 60–90 days in cold water with mild detergent and air-dry flat away from sunlight.",
+        "For long-term playmats, displays, and care archival protection, transition cleaned cards out of PVC binders into acid-free polypropylene side-loading pages or UV-filtering rigid cases. Store collections at 35%–50% relative humidity and 65°F–72°F (18°C–22°C) inside fresh Dragon Shield Matte Standard sleeves or Ultra PRO Soft Penny Sleeves."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Isopropyl alcohol, acetone, and ammonia glass cleaners break down the protective UV gloss coating printed on standard 63.5 x 88.9 mm trading cards. Solvents strip ink saturation, leave dull cloudy streaks under direct light, and trigger ungradable 'Altered' designations at PSA, BGS, and CGC. Stick strictly to dry microfiber buffing and micro-doses of pure distilled water on squeezed pointed cotton swabs.",
+      "question": "Can I use isopropyl alcohol to clean dirty trading cards?"
+    },
+    {
+      "answer": "No, washing 2-mil (50-micron) Ultra PRO Soft Penny Sleeves is counterproductive. Thin polyethylene stretches along the top lip when wiped wet, traps condensation inside side seams, and retains microscopic grit that scratches glossy borders or holofoils during card re-insertion. Because a 100-count pack costs roughly one dollar, swapping cloudy penny sleeves for fresh 67 x 92 mm sleeves is safer.",
+      "question": "Should I wash and reuse dirty Ultra PRO Soft Penny Sleeves?"
+    },
+    {
+      "answer": "Empty every card first, then wipe the exterior textured back and clear front of your 66 x 91 mm Dragon Shield Matte Standard sleeves using a microfiber cloth dampened with distilled water and one drop of mild dish soap. Buff dry immediately and stand sleeves upright for 24 hours to vent internal moisture. Replace any sleeve with split corners or heavy creases.",
+      "question": "How do I clean Dragon Shield Matte Standard sleeves safely?"
+    },
+    {
+      "answer": "Tight box fit after cleaning stems from either water-swollen cardstock or sleeve thickness math. Excess moisture permanently puffs 35 pt (0.30 mm) borders. Additionally, shifting 100 raw cards (30 mm stack) into 120-micron Dragon Shield Matte Standard sleeves expands stack depth to 56–58 mm, exceeding rigid 54–56 mm factory box inserts unless you move up to a deeper deck box.",
+      "question": "Why won't cleaned cards fit back into tight deck box inserts?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "ideal-temperature-and-humidity-for-trading-card-storage",
+    "how-uv-light-fades-holo-foils-and-card-autographs",
+    "how-to-wash-and-clean-neoprene-tcg-playmats",
+    "best-stitched-edge-tcg-playmats",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Matte Standard",
+    "Ultra PRO Soft Penny Sleeves"
+  ]
+}

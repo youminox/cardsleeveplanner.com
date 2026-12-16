@@ -1,0 +1,227 @@
+{
+  "id": 226,
+  "type": "transactional",
+  "cluster": "tcg-card-sleeves",
+  "slug": "kmc-perfect-size-vs-dragon-shield-perfect-fit",
+  "primaryKeyword": "kmc perfect size vs dragon shield perfect fit",
+  "secondaryKeywords": [
+    "kmc perfect size vs dragon shield perfect fit comparison",
+    "kmc perfect size 100ct",
+    "dragon shield perfect fit clear 100ct",
+    "tcg card sleeves specs"
+  ],
+  "title": "KMC Perfect Size vs. Dragon Shield Perfect Fit Inners",
+  "metaDescription": "Comparing 50μm KMC Perfect Size against 60μm Dragon Shield Perfect Fit Clear, Smoke, and Sealable inner sleeves for double-sleeving.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-31",
+  "publishedAt": "2027-05-31",
+  "updatedAt": "2027-05-31",
+  "wordCount": 1841,
+  "readTimeMinutes": 8,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "50 μm vs 60 μm Inner VS",
+  "directAnswer": "KMC Perfect Size 100ct wins overall and takes top value for double-sleeving 63×88 mm cards. Its 64×89 mm cut and 50 μm polypropylene walls keep 100-card Commander stacks slim inside compact deck boxes. Pick Dragon Shield Perfect Fit Clear 100ct (60 μm) for stiffer outer-sleeve loading, or Dragon Shield Perfect Fit Sealable (50 μm) for four-edge spill protection.",
+  "keyTakeaways": [
+    "KMC Perfect Size 100ct (50 μm, 64×89 mm) saves ~2 mm of stack height per 100-card deck.",
+    "Dragon Shield Perfect Fit Clear and Smoke use stiffer 60 μm polypropylene that resists corner buckling during insertion.",
+    "Dragon Shield Perfect Fit Sealable uses a 50 μm fold-in flap for adhesive-free four-edge liquid protection.",
+    "KMC 300ct and 1,000ct multi-packs cut per-card inner sleeve cost to roughly 3.0¢–3.8¢."
+  ],
+  "comparisonTable": {
+    "caption": "KMC Perfect Size vs. Dragon Shield Perfect Fit Specs",
+    "headers": [
+      "Model",
+      "Size/Capacity",
+      "Thickness/Material",
+      "Pack/Unit",
+      "Best For"
+    ],
+    "rows": [
+      [
+        "KMC Perfect Size 100ct",
+        "64×89 mm (63×88 mm cards)",
+        "50 μm clear polypropylene",
+        "100 sleeves",
+        "Slim 100-card decks & value"
+      ],
+      [
+        "Dragon Shield Perfect Fit Clear 100ct",
+        "64×89 mm (63×88 mm cards)",
+        "60 μm clear polypropylene",
+        "100 sleeves",
+        "Stiff handling & easy insertion"
+      ],
+      [
+        "Dragon Shield Perfect Fit Smoke 100ct",
+        "64×89 mm (63×88 mm cards)",
+        "60 μm clear front / smoke back",
+        "100 sleeves",
+        "Light outers & worn card backs"
+      ],
+      [
+        "Dragon Shield Perfect Fit Sealable",
+        "64×89 mm + tuck flap",
+        "50 μm clear polypropylene",
+        "100 sleeves",
+        "4-edge spill & dust sealing"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "50 μm vs. 60 μm: How Gauge Changes Deck Thickness",
+      "id": "micron-gauge-and-deck-box-fit",
+      "paragraphs": [
+        "Across 100 double-sleeved cards—200 inner sleeve walls—a 10-micron difference per wall adds exactly 2.0 mm of solid polypropylene before trapped air is counted. That margin decides whether a Commander list drops easily into an Ultimate Guard Boulder 100+ or forces an upgrade to a roomier deck box.",
+        "Dragon Shield Perfect Fit Sealable flips expectations by using 50 μm film on its main body, keeping mid-card height close to KMC Perfect Size while adding a minor wedge ridge at the folded flap. Regardless of brand, pressing freshly double-sleeved decks under heavy books for 24 hours evacuates trapped air effectively."
+      ]
+    },
+    {
+      "heading": "Why Cards Ride Up During Double-Sleeving (and How to Stop It)",
+      "id": "insertion-mechanics-and-edge-ride-up",
+      "paragraphs": [
+        "Because KMC Perfect Size relies on supple 50 μm film, high-friction matte outer sleeves can grip the open top edge and push the raw card upward during insertion. Dragon Shield's 60 μm Clear and Smoke sleeves resist that buckling naturally thanks to stiffer side seams and firmer lip tension.",
+        "When loading KMC Perfect Size into snug outers, slide a sacrificial bulk card behind the inner-sleeved card, push both together to the bottom of the outer sleeve, and pull out the helper card. Alternatively, Dragon Shield Sealable locks the card inside its folded flap so zero ride-up occurs."
+      ]
+    },
+    {
+      "heading": "Cost-Per-Sleeve Math Across Single Packs and Bulk Bundles",
+      "id": "cost-per-card-and-bundle-math",
+      "paragraphs": [
+        "At single-pack Amazon pricing ($4.50 to $7.00 per 100ct), KMC Perfect Size and Dragon Shield Perfect Fit Clear sit within roughly two cents per sleeve. Step up to KMC's 300ct (3-pack) or 1,000ct (10-pack) bundles, however, and per-card cost routinely drops to 3.0¢–3.8¢.",
+        "For a 540-card Cube or half a dozen Commander decks, KMC bulk bundles save $15 to $25 without sacrificing optical clarity or archival safety. Paying $6 to $8 for a single pack of Sealables or Smoke makes sense only where four-sided sealing or light-outer opacity solves a concrete risk."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Slightly, yes—mostly in how their 50 μm walls hug the card face. Both KMC Perfect Size and Dragon Shield Perfect Fit share a 64×89 mm cut for 63×88 mm cards, yet KMC feels more supple and form-fitting right out of the pack. Dragon Shield's 60 μm Clear and Smoke sleeves feel marginally roomier at the mouth because the stiffer plastic holds its rectangular shape.",
+      "question": "Do KMC Perfect Size sleeves fit tighter than Dragon Shield Perfect Fit?"
+    },
+    {
+      "answer": "They fit most roomy 100+ deck boxes, though ultra-snug hard cases run tight. Because Sealables use 50 μm polypropylene across the main sleeve body, the center of the deck stays slim. However, the tucked flap adds a third layer of film along one end, creating mild wedge taper. Compressing the deck overnight and using a Satin Tower solves clearance issues.",
+      "question": "Are Dragon Shield Perfect Fit Sealable sleeves too thick for 100-card Commander decks?"
+    },
+    {
+      "answer": "Not completely on stark white or bright yellow single-layer Mattes, though it reduces bleed-through substantially. Smoke dampens scuffed backs, edge wear, and mild ink contrast inside most colored outer sleeves. If you run double-faced cards in light sleeves at sanctioned tournaments, pair your inner sleeves with Dragon Shield Dual Matte outers featuring a black interior or use official checklist cards.",
+      "question": "Does Dragon Shield Perfect Fit Smoke make light-colored outer sleeves fully opaque?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-one-piece-tcg-card-sleeves",
+    "flesh-and-blood-sleeve-size-guide",
+    "best-sealable-and-side-loading-inner-sleeves",
+    "digimon-and-dragon-ball-tcg-sleeve-guide",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "KMC Perfect Size 100ct",
+    "Dragon Shield Perfect Fit Clear 100ct",
+    "Dragon Shield Perfect Fit Smoke 100ct",
+    "Dragon Shield Perfect Fit Sealable"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall & Value",
+      "bestFor": "Double-sleeved Commander decks and tight boxes",
+      "brand": "KMC",
+      "cons": [
+        "Cards can ride upward when sliding into snug outer sleeves",
+        "Occasional minor length variance across older and newer batches"
+      ],
+      "dimensionsOrCapacity": "64×89 mm (fits 63×88 mm standard TCG)",
+      "name": "KMC Perfect Size 100ct",
+      "packCount": "100 inner sleeves",
+      "priceTier": "Budget ($4–$6 / pack)",
+      "pros": [
+        "Slim 50 μm profile fits tight 100+ deck boxes",
+        "Lowest per-sleeve cost in 3-pack and 10-pack bundles",
+        "Clear front preserves foil luster and sharp text"
+      ],
+      "queryES": "KMC Perfect Size 100 fundas interiores cartas",
+      "queryUS": "KMC Perfect Size 100ct card sleeves",
+      "rivalComparison": "Compared with Dragon Shield Perfect Fit Clear 100ct, KMC's 50 μm walls shave roughly 2 mm off a 100-card deck and cost 20% to 35% less in multi-packs. However, Dragon Shield's stiffer 60 μm plastic resists buckling, so KMC demands gentler handling when loading tight outer sleeves.",
+      "summary": "Manufactured in Japan, KMC Perfect Size 100ct sets the baseline for double-sleeving Magic: The Gathering, Pokémon, and One Piece decks. Cut to 64×89 mm for 63×88 mm standard cards, it hugs card borders tightly with roughly 1 mm of top margin. Its 50-micron (0.05 mm) acid-free, PVC-free polypropylene film minimizes bulk, allowing a double-sleeved 100-card Commander stack to compress into snug cases like an Ultimate Guard Boulder 100+. Ultrasonic side welds resist splitting under repeated resleeving, while low-static clarity preserves foil brightness. Because the top stays unsealed, sliding inverted cards into tight matte outer sleeves requires steady finger tension or a sacrificial helper card to stop the inner card from riding upward.",
+      "thicknessOrMaterial": "50 μm archival PVC-free polypropylene"
+    },
+    {
+      "badge": "Easiest Outer Insertion",
+      "bestFor": "Frequent resleeving into tight outer sleeves",
+      "brand": "Dragon Shield",
+      "cons": [
+        "Adds ~2 mm extra stack height on 100-card builds",
+        "Traps air pockets longer after initial double-sleeving"
+      ],
+      "dimensionsOrCapacity": "64×89 mm (fits 63×88 mm standard TCG)",
+      "name": "Dragon Shield Perfect Fit Clear 100ct",
+      "packCount": "100 inner sleeves",
+      "priceTier": "Mid-Range ($5–$7 / pack)",
+      "pros": [
+        "60 μm stiffness prevents corner folding during insertion",
+        "Consistent cut tolerances reduce uneven top edges",
+        "Strong side seams handle thick modern foil cards cleanly"
+      ],
+      "queryES": "Dragon Shield Perfect Fit Clear 100 fundas",
+      "queryUS": "Dragon Shield Perfect Fit Clear 100ct",
+      "rivalComparison": "Against KMC Perfect Size 100ct, Dragon Shield Clear trades compact stack height for noticeably firmer edges and faster outer-sleeve insertion. While KMC squeezes more easily into tight 100+ hard cases, Dragon Shield resists lip curling if you swap sleeved singles frequently between decks and binders.",
+      "summary": "Dragon Shield Perfect Fit Clear 100ct prioritizes structural stiffness by using 60-micron (0.06 mm) PVC-free, acid-free polypropylene instead of standard 50-micron film. Built on a 64×89 mm footprint for 63×88 mm TCG cards, that extra 10 microns of wall thickness changes deck assembly immediately. Rather than folding when pressed inverted into fresh Dragon Shield Matte or Katana outer sleeves, the firmer mouth guides cards smoothly to the bottom without needing a helper card. Strong side seams handle thicker modern foil cardstock cleanly. The predictable trade-off is extra deck volume: freshly double-sleeved 100-card builds trap more air and sit roughly 2 mm taller until pressed flat overnight under weight.",
+      "thicknessOrMaterial": "60 μm archival PVC-free polypropylene"
+    },
+    {
+      "badge": "Best for Light Outers",
+      "bestFor": "Cutting back bleed-through in light outer sleeves",
+      "brand": "Dragon Shield",
+      "cons": [
+        "Not fully opaque alone on stark white standard Mattes",
+        "Adds the same ~2 mm deck bulk as Clear 60 μm"
+      ],
+      "dimensionsOrCapacity": "64×89 mm (fits 63×88 mm standard TCG)",
+      "name": "Dragon Shield Perfect Fit Smoke 100ct",
+      "packCount": "100 inner sleeves",
+      "priceTier": "Mid-Range ($6–$8 / pack)",
+      "pros": [
+        "Dampens back bleed-through under light or art sleeves",
+        "Clear front avoids muting foil artwork contrast",
+        "Stiff 60 μm walls load cleanly without crinkling"
+      ],
+      "queryES": "Dragon Shield Perfect Fit Smoke 100 fundas",
+      "queryUS": "Dragon Shield Perfect Fit Smoke 100ct",
+      "rivalComparison": "Compared with Dragon Shield Perfect Fit Clear 100ct, Smoke adds dark rear tinting to reduce light-sleeve transparency while matching its 60 μm stiffness and seam durability. It is not 100% opaque on its own, so competitive DFC decks in bright sleeves still benefit from Dual Matte outers.",
+      "summary": "Dragon Shield Perfect Fit Smoke 100ct uses the same 64×89 mm dimensions and 60-micron (0.06 mm) polypropylene film as the Clear variant, pairing a transparent front with a semi-opaque charcoal back. That tinted rear face cuts down contrast bleed-through from scuffed card backs or double-faced artwork inside lighter outer sleeves such as white, yellow, peach, or printed art Mattes. Front clarity stays sharp so foil treatments retain full contrast. Like the Clear 60 μm sleeve, its rigid edges seat cleanly inside matte outers without corner crinkling, though the thicker plastic still adds minor deck height and holds trapped air pockets until compressed inside a snug deck box.",
+      "thicknessOrMaterial": "60 μm clear front / smoke-tinted back PP"
+    },
+    {
+      "badge": "Max 4-Edge Protection",
+      "bestFor": "High-value staples, foils, and spill-prone tables",
+      "brand": "Dragon Shield",
+      "cons": [
+        "Tucked flap creates slight wedge taper at one end",
+        "Takes roughly twice as long to sleeve a 100-card deck"
+      ],
+      "dimensionsOrCapacity": "64×89 mm + fold-in flap",
+      "name": "Dragon Shield Perfect Fit Sealable",
+      "packCount": "100 inner sleeves",
+      "priceTier": "Mid-Range ($6–$8 / pack)",
+      "pros": [
+        "Four-sided containment with zero glue or adhesive",
+        "Card never slides out when loading tight outer sleeves",
+        "50 μm body keeps mid-card thickness close to KMC"
+      ],
+      "queryES": "Dragon Shield Perfect Fit Sealable 100 fundas",
+      "queryUS": "Dragon Shield Perfect Fit Sealable 100ct",
+      "rivalComparison": "Unlike KMC Perfect Size 100ct, which leaves one card edge exposed inside the outer sleeve, Dragon Shield Sealable locks down all four sides with zero adhesive. KMC remains faster to sleeve and stacks flatter across 100 cards, whereas Sealable dominates for high-value foils and humid environments.",
+      "summary": "Dragon Shield Perfect Fit Sealable eliminates the exposed opening found on traditional open-top inner sleeves. Cut to 64×89 mm from 50-micron (0.05 mm) PVC-free polypropylene, it features an integrated top flap that folds completely inside the sleeve behind the card back. That adhesive-free closure seals all four borders against moisture, dust, and accidental spills without risking sticky residue on mint cards. Pushing sealed cards into tight outer sleeves feels effortless because the locked flap keeps cardboard from sliding upward. The main compromise is slight wedge thickening along the tucked edge plus slower sleeving speed across large 100-card Commander lists or 540-card Cubes.",
+      "thicknessOrMaterial": "50 μm archival PVC-free polypropylene"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose Between KMC Perfect Size and Dragon Shield Perfect Fit",
+    "paragraphs": [
+      "Start with outer-sleeve compatibility and card tolerances. Standard Magic: The Gathering, Pokémon, One Piece, and Lorcana cards measure 63×88 mm, and every model here uses a 64×89 mm body to hug that footprint. If you prefer snug outer sleeves like KMC Hyper Matte or Ultra Pro Eclipse, KMC Perfect Size's 50 μm walls prevent stretching the outer seams. With roomier Dragon Shield Matte or Ultimate Guard Katana outers, both 50 μm and 60 μm inner sleeves slide in cleanly.",
+      "Next, match micron gauge to your deck size and deck box clearance. On 60-card Constructed decks, the extra ~1.2 mm added by Dragon Shield Perfect Fit Clear or Smoke barely registers. On 100-card Commander lists, however, 50 μm KMC Perfect Size keeps compressed stack height closer to 65–67 mm, fitting compact Boulder 100+ cases without pinching corner sleeves against the lid. Dragon Shield Sealable sits between them: 50 μm center thickness with mild extra taper along the tucked edge.",
+      "Finally, weigh environmental risk against sleeving speed. Open-top inner sleeves (KMC Perfect Size, Dragon Shield Clear, and Dragon Shield Smoke) guard against surface scuffs and shuffle wear while keeping deck assembly brisk. If you play near drinks, store cards in humid rooms, or protect Reserve List staples, Dragon Shield Sealable delivers true four-edge containment without glue. Reserve Smoke specifically for translucent white, yellow, or pastel outer sleeves where back bleed-through could reveal worn cards."
+    ]
+  }
+}

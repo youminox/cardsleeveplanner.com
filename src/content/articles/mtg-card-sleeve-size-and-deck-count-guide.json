@@ -1,0 +1,175 @@
+{
+  "id": 33,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "mtg-card-sleeve-size-and-deck-count-guide",
+  "primaryKeyword": "mtg card sleeve size",
+  "secondaryKeywords": [
+    "mtg card sleeve size chart",
+    "mtg card sleeve size guide",
+    "63×88 mm · mtg formats",
+    "tcg card sleeves archival"
+  ],
+  "title": "Magic: The Gathering Card Sleeve Size & Deck Count Guide",
+  "metaDescription": "Exact 63×88 mm MTG sleeve sizing for 60-card Constructed, 100-card Commander, double-sleeving stack height, and oversized Planechase cards.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1203,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm · MTG Formats",
+  "directAnswer": "Magic: The Gathering cards measure 63×88 mm (2.5×3.5 inches) and require Standard Size TCG sleeves measuring 66×91 mm outer and 64×89 mm inner for double-sleeving. One 100-count box covers a 100-card Commander deck or a 75-card Constructed list (60 main plus 15 sideboard), while 120-micron opaque backs ensure tournament-legal double-faced card protection with zero back bleed-through.",
+  "keyTakeaways": [
+    "Standard Fit Only: MTG cards measure 63×88 mm (2.5×3.5 in); never buy Japanese-size sleeves (59×86 mm), which bow card edges.",
+    "Pack Math: One 100-count box covers 75-card Constructed (25 spares) or 100-card Commander decks.",
+    "Double-Sleeve Pair: Combine 64×89 mm KMC Perfect Size Inner sleeves with 66×91 mm Dragon Shield Dual Matte outers for moisture and MDFC protection.",
+    "Box Clearance: Double-sleeved 100-card Commander decks compress to 67–72 mm, requiring an oversized 100+ XL deck box."
+  ],
+  "comparisonTable": {
+    "caption": "MTG Card Sleeve Size Chart & Format Pack Math",
+    "headers": [
+      "MTG Format",
+      "Card Count",
+      "Sleeve Size (Outer / Inner)",
+      "100-Count Boxes",
+      "Compressed Stack"
+    ],
+    "rows": [
+      [
+        "Commander (EDH)",
+        "100 (+ tokens)",
+        "66×91 mm / 64×89 mm",
+        "1 box (+ spare pack)",
+        "~56 mm single / ~67 mm double"
+      ],
+      [
+        "Standard & Pioneer",
+        "75 (60 + 15 SB)",
+        "66×91 mm / 64×89 mm",
+        "1 box (25 spares)",
+        "~42 mm single / ~50 mm double"
+      ],
+      [
+        "Modern, Legacy, Vintage",
+        "75 (60 + 15 SB)",
+        "66×91 mm / 64×89 mm",
+        "1 box (25 spares)",
+        "~42 mm single / ~50 mm double"
+      ],
+      [
+        "Pauper",
+        "75 (60 + 15 SB)",
+        "66×91 mm / 64×89 mm",
+        "1 box (25 spares)",
+        "~42 mm single / ~50 mm double"
+      ],
+      [
+        "Draft & Sealed",
+        "40–45 (+ lands)",
+        "66×91 mm / 64×89 mm",
+        "1 box (2 decks)",
+        "~24 mm single / ~29 mm double"
+      ],
+      [
+        "360-Card Cube",
+        "520 (360 + 160 lands)",
+        "66×91 mm / 64×89 mm",
+        "6 boxes (80 spares)",
+        "~290 mm single / ~350 mm double"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Raw MTG card: 63.5×88.9 mm (63×88 mm nominal), ~0.31 mm thick.",
+        "Inner sleeve: 64×89 mm, 50 microns (2 mil) per wall.",
+        "Outer sleeve: 66×91 mm, 100–120 microns (4–4.7 mil) per wall."
+      ],
+      "heading": "MTG Card Sleeve Size Guide: Exact Dimensions and Tolerances",
+      "id": "mtg-card-sleeve-size-guide-and-tolerances",
+      "paragraphs": [
+        "Every Magic: The Gathering card—from Alpha to modern Play Boosters—uses the standard 63×88 mm (2.5×3.5 inch) trading card footprint. On an mtg card sleeve size chart, look for Standard Size sleeves measuring 66×91 mm on the exterior. That extra 3 mm creates a 1.5 mm side margin and 2–3 mm top lip so card edges never poke above the weld.",
+        "Avoid Japanese Size (Small Size) sleeves built for 59×86 mm Yu-Gi-Oh! cards. Forcing an MTG card into a 62×89 mm Japanese sleeve bows the cardstock and splits seams. Oversize Planechase or Archenemy promos require 89×127 mm sleeves instead."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Freshly double-sleeved 100-card decks balloon to nearly 80 mm tall. Split the deck into two 50-card piles under a heavy hardcover book overnight to expel micro-air pockets before boxing.",
+        "title": "Pro Tip: Pressing Out Trapped Air"
+      },
+      "heading": "Double-Sleeving Setup: KMC Perfect Size Inner and Dragon Shield Dual Matte",
+      "id": "double-sleeving-kmc-perfect-size-and-dragon-shield-dual-matte",
+      "paragraphs": [
+        "For Commander staples, Reserve List duals, or foils, double-sleeving builds a 360-degree dust and spill seal. Pair KMC Perfect Size Inner sleeves (64×89 mm, 50 microns) with Dragon Shield Dual Matte outer sleeves (66×91 mm, 120-micron textured polypropylene). Load cards top-down into the inner sleeve, then slide upside-down into the outer sleeve.",
+        "KMC Perfect Size Inner sleeves maintain tight 64 mm side tolerances so they stay seated during insertion. Combined with Dragon Shield Dual Matte sleeves, you get clean mash shuffling plus a dark, opaque interior backing."
+      ]
+    },
+    {
+      "bullets": [
+        "Limited (Draft/Sealed): One 100-count box sleeves two 40–45 card decks with spares.",
+        "Constructed (60+15): One 100-count box covers 75 cards plus 25 replacements.",
+        "Commander (100): Buy one box per deck, plus a matching-color spare box for frequent play."
+      ],
+      "heading": "MTG Formats: Deck Counts and Sleeve Pack Math",
+      "id": "deck-counts-and-sleeve-pack-math",
+      "paragraphs": [
+        "Outer TCG sleeves ship in 100-count boxes or 50-count packs. A 60-card Constructed deck (Standard, Pioneer, Modern, Legacy, Vintage, or Pauper) plus a 15-card sideboard totals 75 cards, leaving 25 spare sleeves per 100-count box for split corners or tokens.",
+        "Commander decks require 100 cards exact. While Dragon Shield Dual Matte boxes often include one or two factory spares, one split sleeve mid-game leaves you short without a backup box. Cube builders sleeving 360 cards plus 160 basic lands (520 total) need six 100-count boxes for 80 identical spares."
+      ]
+    },
+    {
+      "heading": "Stack Height Math and Deck Box Clearance Realities",
+      "id": "stack-height-and-deck-box-fit-realities",
+      "paragraphs": [
+        "An unsleeved MTG card measures ~0.31 mm thick, putting a 100-card deck at 31 mm. Adding 120-micron outer sleeves expands 100 cards to ~56 mm, while adding 50-micron KMC Perfect Size Inner sleeves pushes the compressed stack to 67–72 mm.",
+        "Standard 100-card plastic boxes and Bundle insert trays offer only 58–62 mm of internal depth, pinching corners on double-sleeved Commander decks. Always choose an oversized 100+ XL deck box with 75–82 mm internal depth."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When buying multiple boxes for a 360-card Cube or shared Modern staples, order them together and verify matching batch numbers on the bottom flap to avoid subtle shade differences.",
+        "title": "Collector Note: Match Factory Dye Lots"
+      },
+      "heading": "Archival Polypropylene Specs and Double-Faced Card Opacity",
+      "id": "archival-polypropylene-and-mdfc-opacity",
+      "paragraphs": [
+        "Long-term storage demands tcg card sleeves archival specs: 100% polypropylene, acid-free, and PVC-free. Polyvinyl chloride (PVC) penny sleeves or cheap binder sheets leach plasticizers over time, clouding foils and lifting 1990s ink. Both KMC Perfect Size Inner and Dragon Shield Dual Matte use archival polypropylene.",
+        "Modern sets also lean heavily on Modal Double-Faced Cards (MDFCs). Under tournament rules, translucent backs that reveal card outlines are illegal unless you use checklist cards. Dual-layer sleeves with an integrated black interior stop back bleed-through."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Magic: The Gathering cards measure 63×88 mm (2.5×3.5 inches) and use Standard Size TCG outer sleeves measuring 66×91 mm. If you want to double-sleeve rare staples or foils, add a 64×89 mm inner sleeve such as KMC Perfect Size Inner before inserting into the outer sleeve. Never purchase Japanese or Small Size sleeves (62×89 mm outer), which are built for Yu-Gi-Oh! cards and will bend or damage MTG edges.",
+      "question": "What size sleeves do Magic: The Gathering cards use?"
+    },
+    {
+      "answer": "A 60-card Constructed deck (Standard, Pioneer, Modern, Legacy, or Pauper) with a full 15-card sideboard totals 75 cards, so one 100-count box covers the entire deck with 25 spares. A 100-card Commander deck also fits inside a single 100-count box, though keeping a second matching box on hand prevents tournament-night shortages if a sleeve corner splits or you need matching sleeves for extra tokens.",
+      "question": "How many sleeves do you need for a 60-card or Commander MTG deck?"
+    },
+    {
+      "answer": "Usually no. Most standard 100-card deck boxes have around 58–62 mm of internal depth, designed for 100 single-sleeved cards (~56 mm). Once you add 50-micron inner sleeves inside 120-micron outer sleeves like Dragon Shield Dual Matte, a compressed 100-card Commander stack measures 67–72 mm thick. Buy an oversized 100+ XL deck box with at least 75–82 mm of internal clearance so cards do not warp.",
+      "question": "Will a double-sleeved 100-card deck fit in a standard 100-card deck box?"
+    },
+    {
+      "answer": "Yes. In sanctioned Magic: The Gathering events, any sleeve back that lets the card rear or double-faced artwork show through under normal lighting is illegal unless you substitute checklist helper cards. Lighter matte sleeves often allow faint silhouettes to bleed through. Choosing dual-layer sleeves with an integrated black interior—such as Dragon Shield Dual Matte—guarantees 100% opacity without sacrificing smooth shuffle feel or archival PVC-free protection.",
+      "question": "Do you need opaque-back sleeves for double-faced Magic cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-mtg-card-sleeves",
+    "best-pokemon-card-sleeves",
+    "best-yugioh-japanese-size-card-sleeves",
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "KMC Perfect Size Inner"
+  ]
+}

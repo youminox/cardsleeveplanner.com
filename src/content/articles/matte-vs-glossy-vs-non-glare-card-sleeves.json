@@ -1,0 +1,163 @@
+{
+  "id": 229,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "matte-vs-glossy-vs-non-glare-card-sleeves",
+  "primaryKeyword": "matte vs glossy card sleeves",
+  "secondaryKeywords": [
+    "matte vs glossy card sleeves chart",
+    "matte vs glossy card sleeves guide",
+    "finish & foil optics",
+    "tcg card sleeves archival"
+  ],
+  "title": "Matte vs. Glossy vs. Non-Glare Card Sleeves Explained",
+  "metaDescription": "How front and back surface textures change foil vibrancy, glare on webcam games, deck sliding, and palm-sweat sticking.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-03",
+  "publishedAt": "2027-06-03",
+  "updatedAt": "2027-06-03",
+  "wordCount": 1251,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Finish & Foil Optics",
+  "directAnswer": "Matte, glossy, and non-glare card sleeves differ in front-window diffusion and back-panel texture. Standard 66 × 91 mm polypropylene sleeves run 100–120 microns (4–4.7 mil) thick per wall to fit 63.5 × 88.9 mm cards. Glossy fronts maximize foil brilliance and sharp text, while matte or non-glare fronts scatter overhead glare and stop sleeve stickiness, slightly muting holofoil contrast.",
+  "keyTakeaways": [
+    "Verify whether \"matte\" names the front or back: Ultra PRO Eclipse Matte has a non-glare front; Ultra PRO Eclipse Gloss has a glossy front.",
+    "Glossy fronts maximize foil shimmer and ink contrast, while non-glare fronts scatter store LEDs and webcam glare.",
+    "Both finishes offer equal archival safety when made from acid-free, PVC-free polypropylene at 100–120 microns (4–4.7 mil).",
+    "Double-sleeved 100-card Commander decks compress to ~64–66 mm tall, fitting 100+ deck boxes once trapped air is pressed out."
+  ],
+  "comparisonTable": {
+    "caption": "Matte vs. Glossy Card Sleeves Chart: Finish & Foil Optics, Dimensions, and Pack Math",
+    "headers": [
+      "Finish / Model",
+      "Front Window",
+      "Back Panel",
+      "Foil & Glare Optics",
+      "Dimensions & Gauge",
+      "Pack Math (75 / 100 Cards)"
+    ],
+    "rows": [
+      [
+        "Ultra PRO Eclipse Matte",
+        "Diffused non-glare",
+        "Textured matte opaque",
+        "Zero glare; muted holofoil pop",
+        "66 × 91 mm, ~100 µm (4 mil)",
+        "100-ct: 25 spares / 0 spares"
+      ],
+      [
+        "Ultra PRO Eclipse Gloss",
+        "Crystal-clear gloss",
+        "Textured matte opaque",
+        "Full foil pop; overhead glare",
+        "66 × 91 mm, ~100 µm (4 mil)",
+        "100-ct: 25 spares / 0 spares"
+      ],
+      [
+        "Matte-Back / Gloss-Front",
+        "Crystal-clear gloss",
+        "Pebbled matte",
+        "Sharp text & foils; reflects LEDs",
+        "66 × 91 mm, 100–120 µm",
+        "100-ct: 1 pack (75) / 2 packs (100)"
+      ],
+      [
+        "Full Non-Glare Matte",
+        "Micro-etched diffused",
+        "Pebbled matte",
+        "Webcam-safe; softer blacks",
+        "66 × 91 mm, 100–120 µm",
+        "100-ct: 1 pack (75) / 2 packs (100)"
+      ],
+      [
+        "Japanese-Size (Matte / Gloss)",
+        "Gloss or non-glare",
+        "Textured matte",
+        "Matches front window finish",
+        "62 × 89 mm (fits 59 × 86 mm)",
+        "60-ct: 5 spares (55-card deck)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Glossy Front: Preserves 90%+ light transmission, deep ink contrast, and rainbow foil pop; reflects ceiling lights.",
+        "Non-Glare / Matte Front: Micro-etched film scatters overhead glare; softens dark artwork and foil sparkle slightly.",
+        "Textured Matte Back: Adds micro air-channels that stop sleeve stickiness during rapid mash shuffling."
+      ],
+      "heading": "Finish & Foil Optics: Matte vs. Glossy vs. Non-Glare Naming",
+      "id": "finish-and-foil-optics-defined",
+      "paragraphs": [
+        "Before comparing matte vs glossy card sleeves, verify which panel a brand is labeling. Across tabletop manufacturers, \"matte\" carries two distinct meanings. Most tournament sleeves reserve matte for a pebbled back panel that slides smoothly during mash shuffles, while keeping a mirror-flat glossy front window.",
+        "Ultra PRO separates both surfaces in its flagship line. Ultra PRO Eclipse Matte pairs an anti-glare frosted front with a textured matte back, whereas Ultra PRO Eclipse Gloss keeps the identical textured back and opaque black inner layer with a crystal-clear glossy front. Checking both specs prevents mismatched finish & foil optics."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Slide high-value cards into 64 × 89 mm (0.05 mm wall) crystal-clear inner sleeves before using Ultra PRO Eclipse Matte or Ultra PRO Eclipse Gloss outers. When an outer front clouds or scuffs, resleeve the deck without exposing raw card edges to sweat or dust.",
+        "title": "Archival Pro-Tip: Keep Foils Protected During Outer Swaps"
+      },
+      "heading": "TCG Card Sleeves Archival Safety and Surface Durability",
+      "id": "archival-protection-and-surface-wear",
+      "paragraphs": [
+        "Chemically, matte and glossy sleeves provide equal tcg card sleeves archival protection when molded from acid-free, PVC-free polypropylene. Unlike PVC plasticizers that damage 12 pt (0.305 mm) cardstock and lift ink, inert polypropylene preserves borders in dry storage regardless of front finish.",
+        "Surface wear separates them quickly at the table. Glossy fronts reveal fingernail scuffs, hairline scratches, and thumbprints within a few rounds because every blemish interrupts a flat reflection. Non-glare fronts disguise light play scuffs behind their etched texture, though heavy play eventually polishes smooth spots into the frosted window."
+      ]
+    },
+    {
+      "bullets": [
+        "75-Card Constructed Deck: 1 × 100-count pack leaves 25 spares; single-sleeved stack ≈ 39 mm.",
+        "100-Card Commander Deck: 2 × 100-count packs leave 100 spares; double-sleeved pressed stack ≈ 65 mm.",
+        "Japanese-Size Deck (62 × 89 mm sleeves for 59 × 86 mm cards): 1 × 60-count pack covers 55 cards."
+      ],
+      "heading": "Pack Math, Stack Height, and Deck Box Fit Realities",
+      "id": "pack-math-and-deck-box-fit",
+      "paragraphs": [
+        "Standard outer sleeves measure 66 × 91 mm (2.60 × 3.58 in) for 63.5 × 88.9 mm cards, with 100–120 micron (4–4.7 mil) walls. Single-sleeved cards run ~0.51 mm thick; adding a 50-micron inner sleeve brings compressed cards to ~0.64 mm, pushing 75-card stacks from ~39 mm to ~48 mm.",
+        "Deck boxes feel that difference immediately. Standard 80+ boxes top out near 45–50 mm internal depth, making double-sleeved 75-card stacks tight around rigid dividers. Double-sleeved 100-card Commander decks compress to ~64–66 mm—barely fitting standard 100+ tray inserts (68–72 mm deep) after trapped air is pressed out. Because Eclipse packs hold 100 sleeves, Commander players need two packs for spares."
+      ]
+    },
+    {
+      "heading": "Choosing by Table Lighting, Webcam Play, and Foil Optics",
+      "id": "table-lighting-webcam-and-foil-optics",
+      "paragraphs": [
+        "In this matte vs glossy card sleeves guide, match your sleeve finish to your primary play environment. Bright game-store LEDs and overhead fluorescents bounce straight off glossy sleeves, forcing constant card tilting. On remote webcam setups like SpellTable, specular hotspots from desk lamps wash out glossy fronts and break card-recognition scanners, making Ultra PRO Eclipse Matte or another non-glare front essential.",
+        "For in-person showcase decks, glossy fronts remain unmatched. Textured Pokémon full-arts, etched Magic foils, and Flesh and Blood Cold Foils depend on crisp directional reflection—Ultra PRO Eclipse Gloss delivers that full metallic shimmer alongside a textured matte shuffle back. Meanwhile, both Eclipse finishes use an opaque black inner layer for double-faced tournament legality.",
+        "For side-loading binder storage, avoid placing a non-glare sleeve inside a matte pocket. Double diffusion compounds haze; pair clear inner sleeves or glossy fronts with clear binder sheets to keep pages crisp."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, matte or non-glare front windows noticeably mute foil shimmer and deep black ink contrast. Because their micro-etched surface scatters light rather than transmitting it straight through, rainbow holofoils, cold foils, and textured full-art cards lose roughly 10–15% of their perceived brilliance. If your sleeve only has a textured matte back with a glossy front—such as Ultra PRO Eclipse Gloss—your foils retain full visual pop while still giving you effortless mash shuffling.",
+      "question": "Do matte card sleeves dull foil cards compared to glossy sleeves?"
+    },
+    {
+      "answer": "Both models measure 66 × 91 mm (standard size), include 100 archival-safe polypropylene sleeves per pack, and feature the exact same pebbled matte back with an opaque black inner layer for double-faced cards. The sole difference is the front viewing window: Ultra PRO Eclipse Matte uses an anti-glare, lightly frosted front to eliminate overhead reflections, while Ultra PRO Eclipse Gloss uses a crystal-clear glossy front for maximum artwork vibrancy and foil clarity.",
+      "question": "What is the difference between Ultra PRO Eclipse Matte and Ultra PRO Eclipse Gloss?"
+    },
+    {
+      "answer": "Both finishes perform equally well for double-sleeving as long as the outer sleeve measures 66 × 91 mm and uses a textured matte back for stable stacking. A double-sleeved 100-card deck in 100-micron outers and 50-micron inners compresses to roughly 64–66 mm tall, fitting most 100+ deck boxes once air is pressed out. Choose non-glare matte fronts for webcam Commander tables or glossy fronts if your deck features high-end foils.",
+      "question": "Are glossy or matte sleeves better for double-sleeving a 100-card Commander deck?"
+    },
+    {
+      "answer": "Chemically, both finishes provide identical archival safety when made from acid-free, PVC-free polypropylene at 100–120 microns (4–4.7 mil) per wall. Neither finish blocks UV rays completely unless explicitly UV-rated, so keep decks out of direct sunlight. Practically, textured matte backs resist slipping and edge wear better during shuffling, while non-glare fronts conceal minor play scratches longer than mirror-smooth glossy fronts, which show scuffs and fingerprints almost immediately.",
+      "question": "Do matte or non-glare card sleeves protect cards better than glossy sleeves?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mtg-card-sleeve-size-and-deck-count-guide",
+    "pokemon-card-sleeve-size-and-jumbo-guide",
+    "yugioh-card-sleeve-size-and-konami-rules",
+    "disney-lorcana-card-sleeve-size-guide",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Eclipse Matte",
+    "Ultra PRO Eclipse Gloss"
+  ]
+}

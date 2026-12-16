@@ -1,0 +1,173 @@
+{
+  "id": 145,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "kpop-photocard-pvc-free-sleeve-guide",
+  "primaryKeyword": "kpop photocard sleeve size",
+  "secondaryKeywords": [
+    "kpop photocard sleeve size chart",
+    "kpop photocard sleeve size guide",
+    "55×85 mm · acid-free",
+    "tcg card sleeves archival"
+  ],
+  "title": "K-Pop Photocard Sleeve Size & PVC-Free Double-Sleeving",
+  "metaDescription": "How to size 55×85 mm album photocards using 56×87 mm polypropylene inner sleeves and prevent yellow PVC binder damage.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "wordCount": 1359,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "55×85 mm · Acid-Free",
+  "directAnswer": "Most standard K-pop album photocards measure 55 × 85 mm (2.17 × 3.35 inches). For archival storage, pair a PVC-free, acid-free polypropylene inner sleeve sized at 56 × 87 mm—such as Sleeve Kings 56x87mm (60 microns)—with a 57.5 × 89 mm or 62 × 89 mm outer sleeve so cards stay centered inside 9-pocket binder pages.",
+  "keyTakeaways": [
+    "Standard Korean album photocards measure 55 × 85 mm, fitting cleanly inside 56 × 87 mm inner sleeves with 1 mm of total width clearance.",
+    "Avoid soft PVC or vinyl pockets; plasticizer migration causes yellowing, sticky transfer, and lifted matte or holographic photocard coatings.",
+    "Double-sleeving with a 60-micron inner and 100-micron outer sleeve adds 0.32 mm per card, keeping total thickness safe for 35 pt toploaders.",
+    "Outfitting a 360-card Vault X Exo-Tec 9-Pocket binder requires four 110-count packs of Sleeve Kings 56x87mm plus matching outer sleeves."
+  ],
+  "comparisonTable": {
+    "caption": "K-Pop Photocard Sleeve Size Chart, Conversions & Pack Math",
+    "headers": [
+      "Card Format / Layer",
+      "Card or Outer Size (mm)",
+      "Imperial (in)",
+      "Recommended Sleeve Size",
+      "Thickness & Material",
+      "Packs for 300 Cards"
+    ],
+    "rows": [
+      [
+        "Standard Album Photocard (Inner)",
+        "55 × 85 mm",
+        "2.17 × 3.35 in",
+        "56 × 87 mm (Sleeve Kings 56x87mm)",
+        "60 µm (2.4 mil) PVC-Free PP",
+        "3 packs (110/pack = 330)"
+      ],
+      [
+        "CR80 / Japanese Fanclub Card",
+        "54 × 86 mm",
+        "2.13 × 3.39 in",
+        "56 × 87 mm or 57.5 × 89 mm",
+        "60–100 µm Acid-Free PP",
+        "3–6 packs (55–110/pack)"
+      ],
+      [
+        "Compact Outer Double-Sleeve",
+        "57.5 × 89 mm",
+        "2.26 × 3.50 in",
+        "57.5 × 89 mm or 58 × 89 mm",
+        "100 µm (3.9 mil) Hard CPP",
+        "3–6 packs (50–100/pack)"
+      ],
+      [
+        "Japanese TCG Outer Sleeve",
+        "62 × 89 mm",
+        "2.44 × 3.50 in",
+        "62 × 89 mm Mini-TCG Outer",
+        "80–100 µm Archival PP",
+        "5–6 packs (50–60/pack)"
+      ],
+      [
+        "9-Pocket Binder Outer (Standard TCG)",
+        "66 × 91 mm",
+        "2.60 × 3.58 in",
+        "66 × 91 mm Archival Outer",
+        "100 µm Matte or Clear PP",
+        "3–6 packs (50–100/pack)"
+      ],
+      [
+        "Mini Tour / Polaroid Card",
+        "70 × 100 mm",
+        "2.76 × 3.94 in",
+        "72 × 102 mm (4-Pocket Page)",
+        "60–100 µm PVC-Free PP",
+        "3–6 packs (50–100/pack)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "K-Pop Photocard Dimensions and Sleeve Size Standards",
+      "id": "kpop-photocard-sleeve-size-standards",
+      "paragraphs": [
+        "Choosing the right kpop photocard sleeve size begins with measuring the card stock itself. Nearly all Korean album inclusions from SM, HYBE, JYP, and YG follow the 55 × 85 mm standard—roughly 2.17 × 3.35 inches printed on 300 to 350 gsm coated paperboard. When a sleeve is cut to the exact 55 mm card width, seam friction grips the edges and risks crimping corners during insertion.",
+        "An ideal inner sleeve adds 1 to 2 mm of tolerance on both axes. A 56 × 87 mm cut leaves 0.5 mm on each side and 2 mm above the top edge, protecting the card without awkward overhang. Keep a reliable kpop photocard sleeve size guide handy for non-album pulls as well: Japanese fanclub cards often match CR80 credit-card dimensions (54 × 86 mm), while concert trading cards frequently scale up to 70 × 100 mm."
+      ]
+    },
+    {
+      "callout": {
+        "body": "If an unbranded sleeve smells like a vinyl shower curtain, feels rubbery, or shows a milky blue-green tint along a stacked edge, quarantine it immediately. True polypropylene feels crisp, smells neutral, and creases cleanly rather than stretching.",
+        "title": "Pro Tip: Spot PVC Before Sleeving"
+      },
+      "heading": "Why PVC-Free, Acid-Free Sleeves Matter for Card Finishes",
+      "id": "pvc-free-archival-chemistry",
+      "paragraphs": [
+        "Exact millimeter tolerances mean little if the plastic degrades the ink. Budget stationery pockets and soft vinyl pages rely on polyvinyl chloride (PVC) blended with phthalate plasticizers. Over six to twenty-four months in warm rooms, those plasticizers leach onto glossy UV coatings, lifting matte laminate and fogging holographic foil.",
+        "Long-term 55×85 mm · acid-free storage requires 100% polypropylene (CPP or OPP) or polyethylene labeled PVC-free and acid-free. Collectors familiar with tcg card sleeves archival standards rely on virgin polypropylene because it stays chemically inert, resists yellowing, and delivers high optical clarity without gripping coated cardstock."
+      ]
+    },
+    {
+      "bullets": [
+        "Tight inner fit: 56 × 87 mm (60 µm) prevents internal card movement.",
+        "Compact outer fit: 57.5 × 89 mm (100 µm) preserves narrow margins for A5 4-pocket binders.",
+        "Wide outer fit: 62 × 89 mm or 66 × 91 mm fills standard 9-pocket binder slots cleanly."
+      ],
+      "heading": "Double-Sleeving Geometry and Thickness Math",
+      "id": "double-sleeving-technique-and-tolerances",
+      "paragraphs": [
+        "Double-sleeving seals all four edges against dust, humidity, and pocket friction. Slide the photocard top-down into a tight Sleeve Kings 56x87mm inner sleeve (60 microns, or 2.4 mil), then insert that sleeved card bottom-up into a stiffer 100-micron (3.9 mil) outer sleeve. Facing the openings in opposite directions keeps airborne dust off the top cardstock edge.",
+        "Thickness math dictates where double-sleeved cards fit. A 0.35 mm photocard inside a 60-micron inner (0.12 mm total) and a 100-micron outer (0.20 mm total) measures 0.67 mm thick. That clears standard 35 pt toploaders (0.89 mm internal slot) comfortably, whereas pairing two 100-micron layers reaches 0.75 mm and ultra-thick 200-micron shells exceed 1.15 mm—jamming rigid deck-box dividers and top-loading holders."
+      ]
+    },
+    {
+      "heading": "Binder Pocket Fit Realities and Real-World Pack Math",
+      "id": "binder-pocket-fit-and-pack-math",
+      "paragraphs": [
+        "Any kpop photocard sleeve size chart should account for binder pocket play. A Vault X Exo-Tec 9-Pocket zippered binder holds 360 cards across 20 double-sided pages, using side-loading 68 × 97 mm pockets built for 63.5 × 88 mm trading cards. Placing a solo 56 × 87 mm sleeved photocard into those pockets leaves 12 mm of empty horizontal space, letting cards tilt whenever pages turn.",
+        "Stepping the outer layer up to a 62 × 89 mm Japanese-size sleeve or a 66 × 91 mm tcg card sleeves archival outer centers the photocard firmly inside side-loading pockets. Run the pack math before opening albums: filling one 360-pocket binder takes four 110-count packs of Sleeve Kings 56x87mm (440 sleeves, leaving 80 spares) plus four 100-count packs—or seven 60-count packs—of outer sleeves."
+      ]
+    },
+    {
+      "heading": "Toploaders, Deck Boxes, and Safe Trade Shipping",
+      "id": "storage-boxes-toploaders-and-trade-prep",
+      "paragraphs": [
+        "Overflow duplicates and trade inventory often live in rigid storage boxes rather than binders. Before buying plastic deck boxes with narrow tray inserts, verify internal divider width: 66 × 91 mm outer sleeves require at least 69 mm of clearance, while compact 57.5 × 89 mm sleeves fit tighter board-game tuck boxes and A5 binders without curling corners.",
+        "When mailing trades, pair a fresh 56 × 87 mm polypropylene inner sleeve with a 35 pt PVC-free rigid toploader and a low-tack pull tab attached to the sleeve back. Never tape directly across a sleeve mouth; fold painter's tape over a sealed team bag outside the toploader so adhesive never contacts your card."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "For 55 × 85 mm Korean album photocards, 56 × 87 mm is the cleanest inner sleeve dimension. It leaves 0.5 mm of clearance on each side so coated cardstock slides in without edge friction, plus 2 mm at the top for full edge coverage. Avoid using 66 × 91 mm sleeves as a single layer—the extra 11 mm width lets smaller photocards rattle and tilt inside pockets.",
+      "question": "What is the best K-pop photocard sleeve size for standard album pulls?"
+    },
+    {
+      "answer": "Yes. Sleeve Kings 56x87mm sleeves are cut to 56 × 87 mm using 60-micron (2.4 mil) PVC-free polypropylene, giving standard 55 × 85 mm photocards a snug, zero-bow fit. Each pack contains 110 sleeves, making them economical for multi-member collections. If you prefer rigid single-layer sleeves without double-sleeving, choose a 100-micron sleeve, though 60 microns remains ideal as a thin inner barrier.",
+      "question": "Do Sleeve Kings 56x87mm sleeves fit 55 × 85 mm photocards without bending?"
+    },
+    {
+      "answer": "You can, provided you double-sleeve first. Because the Vault X Exo-Tec 9-Pocket uses side-loading 68 × 97 mm pockets built for standard trading cards, a solo 56 × 87 mm sleeve slides loosely inside each slot. Pairing a 56 × 87 mm inner sleeve with a 62 × 89 mm or 66 × 91 mm outer sleeve widens the footprint enough to sit securely against the black backing.",
+      "question": "Can I store 55 × 85 mm photocards inside a Vault X Exo-Tec 9-Pocket binder?"
+    },
+    {
+      "answer": "Check the original packaging for '100% Polypropylene,' 'PP,' 'CPP,' or 'PVC-free and acid-free' labeling. Without packaging, inspect the plastic closely: PVC sleeves feel softer and slightly tacky, carry a faint vinyl odor, and show a bluish tint along stacked edges. Polypropylene feels crisper, smells neutral, and stays optically clear. If a glossy photocard sticks to the pocket interior, swap the sleeve immediately.",
+      "question": "How do I tell if my existing photocard sleeves contain PVC?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings 56x87mm",
+    "Vault X Exo-Tec 9-Pocket"
+  ]
+}

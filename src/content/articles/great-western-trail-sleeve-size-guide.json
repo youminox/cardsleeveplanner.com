@@ -1,0 +1,164 @@
+{
+  "id": 261,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "great-western-trail-sleeve-size-guide",
+  "primaryKeyword": "great western trail card sleeve size",
+  "secondaryKeywords": [
+    "great western trail card sleeve size chart",
+    "great western trail card sleeve size guide",
+    "57.5×89 mm · 132+ cards",
+    "board game sleeves archival"
+  ],
+  "title": "Great Western Trail (1st & 2nd Ed) Card Sleeve Size Guide",
+  "metaDescription": "57.5×89 mm Standard American counts for GWT 2nd Edition (132), Rails to the North, Argentina, and New Zealand editions.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-05",
+  "publishedAt": "2027-07-05",
+  "updatedAt": "2027-07-05",
+  "wordCount": 1188,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "57.5×89 mm · 132+ Cards",
+  "directAnswer": "Both 1st and 2nd Editions of Great Western Trail use 56×87 mm (2.20×3.43 in) Standard American cards requiring 57.5×89 mm sleeves (Green Code). The 1st Edition base game holds 132 cards, while the 2nd Edition holds 162 cards. Buy two 110-count packs of 60-micron sleeves (2.4 mil) or three to four 50-count packs of 100-micron matte sleeves (3.9 mil).",
+  "keyTakeaways": [
+    "Universal Cut: All 1st Edition, 2nd Edition, and expansion cards measure 56×87 mm and take 57.5×89 mm (Green Code) sleeves.",
+    "Card Counts: 1st Edition uses 132 cards (160 with Rails to the North); 2nd Edition uses 162 cards.",
+    "Best Value: Two packs of Sleeve Kings Standard USA 57.5x89mm (220 sleeves) cover any base edition.",
+    "Matte Option: Gamegenic Matte Green Code requires 3 packs for 1st Edition or 4 packs for 2nd Edition."
+  ],
+  "comparisonTable": {
+    "caption": "Great Western Trail Card Sleeve Size Chart & Pack Math (57.5×89 mm · 132+ Cards)",
+    "headers": [
+      "Configuration",
+      "Cards",
+      "Sleeve Spec",
+      "Sleeve Kings 57.5x89mm",
+      "Gamegenic Matte Green",
+      "Sleeved Stack (60μm / 100μm)"
+    ],
+    "rows": [
+      [
+        "1st Edition Base Game",
+        "132",
+        "57.5×89 mm (2.26×3.50 in)",
+        "2 packs (220)",
+        "3 packs (150)",
+        "57 mm / 67 mm"
+      ],
+      [
+        "1st Ed + Rails to the North",
+        "160",
+        "57.5×89 mm (2.26×3.50 in)",
+        "2 packs (220)",
+        "4 packs (200)",
+        "69 mm / 82 mm"
+      ],
+      [
+        "2nd Edition Base Game",
+        "162",
+        "57.5×89 mm (2.26×3.50 in)",
+        "2 packs (220)",
+        "4 packs (200)",
+        "70 mm / 83 mm"
+      ],
+      [
+        "14-Card Starter Deck",
+        "14",
+        "57.5×89 mm (2.26×3.50 in)",
+        "In base order",
+        "In base order",
+        "6.0 mm / 7.2 mm"
+      ],
+      [
+        "25-Card Mid-Game Deck",
+        "25",
+        "57.5×89 mm (2.26×3.50 in)",
+        "In base order",
+        "In base order",
+        "10.8 mm / 12.8 mm"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card vs. Sleeve Spec: 56×87 mm raw cardstock pairs with 57.5×89 mm or 58×89 mm Green Code sleeves.",
+        "Skip 63.5×88 mm TCG Sleeves: Standard Magic-sized sleeves leave 7.5 mm of horizontal slop."
+      ],
+      "heading": "Great Western Trail Card Sleeve Size & Edition Counts",
+      "id": "card-dimensions-and-edition-counts",
+      "paragraphs": [
+        "In this Great Western Trail card sleeve size guide, every Great Western Trail card sleeve size query leads to a single footprint: the 56×87 mm (2.20×3.43 in) Standard American cut. Pairing these cards with 57.5×89 mm sleeves (2.26×3.50 in) gives a clean 1.5 mm side margin and 2 mm top lip. This dimension—57.5×89 mm · 132+ cards—applies uniformly across starter cattle, market cattle, and objective cards.",
+        "Edition choice dictates pack quantity rather than sleeve width. The 2016 1st Edition ships with 132 cards (expanding to 160 cards with Rails to the North). The 2021 2nd Edition increases the core box to 162 cards by adding the Simmental cattle breed and the Sam solo Automa deck."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Your 14-card starting herds shuffle four times more often than market or objective cards. Keep 10–15 leftover sleeves from your order inside the box so you can replace scuffed starter sleeves while keeping the same batch cut.",
+        "title": "Pro Tip: Save Spares for Starter Cattle"
+      },
+      "heading": "Pack Math and Recommended Sleeve Models",
+      "id": "pack-math-and-sleeve-models",
+      "paragraphs": [
+        "Because players cycle their personal cow decks constantly, sleeve thickness and pack counts matter. Thin 40-micron penny sleeves split quickly during mash shuffles, so serious collectors step up to 60-micron or 100-micron archival polypropylene to protect dark card backs without obscuring small breed icons or victory point badges.",
+        "For value, Sleeve Kings Standard USA 57.5x89mm offers 110 sleeves per pack at 60 microns (2.4 mil). Two packs yield 220 sleeves, easily covering either the 132-card 1st Edition or 162-card 2nd Edition with spares. For glare-free heft, Gamegenic Matte Green Code sleeves measure 58×89 mm at 100 microns (3.9 mil) in 50-count packs—requiring 3 packs for 1st Edition and 4 packs for 2nd Edition."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When using 100-micron Gamegenic Matte Green Code sleeves in the 2nd Edition plastic tray, distribute cards across two wells rather than cramming one trough—tight vertical compression can bow card edges.",
+        "title": "2nd Edition Insert Clearance Check"
+      },
+      "heading": "Stack Height Math and Box Insert Fit",
+      "id": "stack-height-and-box-insert-fit",
+      "paragraphs": [
+        "Sleeving 132 to 162 cards noticeably changes deck height. Standard ~0.31 mm cards grow by 0.12 mm per card in 60-micron sleeves, pushing a 2nd Edition collection from 50 mm unsleeved to 70 mm stacked. In 100-micron matte sleeves (+0.20 mm per card), that 162-card set reaches 83 mm, so splitting the tall cattle market stack on the table prevents sliding.",
+        "Insert fit also differs by edition. The 1st Edition uses a basic cardboard spacer with open room for deck boxes or bags. The 2nd Edition uses a molded plastic insert whose card wells fit 57.5×89 mm and 58×89 mm widths cleanly, though 100-micron stacks run slightly tall unless you move the Sam deck into an adjacent slot."
+      ]
+    },
+    {
+      "bullets": [
+        "Single-Batch Consistency: Never mix sleeve brands inside the cattle deck; slight height variations create noticeable edges.",
+        "Load Orientation: Sleeve cards from the bottom so the open edge sits away from palm moisture."
+      ],
+      "heading": "Board Game Sleeves Archival Care for High-Wear Decks",
+      "id": "board-game-sleeves-archival-care",
+      "paragraphs": [
+        "Good board game sleeves archival habits preserve both card value and fair gameplay. Great Western Trail relies on dark, solid-ink borders across all card backs; without protection, fingernail nicks on high-point Texas Longhorns or objective cards act as unintentional marked cards during hand management and hidden draws.",
+        "Both Sleeve Kings Standard USA 57.5x89mm and Gamegenic Matte Green Code use acid-free, PVC-free polypropylene that resists yellowing and sticky plasticizer migration. Keep sleeved stacks compressed under a flat weight overnight after first sleeving to purge trapped air pockets before boxing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Both the 2016 1st Edition and 2021 2nd Edition use 56×87 mm Standard American cards, meaning 57.5×89 mm (or 58×89 mm Green Code) sleeves fit every card in both boxes. The only difference is card quantity: 1st Edition contains 132 cards, whereas 2nd Edition contains 162 cards after adding the Simmental breed and Sam solo Automa deck. You can reuse the exact same sleeve SKU across both editions.",
+      "question": "Do Great Western Trail 1st Edition and 2nd Edition use the exact same sleeve size?"
+    },
+    {
+      "answer": "You need exactly two packs for any single base edition. Because Sleeve Kings Standard USA 57.5x89mm ships with 110 sleeves per pack, two packs deliver 220 sleeves—more than enough for the 132-card 1st Edition (88 spares), the 160-card 1st Edition plus Rails to the North (60 spares), or the 162-card 2nd Edition (58 spares). Those leftover sleeves are ideal for replacing worn starter cattle sleeves later.",
+      "question": "How many packs of Sleeve Kings Standard USA 57.5x89mm do I need?"
+    },
+    {
+      "answer": "Yes, with minor organization adjustments for thicker sleeves. The 2nd Edition molded insert accepts 57.5×89 mm and 58×89 mm sleeve widths cleanly without pinching corners. If you use 60-micron sleeves like Sleeve Kings, all 162 cards sit comfortably inside the card compartments. If you choose 100-micron Gamegenic Matte Green Code sleeves, split the Sam solo deck and objective cards across adjacent wells so the box lid closes flat.",
+      "question": "Will sleeved cards fit inside the Great Western Trail 2nd Edition plastic insert?"
+    },
+    {
+      "answer": "Choose 60-micron clear sleeves like Sleeve Kings Standard USA 57.5x89mm if you want lower cost, tighter 2nd Edition insert fit, and vivid artwork clarity at two packs per game. Choose 100-micron Gamegenic Matte Green Code sleeves if you play under bright overhead lights and want anti-glare visibility, zero deck-slide on the table, and stiffer mash-shuffle durability—just budget for three packs (1st Edition) or four packs (2nd Edition).",
+      "question": "Should I choose 60-micron clear or 100-micron matte sleeves for Great Western Trail?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-standard-card-game-sleeves-635x88",
+    "gamegenic-and-fantasy-flight-sleeve-color-codes-chart",
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Gamegenic Matte Green Code"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": 296,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "bohnanza-wizard-five-crowns-sleeve-sizes",
+  "primaryKeyword": "bohnanza card sleeve size",
+  "secondaryKeywords": [
+    "bohnanza card sleeve size chart",
+    "bohnanza card sleeve size guide",
+    "57.5×89 mm · bridge fit",
+    "board game sleeves archival"
+  ],
+  "title": "Bohnanza, Five Crowns & Wizard Card Sleeve Size Guide",
+  "metaDescription": "Exact 57.5×89 mm Standard American sleeve counts for Bohnanza (154), Five Crowns (116), and Wizard (60).",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-09",
+  "publishedAt": "2027-08-09",
+  "updatedAt": "2027-08-09",
+  "wordCount": 1296,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "57.5×89 mm · Bridge Fit",
+  "directAnswer": "The standard bohnanza card sleeve size is 57.5×89 mm (Bridge Fit, Standard USA), which also fits North American editions of Five Crowns and Wizard. Bohnanza's 110-card base deck, Five Crowns' 116-card deck, and Wizard's 60-card deck use narrow 56×87 mm to 57×89 mm stock. Choose 60-micron (2.4 mil) sleeves for tight boxes or 100-micron (4 mil) archival sleeves for heavy shuffling.",
+  "keyTakeaways": [
+    "Exact Fit Spec: Bohnanza, Five Crowns, and US Wizard editions require a 57.5×89 mm · bridge fit sleeve (56×87 mm to 57×89 mm card cut).",
+    "Pack Math Snapshot: Classic 110-card Bohnanza takes 1 pack of Sleeve Kings Standard USA 57.5x89mm (110/pack) or 3 packs of Gamegenic Prime Green Code (50/pack).",
+    "Archival Protection: PVC-free, acid-free polypropylene prevents thumbnail denting in Bohnanza's fixed-order hand and eliminates marked backs in Wizard.",
+    "Storage Reality: Sleeving expands deck height by 40% to 65%, forcing you to remove stock inserts or rehouse tight tuck-box decks."
+  ],
+  "comparisonTable": {
+    "caption": "Bohnanza Card Sleeve Size Chart: Dimensions, Pack Math, and Stack Height",
+    "headers": [
+      "Game & Edition",
+      "Card Size",
+      "Card Count",
+      "Sleeve Kings 57.5×89 (110/pk)",
+      "Gamegenic Green Code (50/pk)",
+      "Sleeved Height (60μ / 100μ)"
+    ],
+    "rows": [
+      [
+        "Bohnanza (Classic 3–5P)",
+        "56×87 mm (2.20×3.43 in)",
+        "110 cards",
+        "1 pack (0 spares)",
+        "3 packs (40 spares)",
+        "~46 mm / ~55 mm"
+      ],
+      [
+        "Bohnanza (25th Anniv. / Expanded)",
+        "56×87 mm (2.20×3.43 in)",
+        "164 cards",
+        "2 packs (56 spares)",
+        "4 packs (36 spares)",
+        "~69 mm / ~82 mm"
+      ],
+      [
+        "Five Crowns (Standard)",
+        "57×89 mm (2.25×3.50 in)",
+        "116 cards",
+        "2 packs (104 spares)",
+        "3 packs (34 spares)",
+        "~49 mm / ~58 mm"
+      ],
+      [
+        "Wizard (North American)",
+        "57×89 mm (2.25×3.50 in)",
+        "60 cards",
+        "1 pack (50 spares)",
+        "2 packs (40 spares)",
+        "~25 mm / ~30 mm"
+      ],
+      [
+        "All Three Base Games Combined",
+        "56×87–57×89 mm",
+        "286 cards",
+        "3 packs (44 spares)",
+        "6 packs (14 spares)",
+        "~120 mm / ~143 mm"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "56×87 mm Bohnanza cards: ~1.5 mm side margin and 2 mm top buffer inside a 57.5×89 mm sleeve.",
+        "57×89 mm Five Crowns and Wizard cards: Flush fit inside 57.5×89 mm or 59×91 mm outer sleeves.",
+        "Skip 66×91 mm CCG sleeves: Excess horizontal width causes corner buckling and slippery draw piles."
+      ],
+      "heading": "Why 57.5×89 mm · Bridge Fit Covers All Three Classics",
+      "id": "bridge-fit-dimensions-and-tolerances",
+      "paragraphs": [
+        "All three games sit in the narrow Bridge / Standard American footprint rather than standard 63.5×88 mm trading card dimensions. North American Five Crowns and Wizard are die-cut to classic Bridge proportions (57×89 mm, or 2.25×3.50 inches), while Rio Grande Games prints Bohnanza slightly narrower at 56×87 mm (2.20×3.43 inches).",
+        "Dropping these narrow cards into standard 66×91 mm Magic-sized sleeves leaves up to 9 mm of empty horizontal film along the edge. That overhang catches during mash shuffles, warps corners, and makes fanned hands awkward to hold. A dedicated 57.5×89 mm · bridge fit sleeve hugs the card face cleanly while keeping top-edge clearance around 1.5 to 2 mm."
+      ]
+    },
+    {
+      "callout": {
+        "body": "While North American Bohnanza and Wizard printings match this bohnanza card sleeve size guide, older German Amigo editions of both games sometimes measure 59×91 mm (Standard European). Always check one card against a millimeter ruler before opening bulk packs.",
+        "title": "Measure European Amigo Printings First"
+      },
+      "heading": "Bohnanza Card Sleeve Size Guide by Edition and Expansion",
+      "id": "bohnanza-card-sleeve-size-guide-by-edition",
+      "paragraphs": [
+        "Before ordering sleeves, verify which edition of Bohnanza sits on your shelf. The standard Rio Grande Games 3–5 player box contains 110 cards: 104 bean cards across eight varieties plus Third Bean Field reference cards. If you own the 25th Anniversary Edition or combine the base set with the 6–7 player expansion, your card count climbs to 161–164 cards.",
+        "That jump changes both pack math and shuffle ergonomics. Expansion sets introduce high-count Coffee (24) and Wax (22) beans alongside scarce 4-count Cocoa beans, creating a tall draw deck reshuffled three times per session. Sleeving the full 164-card stack ensures newly added expansion cards blend seamlessly with older base-game beans."
+      ]
+    },
+    {
+      "bullets": [
+        "Pick Sleeve Kings Standard USA 57.5x89mm for tight box storage, budget bulk sleeving, and single-pack 110-card Bohnanza coverage.",
+        "Pick Gamegenic Prime Green Code for maximum corner rigidity, smooth mash shuffling, and heavy weekly table rotation.",
+        "Avoid 40-micron penny sleeves: Thin film stretches unevenly and splits during rapid trick-taking shuffles."
+      ],
+      "heading": "Sleeve Kings Standard USA 57.5x89mm vs. Gamegenic Prime Green Code",
+      "id": "sleeve-kings-vs-gamegenic-prime-green-code",
+      "paragraphs": [
+        "Choosing between Sleeve Kings Standard USA 57.5x89mm and Gamegenic Prime Green Code comes down to pack economics versus tactile stiffness. Both deliver archival, PVC-free, acid-free polypropylene that prevents ink yellowing and edge grime, qualifying both as reliable board game sleeves archival options. Sleeve Kings ships 110 sleeves per pack at 60 microns (2.4 mil), hitting exact single-pack math for classic 110-card Bohnanza.",
+        "Gamegenic Prime Green Code (Standard American, 59×91 mm outer footprint) packs 50 sleeves per box at a rigid 100 microns (4 mil). That extra 40 microns per wall feels crisp during Five Crowns' eleven-round marathon shuffles and guards against micro-scratches on Wizard's dark card backs, where a single nicked edge can telegraph a Wizard or Jester across the table."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Bohnanza's core rule forbids rearranging cards in your hand, forcing players to grip fanned stacks tightly and press thumbnails into top-left bean values. Even 60-micron sleeving stops nail indentation on rare 6-count Garden Beans that otherwise become visibly marked within ten plays.",
+        "title": "Why Bohnanza Hands Wear Out Faster Than Trick-Taking Decks"
+      },
+      "heading": "Pack Math, Stack Height, and Box-Insert Fit Realities",
+      "id": "pack-math-and-box-insert-fit",
+      "paragraphs": [
+        "Sleeving shifts both vertical stack height and lateral width—two measurements stock inserts rarely forgive. Adding 60-micron sleeves (120 microns per card) swells a 35 mm Five Crowns deck to ~49 mm; stepping up to 100-micron Gamegenic Prime Green Code sleeves pushes that 116-card stack to ~58 mm. Meanwhile, 59 mm outer sleeve width exceeds the snug 57 mm molded wells inside classic tuck trays.",
+        "Plan your storage before you sleeve. Classic Rio Grande Bohnanza boxes hold a sleeved 110-card deck comfortably once you lift out the thin vacuum-formed plastic tray. Five Crowns requires splitting its 116-card deck into two 58-card piles inside a 100+ card deck box, while Wizard's thin paperboard tuck box will tear at the flap unless you move the 60-card deck into a rigid snap case."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A classic Rio Grande 3–5 player Bohnanza deck contains 110 cards, requiring 1 pack of Sleeve Kings Standard USA 57.5x89mm (110 sleeves) or 3 packs of Gamegenic Prime Green Code (50 sleeves each). If you own the 25th Anniversary Edition or combine the base set with the 6–7 player expansion, you have 161 to 164 cards—order 2 packs of Sleeve Kings or 4 packs of Gamegenic for full coverage plus spares.",
+      "question": "How many sleeves do I need for Bohnanza and its expansions?"
+    },
+    {
+      "answer": "Usually not without removing or replacing the factory insert. Sleeving adds 40% to 65% more vertical stack height and widens each card to roughly 59 mm, jamming molded plastic wells and narrow tuck boxes. Classic Bohnanza fits comfortably inside its outer box once you lift out the plastic tray, whereas Five Crowns (116 cards) and Wizard (60 cards) store best inside rigid aftermarket deck boxes.",
+      "question": "Will sleeved Bohnanza, Five Crowns, or Wizard cards fit in the original box?"
+    },
+    {
+      "answer": "Both gauges protect cards reliably, so match thickness to shuffle frequency. Five Crowns gets shuffled 11 times per match across 116 cards—60-micron Sleeve Kings Standard USA 57.5x89mm sleeves keep that draw pile roughly 9 mm shorter and easier to deal, while 100-micron Gamegenic Prime Green Code sleeves deliver stiffer corners that resist bent edges during fast mash shuffles in Wizard and Five Crowns.",
+      "question": "Should I use 60-micron or 100-micron sleeves for Five Crowns and Wizard?"
+    },
+    {
+      "answer": "Not always. While North American Rio Grande Bohnanza, Set Enterprises Five Crowns, and U.S. Games Systems Wizard all fit 57.5×89 mm bridge-fit sleeves, several European Amigo printings of Bohnanza and Wizard are cut to 59×91 mm Standard European dimensions. Forcing a 59 mm wide card into a 57.5 mm sleeve causes immediate warping, so measure one card first and step up to 61×94 mm Euro sleeves if needed.",
+      "question": "Do European editions of Bohnanza or Wizard use the same sleeve size?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "root-board-game-card-sleeve-size-guide",
+    "spirit-island-card-sleeve-size-guide",
+    "gamegenic-matte-vs-sleeve-kings-board-game-sleeves",
+    "dune-imperium-uprising-sleeve-size-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Gamegenic Prime Green Code"
+  ]
+}

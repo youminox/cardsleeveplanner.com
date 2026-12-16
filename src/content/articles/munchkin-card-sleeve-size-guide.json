@@ -1,0 +1,177 @@
+{
+  "id": 252,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "munchkin-card-sleeve-size-guide",
+  "primaryKeyword": "munchkin card sleeve size",
+  "secondaryKeywords": [
+    "munchkin card sleeve size chart",
+    "munchkin card sleeve size guide",
+    "57.5×89 mm · 168+ cards",
+    "board game sleeves archival"
+  ],
+  "title": "Munchkin Card Sleeve Size & Expansion Pack Math",
+  "metaDescription": "Standard American 57.5×89 mm counts for Munchkin Base (168 cards) plus 112-card expansion math and tray storage tips.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-26",
+  "publishedAt": "2027-06-26",
+  "updatedAt": "2027-06-26",
+  "wordCount": 1198,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "57.5×89 mm · 168+ Cards",
+  "directAnswer": "Munchkin Door and Treasure cards measure 56×87 mm (2.20×3.43 inches) and take Standard USA board game sleeves: either snug 56×87 mm Mayday Games Premium (90 microns, 3.5 mil) or roomier 57.5×89 mm Sleeve Kings Standard USA (60 microns, 2.4 mil). Sleeving a 168-card base set requires two 110-count packs or four 50-count packs.",
+  "keyTakeaways": [
+    "Standard Munchkin cards measure 56×87 mm (2.20×3.43 in); avoid 63.5×88 mm Magic sleeves, which leave 7.5 mm of side overhang.",
+    "A 168-card base set needs 2 packs of Sleeve Kings Standard USA 57.5x89mm or 4 packs of Mayday Games Premium 56x87mm.",
+    "Numbered expansions add 112 cards—two over a single 110-pack—so rely on base-set spares or add an extra pack.",
+    "Sleeving swells deck height from ~50 mm to 71–81 mm, outgrowing the stock box insert once expansions are added."
+  ],
+  "comparisonTable": {
+    "caption": "Munchkin Card Sleeve Size Chart & Expansion Pack Math",
+    "headers": [
+      "Configuration",
+      "Total Cards",
+      "57.5×89 mm (110/pk)",
+      "56×87 mm (50/pk)",
+      "Sleeved Stack (60–90 µm)"
+    ],
+    "rows": [
+      [
+        "Base Set (Classic / Deluxe / Spin-offs)",
+        "168 cards",
+        "2 packs (52 spares)",
+        "4 packs (32 spares)",
+        "71–81 mm (2.8–3.2 in)"
+      ],
+      [
+        "Base + 1 Expansion (e.g., Unnatural Axe)",
+        "280 cards",
+        "3 packs (50 spares)",
+        "6 packs (20 spares)",
+        "118–134 mm (4.6–5.3 in)"
+      ],
+      [
+        "Base + 2 Expansions",
+        "392 cards",
+        "4 packs (48 spares)",
+        "8 packs (8 spares)",
+        "165–188 mm (6.5–7.4 in)"
+      ],
+      [
+        "Base + 3 Expansions",
+        "504 cards",
+        "5 packs (46 spares)",
+        "11 packs (46 spares)",
+        "212–242 mm (8.3–9.5 in)"
+      ],
+      [
+        "Base + 5 Expansions (2–5, 7)",
+        "728 cards",
+        "7 packs (42 spares)",
+        "15 packs (22 spares)",
+        "306–350 mm (12.0–13.8 in)"
+      ],
+      [
+        "Single 112-Card Expansion",
+        "112 cards",
+        "2 packs (108 spares)",
+        "3 packs (38 spares)",
+        "47–54 mm (1.9–2.1 in)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Snug 56×87 mm (Mayday Games Premium 56x87mm): Zero lateral rattle and tight top trim.",
+        "Roomier 57.5×89 mm (Sleeve Kings Standard USA 57.5x89mm): Adds 1.5 mm clearance for die-cut tolerances."
+      ],
+      "heading": "Munchkin Card Sleeve Size Guide: 56×87 mm vs. 57.5×89 mm",
+      "id": "munchkin-card-dimensions-and-sleeve-fit",
+      "paragraphs": [
+        "Every standard Munchkin Door and Treasure card from Steve Jackson Games measures 56×87 mm (2.20×3.43 inches). Because this follows the Standard American board game cut rather than 63.5×88 mm trading card games, Magic or Pokémon sleeves leave 7.5 mm of loose lateral plastic that snags during mash shuffles.",
+        "Sleeve makers split this munchkin card sleeve size category into snug 56×87 mm and roomier 57.5×89 mm cuts. That 1.5 mm width and 2 mm height margin determines whether cards slide smoothly past minor print-run variance."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Sum your entire playable stack first (168 + 112 × expansions + boosters). Base plus two expansions equals 392 cards: 4 packs of 110 sleeves cover every card with 48 spares.",
+        "title": "Combined-Pool Pack Math"
+      },
+      "heading": "Expansion Pack Math: Doors, Treasures, and Boosters",
+      "id": "expansion-pack-math-and-card-counts",
+      "paragraphs": [
+        "Classic Munchkin, Munchkin Deluxe, and standalone core games like Star Munchkin and Munchkin Cthulhu ship with 168 cards. Sleeving one core set requires two 110-count packs of Sleeve Kings Standard USA 57.5x89mm (220 sleeves, 52 spares) or four 50-count packs of Mayday Games Premium 56x87mm (200 sleeves, 32 spares).",
+        "Numbered expansions—Munchkin 2, 3, 4, 5, 7, and 8—each add 112 cards, creating a pack-math trap. One 110-sleeve pack stops two cards short, so calculate total pool counts before ordering. Small 15- to 30-card boosters like Fairy Dust easily absorb base-game spares."
+      ]
+    },
+    {
+      "bullets": [
+        "60 microns (2.4 mil): Lower stack height and budget efficiency for large collections.",
+        "90 microns (3.5 mil): Maximum edge rigidity for heavily shuffled Doors."
+      ],
+      "heading": "Thickness & Model Comparison: 60 Microns vs. 90 Microns",
+      "id": "sleeve-thickness-and-model-comparison",
+      "paragraphs": [
+        "Munchkin demands frequent reshuffles whenever Door or Treasure discards cycle back into play, making film thickness critical. Measured in microns (µm) per wall, thickness controls corner durability, shuffle feel, and stack height.",
+        "Sleeve Kings Standard USA 57.5x89mm uses 60-micron (~2.4 mil) film in 110-count packs—50% thicker than 40-micron penny sleeves while keeping 500-card decks compact. Mayday Games Premium 56x87mm steps up to 90 microns (~3.5 mil) in 50-count packs, delivering crisp mash-shuffle snap and rigid corners at higher cost."
+      ]
+    },
+    {
+      "callout": {
+        "body": "New sleeves trap air and make tall Door stacks topple. Press sleeved decks inside a snug box under two heavy books for 24 hours to cut height by ~10%.",
+        "title": "Degassing Freshly Sleeved Decks"
+      },
+      "heading": "Box Insert Fit Realities and Stack Height Growth",
+      "id": "box-insert-and-stack-height-realities",
+      "paragraphs": [
+        "Unsleeved 300 gsm Munchkin cards run ~0.30 mm thick, giving a 168-card deck a 50 mm profile inside the factory cardboard wells. Adding 60-micron sleeves increases thickness by 0.12 mm per card (~71 mm compressed), while 90-micron sleeves add 0.18 mm (~81 mm compressed).",
+        "Outer width creates the second bottleneck. Standard 57.5×89 mm sleeves measure nearly 60 mm externally, pinching against the base-box divider. Tighter 56×87 mm sleeves (~58 mm wide) still overflow once expansions join. Most collectors discard the stock insert for a 400- to 800-count cardboard box or Munchkin Monster Box."
+      ]
+    },
+    {
+      "bullets": [
+        "Sleeve dark-bordered Doors first if splitting orders, as dark edges show wear fastest.",
+        "Buy matching batches together so sleeve cuts stay uniform across mixed expansions."
+      ],
+      "heading": "Archival Standards and Oversized Dungeon Card Exceptions",
+      "id": "archival-standards-and-dungeon-exceptions",
+      "paragraphs": [
+        "Proper board game sleeves archival protection requires 100% acid-free, PVC-free polypropylene (CPP or OPP). Vintage vinyl PVC sleeves leach plasticizers that turn glossy Munchkin inks hazy and sticky over time. Both Sleeve Kings Standard USA 57.5x89mm and Mayday Games Premium 56x87mm are archival-safe and PVC-free.",
+        "Check contents before ordering for Munchkin 6 (Demented Dungeons) or Munchkin 6.5 (Terrible Tomb). Each box pairs 16 standard 56×87 mm Portal cards with 20 double-sized Dungeon cards measuring roughly 114×140 mm (4.5×5.5 inches)—exclude those 20 oversized cards from your Standard USA order."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Standard Munchkin Door and Treasure cards measure 56×87 mm, which is 7.5 mm narrower than 63.5×88 mm Magic: The Gathering or Pokémon cards. Using standard TCG sleeves leaves loose plastic edges along both sides, making stacks slippery and prone to snagging during mash shuffles. Always buy Standard USA board game sleeves sized either 56×87 mm (such as Mayday Games Premium 56x87mm) or 57.5×89 mm (such as Sleeve Kings Standard USA 57.5x89mm).",
+      "question": "Do Munchkin cards use standard 63.5×88 mm Magic-sized sleeves?"
+    },
+    {
+      "answer": "Most numbered Munchkin expansions—including expansions 2, 3, 4, 5, 7, and 8—contain exactly 112 cards rather than 110. A single 110-sleeve pack like Sleeve Kings Standard USA 57.5x89mm leaves two cards bare if purchased alone. Fortunately, a 168-card base set sleeved with two 110-count packs leaves 52 leftover sleeves, easily covering those two overflow cards plus extra replacements for split seams or promo boosters.",
+      "question": "Why do 110-pack sleeves come up two cards short on a single Munchkin expansion?"
+    },
+    {
+      "answer": "Usually not without modification. The factory cardboard tray in standard Munchkin boxes is cut tightly around unsleeved 56×87 mm cards and holds roughly 50 mm of vertical stack height. Sleeving 168 cards adds 20 to 30 mm of thickness plus 2 to 4 mm of outer width, causing edges to bow against the wells. Removing the paper insert—or moving to a Monster Box—lets base sets plus expansions sit flat.",
+      "question": "Will sleeved Munchkin cards still fit inside the original base game box insert?"
+    },
+    {
+      "answer": "Nearly all Door, Treasure, and Portal cards across Munchkin core sets, spin-offs like Star Munchkin or Munchkin Cthulhu, and numbered expansions share the 56×87 mm cut. The notable exception is Dungeon cards in Munchkin 6 (Demented Dungeons) and Munchkin 6.5 (Terrible Tomb). Those 20 double-sized Dungeon cards per box measure roughly 114×140 mm, so exclude them from your 56×87 mm or 57.5×89 mm sleeve count.",
+      "question": "Are all Munchkin expansions and spin-offs 56×87 mm?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "slay-the-spire-board-game-sleeve-guide",
+    "nemesis-board-game-sleeve-size-guide",
+    "gamegenic-board-game-sleeves-color-code-review",
+    "twilight-imperium-4th-edition-sleeve-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Mayday Games Premium 56x87mm"
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": 121,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "cardfight-vanguard-japanese-sleeve-guide",
+  "primaryKeyword": "cardfight vanguard sleeve size",
+  "secondaryKeywords": [
+    "cardfight vanguard sleeve size chart",
+    "cardfight vanguard sleeve size guide",
+    "59×86 mm · ride deck",
+    "tcg card sleeves archival"
+  ],
+  "title": "Cardfight!! Vanguard Japanese Sleeve Size & Ride Deck Guide",
+  "metaDescription": "59×86 mm Japanese sizing for Standard D-Format main decks, mandatory Ride Deck color contrast, and character oversleeve rules.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "wordCount": 1217,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "59×86 mm · Ride Deck",
+  "directAnswer": "Cardfight!! Vanguard cards measure 59×86 mm (2.32×3.39 inches), requiring Japanese-size (Mini) sleeves around 62×89 mm rather than loose Standard 66×91 mm sleeves. For Standard format, buy one 60-count box of archival 120-micron Dragon Shield Japanese Matte sleeves for your 50-card Main Deck, and use a distinct color or KMC Character Guard Mini oversleeves for your Ride Deck.",
+  "keyTakeaways": [
+    "Cardfight!! Vanguard cards measure 59×86 mm (2.32×3.39 in), so Standard 66×91 mm sleeves leave loose space that bends corners.",
+    "Standard decks use 50 Main Deck cards plus a 4-card Ride Deck and 1 Energy Generator, requiring contrasting sleeve colors between zones.",
+    "One 60-count box of Dragon Shield Japanese Matte covers your 50-card Main Deck with 10 spares for split-sleeve replacements.",
+    "Pair 62×89 mm Bushiroad art sleeves with 65×91 mm KMC Character Guard Mini oversleeves while respecting Bushiroad's two-sleeve tournament cap."
+  ],
+  "comparisonTable": {
+    "caption": "Cardfight!! Vanguard Sleeve Size Chart & Stack Thickness (59×86 mm)",
+    "headers": [
+      "Sleeve Layer / Format",
+      "Dimensions (mm / in)",
+      "Thickness",
+      "Pack Count & Deck Fit",
+      "55-Card Stack"
+    ],
+    "rows": [
+      [
+        "Raw Vanguard Card",
+        "59 × 86 mm (2.32 × 3.39 in)",
+        "~305 microns",
+        "50 Main + 4 Ride + 1 Gen",
+        "~17 mm"
+      ],
+      [
+        "Japanese Inner Sleeve",
+        "60 × 87 mm (2.36 × 3.43 in)",
+        "50 microns / side",
+        "100 ct (1 Main + Ride)",
+        "~23 mm (inner only)"
+      ],
+      [
+        "Dragon Shield Japanese Matte",
+        "62 × 89 mm (2.44 × 3.50 in)",
+        "120 microns / side",
+        "60 ct (1 Main + 10 spares)",
+        "~34 mm (double-sleeved)"
+      ],
+      [
+        "KMC Character Guard Mini",
+        "65 × 91 mm (2.56 × 3.58 in)",
+        "120 microns / side",
+        "60 ct (covers 1 Main Deck)",
+        "~38 mm (over art sleeve)"
+      ],
+      [
+        "Standard Sleeve (Wrong Fit)",
+        "66 × 91 mm (2.60 × 3.58 in)",
+        "100–120 microns",
+        "4.5 mm excess width",
+        "Slides & curls corners"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Inner Perfect Fit: 60×87 mm (50 microns per side) for moisture sealing.",
+        "Primary Outer Sleeve: 62×89 mm (100–120 microns) for crisp, uniform shuffles.",
+        "Oversleeve Guard: 65×91 mm (120 microns) built specifically around 62×89 mm art sleeves."
+      ],
+      "heading": "Cardfight!! Vanguard Sleeve Size Guide and Millimeter Tolerances",
+      "id": "cardfight-vanguard-sleeve-size-chart-and-tolerances",
+      "paragraphs": [
+        "Every Cardfight!! Vanguard card uses the Japanese Mini footprint of 59×86 mm (2.32×3.39 inches), making it 4.5 mm narrower and 2 mm shorter than Standard 63.5×88 mm Magic or Pokémon cards. Placing Vanguard cards inside Standard 66×91 mm sleeves leaves 7 mm of total horizontal slack. During mash shuffles, cards drift sideways inside the sleeve, catching dust along the top opening and creasing corners against adjacent card edges.",
+        "Proper cardfight vanguard sleeve size layering relies on tight stepped clearances. Japanese inner sleeves measure 60×87 mm, hugging raw cardstock with just 0.5 mm of margin per edge. Primary sleeves—such as Dragon Shield Japanese Matte or Bushiroad Sleeve Collection Mini—measure 62×89 mm, leaving a clean 1.5 mm sealed border. When wrapping printed art sleeves, 65×91 mm oversleeves like KMC Character Guard Mini slide neatly over 62×89 mm sleeves without buckling."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Never sleeve your Ride Deck using leftover spares from your Main Deck box. Matching sleeve backs across zones can trigger a game loss at deck checks; keep those 10 extra Dragon Shield Japanese Matte sleeves strictly for Main Deck mid-event swaps.",
+        "title": "Tournament Spare Sleeve Rule"
+      },
+      "heading": "Ride Deck Separation Rules and Real-World Pack Math",
+      "id": "ride-deck-pack-math-and-zone-rules",
+      "paragraphs": [
+        "Under Standard (DivineZ) rules, a tournament deck holds 50 Main Deck cards, a 4-card Ride Deck (Grades 0–3), and 1 Energy Generator, totaling 55 core cards before optional Stride Deckset G-Units or tokens. Official Bushiroad floor rules require your Ride Deck, Energy Generator, and G-Zone to wear visually distinct sleeves from your Main Deck so extra-deck cards never accidentally shuffle into your draw pile.",
+        "That split matches single-box pack math cleanly. One box of Dragon Shield Japanese Matte holds 60 sleeves—covering a 50-card Main Deck with 10 identical tournament spares for split seams or scuffed corners. Keep a separate contrasting color box on hand for your 5-card Ride Deck setup, dividing that single 60-count box across up to twelve different decks instead of buying duplicate Main Deck boxes."
+      ]
+    },
+    {
+      "heading": "Double-Sleeving, Bushiroad Art Sleeves, and Tournament Limits",
+      "id": "double-sleeving-and-oversleeve-legality",
+      "paragraphs": [
+        "Players who run glossy 62×89 mm Bushiroad art sleeves quickly notice edge peeling and sticky mash shuffles after a few locals. Adding KMC Character Guard Mini oversleeves (65×91 mm, 60 per pack) resolves both issues by placing a tough, crystal-clear 120-micron barrier over the artwork. For pure competitive grind decks, pairing a 60×87 mm Japanese inner sleeve inside Dragon Shield Japanese Matte delivers superior shuffle glide and easy single-sleeve replacement.",
+        "Count your layers before sanctioned play. Bushiroad policy caps card protection at two sleeves per card: either inner + primary sleeve, or art sleeve + oversleeve. Triple-sleeving—stacking an inner sleeve, art sleeve, and KMC Character Guard Mini together—is banned in official events because it traps air cushions and inflates deck height. Both Dragon Shield Japanese Matte and KMC Character Guard Mini use archival, PVC-free polypropylene safe for long-term play."
+      ]
+    },
+    {
+      "heading": "Deck Box Capacity, Insert Fit, and Archival Foil Storage",
+      "id": "deck-box-fit-and-archival-storage",
+      "paragraphs": [
+        "Sleeve thickness dictates box capacity far more than card width. While 55 unsleeved Vanguard cards measure roughly 17 mm thick, single-sleeving in 120-micron Dragon Shield Japanese Matte expands that stack to 29 mm. Double-sleeved decks reach 34 mm (inner + matte) or 38 mm (art + KMC Character Guard Mini). Tight 60-card Japanese-only plastic boxes max out around 32–34 mm internally, crushing oversleeved tops and leaving zero space for a G-Zone or Energy counters.",
+        "For a double-sleeved Standard deck plus tokens and a G-Zone (~46–50 mm stack), pick an 80+ or 100+ Standard-width deck box, since 65×91 mm oversleeves match Magic sleeve height. For tcg card sleeves archival protection of DSR, FFR, and SEC foils, sleeve cards in 62×89 mm Japanese sleeves before sliding them into side-loading, acid-free 9-pocket zip binders at 40–50% humidity."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Cardfight!! Vanguard uses Japanese-size (Mini or Small) sleeves, not Standard TCG sleeves. Raw Vanguard cards measure 59×86 mm (2.32×3.39 inches), requiring 62×89 mm primary sleeves like Dragon Shield Japanese Matte or 60×87 mm inner sleeves. Standard 66×91 mm sleeves leave 4.5 mm of extra width, causing cards to slide inside, trap dust along the opening, and bend corners while shuffling.",
+      "question": "What sleeve size does Cardfight!! Vanguard use?"
+    },
+    {
+      "answer": "Standard format requires 50 matching sleeves for your Main Deck plus 5 contrasting sleeves for your 4-card Ride Deck and Energy Generator. One 60-count box of Dragon Shield Japanese Matte sleeves covers your entire 50-card Main Deck with 10 identical tournament spares. Use a separate color or character art sleeve for your Ride Deck, and a third distinct set for Stride G-Units.",
+      "question": "How many sleeves do I need for a Cardfight!! Vanguard Ride Deck and Main Deck?"
+    },
+    {
+      "answer": "Bushiroad tournament rules permit up to two sleeves per card (double-sleeving) and prohibit triple-sleeving. Legal setups include a 60×87 mm Japanese inner sleeve inside a 62×89 mm Dragon Shield Japanese Matte sleeve, or a 62×89 mm printed art sleeve inside a 65×91 mm KMC Character Guard Mini oversleeve. All Main Deck sleeves must remain uniform without marked or scuffed backs.",
+      "question": "Can I double-sleeve or triple-sleeve Cardfight!! Vanguard cards for tournaments?"
+    },
+    {
+      "answer": "Usually no, because KMC Character Guard Mini oversleeves expand card dimensions to 65×91 mm, matching Standard Magic sleeve height. Tight Japanese-only deck boxes built for 62×89 mm sleeves pinch 91 mm oversleeve tops, and double-sleeved 55-card stacks reach 34–38 mm thick. Choose an 80+ or 100+ Standard-width deck box and side-loading 9-pocket archival binder pages for double-sleeved or oversleeved decks.",
+      "question": "Do oversleeved Cardfight!! Vanguard cards fit in Japanese-size deck boxes and binders?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Japanese Matte",
+    "KMC Character Guard Mini"
+  ]
+}

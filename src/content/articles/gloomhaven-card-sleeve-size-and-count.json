@@ -1,0 +1,176 @@
+{
+  "id": 116,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "gloomhaven-card-sleeve-size-and-count",
+  "primaryKeyword": "gloomhaven card sleeve size",
+  "secondaryKeywords": [
+    "gloomhaven card sleeve size chart",
+    "gloomhaven card sleeve size guide",
+    "63.5×88 + 44×68 mm",
+    "board game sleeves archival"
+  ],
+  "title": "Gloomhaven & Jaws of the Lion Card Sleeve Size Guide",
+  "metaDescription": "Full 1,727-card breakdown (722 Standard 63.5×88 + 1,005 Mini Euro 44×68), Jaws of the Lion counts, and active-class budget sleeving.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "wordCount": 1166,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 + 44×68 mm",
+  "directAnswer": "Gloomhaven and Jaws of the Lion use two card sizes: Standard (63.5×88 mm, or 2.5×3.46 inches) and Mini European (44×68 mm, or 1.73×2.68 inches). Base Gloomhaven requires 680 Standard and 1,024 Mini Euro sleeves (1,704 cards total), while Jaws of the Lion needs 156 Standard and 390 Mini Euro sleeves (546 cards) in 60-micron archival polypropylene.",
+  "keyTakeaways": [
+    "Exact 63.5×88 + 44×68 mm split: Standard sleeves cover ability hands, events, and quests; Mini European sleeves cover attack modifiers, monster abilities, items, and battle goals.",
+    "Base Gloomhaven full-box math: 7 packs of Sleeve Kings Standard 63.5x88mm and 10 packs of Sleeve Kings Mini Euro 45x68mm cover all 1,704 cards.",
+    "Jaws of the Lion pack math: 2 Standard packs and 4 Mini Euro packs protect all 546 cards with spares left over.",
+    "60-micron thickness prevents lid lift: medium-gauge polypropylene balances shuffle durability with tight tray tolerances better than 100-micron heavy sleeves."
+  ],
+  "comparisonTable": {
+    "caption": "Gloomhaven & Jaws of the Lion Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Edition / Scope",
+      "63.5×88 mm Cards",
+      "44×68 mm Cards",
+      "Total Cards",
+      "Sleeve Kings Packs (110/pk)",
+      "Box Fit Reality"
+    ],
+    "rows": [
+      [
+        "Gloomhaven (Full Box)",
+        "680",
+        "1,024",
+        "1,704",
+        "7 Standard + 10 Mini Euro",
+        "Overflows stock tray"
+      ],
+      [
+        "Gloomhaven (Active Play)",
+        "~140",
+        "~440",
+        "~580",
+        "2 Standard + 4 Mini Euro",
+        "Fits with tuckbox split"
+      ],
+      [
+        "Jaws of the Lion (Full Box)",
+        "156",
+        "390",
+        "546",
+        "2 Standard + 4 Mini Euro",
+        "Snug fit in stock insert"
+      ],
+      [
+        "Forgotten Circles Expansion",
+        "52",
+        "124",
+        "176",
+        "1 Standard + 2 Mini Euro",
+        "Fits in expansion/base box"
+      ],
+      [
+        "Gloomhaven + Jaws Bundle",
+        "836",
+        "1,414",
+        "2,250",
+        "8 Standard + 13 Mini Euro",
+        "Requires aftermarket organizer"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "63.5×88 mm (2.5×3.46 in): Character Ability cards, City and Road Events, Personal Quests, Random Dungeons, and Random Scenarios.",
+        "44×68 mm (1.73×2.68 in): Player and Monster Attack Modifiers, Monster Ability cards, Item cards, and Battle Goals."
+      ],
+      "heading": "Gloomhaven Card Sleeve Size Chart: 63.5×88 mm vs. 44×68 mm",
+      "id": "gloomhaven-card-sleeve-size-chart",
+      "paragraphs": [
+        "This gloomhaven card sleeve size guide divides every deck into two footprints: 63.5×88 mm Standard American/CCG cards and 44×68 mm Mini European cards. Cephalofair split the sizing to keep readable character ability hands distinct from compact modifier and monster AI decks.",
+        "When shopping, you will notice Sleeve Kings Mini Euro 45x68mm sleeves list a 45 mm width for 44 mm cards. That 1 mm clearance is intentional—it prevents tight side seams from bowing thin card stock while still keeping edges flush."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Keep the 60 to 90 leftover sleeves from 110-count packs in a labeled zip bag. As characters gain perks and add Bless or Curse cards, matching spares prevent worn-edge tells inside your modifier deck.",
+        "title": "Pro Tip: Bank Your Extra Sleeves for Mid-Campaign Upgrades"
+      },
+      "heading": "Pack Math: Full-Box Sleeving vs. Active-Play Strategy",
+      "id": "pack-math-full-box-vs-active-play",
+      "paragraphs": [
+        "Using 110-count packs keeps Gloomhaven affordable. A full-box sleeve job on base Gloomhaven (1,704 cards) requires 7 packs of Sleeve Kings Standard 63.5x88mm (770 sleeves) and 10 packs of Sleeve Kings Mini Euro 45x68mm (1,100 sleeves). Jaws of the Lion (546 cards) needs 2 Standard packs and 4 Mini Euro packs.",
+        "If you prefer an active-play approach on base Gloomhaven, skip locked character boxes, unrevealed Personal Quests, and unpurchased shop items. Sleeving only your four active heroes, attack modifier decks, active monster abilities, and Battle Goals drops your upfront order to 2 Standard and 4 Mini Euro packs."
+      ]
+    },
+    {
+      "bullets": [
+        "60-micron sleeves (0.12 mm per card): 100 sleeved cards reach ~42 mm (+40% height).",
+        "100-micron sleeves (0.20 mm per card): 100 sleeved cards reach ~50 mm (+67% height)."
+      ],
+      "heading": "Board Game Sleeves Archival Gauge & Stack Height Math",
+      "id": "archival-gauge-and-stack-math",
+      "paragraphs": [
+        "Card thickness dictates how tall your sleeved decks grow. Unsleeved 300 GSM black-core Gloomhaven cards measure roughly 0.30 mm each, so a 100-card stack sits around 30 mm tall. Every polypropylene sleeve adds two film layers, multiplying stack volume across a 1,704-card box.",
+        "For board game sleeves archival protection without tabletop toppling, 60 microns is the practical sweet spot. Thin 40-micron penny sleeves split rapidly under frequent modifier shuffling, whereas 100-micron heavy sleeves inflate stack height by 67% and make tall monster decks slide apart."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Verify every pack uses acid-free, PVC-free polypropylene. Cheap PVC sleeves leach plasticizers over multi-year campaigns, causing Gloomhaven's dark-bordered ability and item ink to stick to the plastic.",
+        "title": "Archival Check: Avoid PVC Softeners on Dark Borders"
+      },
+      "heading": "Box Insert Fit Realities & PVC-Free Archival Safety",
+      "id": "box-insert-fit-and-material-safety",
+      "paragraphs": [
+        "Base Gloomhaven's stock plastic tray barely holds unsleeved components. Even in 60-micron sleeves, sleeving all 1,704 cards overflows the factory wells and requires either relocating locked decks into tuckboxes or upgrading to a wooden or foam aftermarket organizer.",
+        "Jaws of the Lion handles 60-micron sleeves much better. Its molded tray accepts sleeved active decks if you store excess campaign cards in slim zip bags, though 100-micron sleeves will crush card corners inside the narrow slots."
+      ]
+    },
+    {
+      "bullets": [
+        "Orient every sleeve opening toward the card top so mash shuffles never catch exposed corners.",
+        "Swap any split sleeve in an attack modifier deck immediately to avoid marked-card tells."
+      ],
+      "heading": "High-Wear Decks & Long-Campaign Shuffle Maintenance",
+      "id": "shuffling-and-deck-maintenance",
+      "paragraphs": [
+        "Not every deck ages equally. Your player attack modifier decks, the monster modifier deck, monster ability decks (which shuffle every time a shuffle icon flips), and Battle Goals absorb 90% of scenario wear. Always sleeve those four groups before scenario one.",
+        "Freshly sleeved 60-micron stacks trap tiny air pockets that make tall decks slippery during your first two sessions. Pressing newly sleeved stacks under a heavy rulebook overnight expels trapped air and settles the decks flat."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Full-box sleeving protects everything, but roughly 60% of Gloomhaven's cards stay sealed in locked class boxes, unrevealed Personal Quests, or the unpurchased Item Shop during most of a campaign. Sleeving only your active four-character party, player and monster attack modifiers, active monster abilities, and Battle Goals cuts your requirement from 17 packs down to 6 packs, letting you transfer sleeves as characters retire.",
+      "question": "Do I need to sleeve all 1,704 cards in base Gloomhaven?"
+    },
+    {
+      "answer": "Mini European cards measure 44×68 mm (1.73×2.68 inches), and sleeve makers size the internal pocket 1 mm wider so cards slide in without bowing or splitting side welds. Sleeve Kings Mini Euro 45x68mm sleeves are built specifically for 44×68 mm cards, giving Gloomhaven attack modifiers, items, monster ability decks, and battle goals a snug fit with crisp edge protection.",
+      "question": "Why do 45×68 mm sleeves fit 44×68 mm Gloomhaven cards?"
+    },
+    {
+      "answer": "Yes, provided you stick with 60-micron sleeves. Thick 100-micron sleeves add too much bulk for Jaws of the Lion's narrow vac-formed slots, causing corner creases and lid lift. Using 60-micron Sleeve Kings packs keeps stack height manageable; simply place active character hands in thin zip bags or tuckboxes and move unrevealed shop items out of the main tray so the lid closes flat.",
+      "question": "Will sleeved cards fit in the Jaws of the Lion insert?"
+    },
+    {
+      "answer": "Clear glossy 60-micron sleeves showcase Gloomhaven's dark, detailed card art and keep tiny modifier icons sharp without muting contrast. Matte sleeves cut overhead dining-room glare and improve mash-shuffle grip on frequently cycled monster ability decks, though textured finishes add roughly 10% extra stack thickness. Many players compromise by sleeving player ability hands in clear sleeves and shuffled modifier decks in matte.",
+      "question": "Are matte or clear glossy sleeves better for Gloomhaven?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard 63.5x88mm",
+    "Sleeve Kings Mini Euro 45x68mm"
+  ]
+}

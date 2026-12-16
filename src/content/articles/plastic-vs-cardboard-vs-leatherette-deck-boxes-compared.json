@@ -1,0 +1,161 @@
+{
+  "id": 148,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "plastic-vs-cardboard-vs-leatherette-deck-boxes-compared",
+  "primaryKeyword": "plastic vs leatherette deck boxes",
+  "secondaryKeywords": [
+    "plastic vs leatherette deck boxes chart",
+    "plastic vs leatherette deck boxes guide",
+    "shell material guide",
+    "deck boxes storage archival"
+  ],
+  "title": "Hard Plastic vs. Magnetic Leatherette vs. Cardboard Deck Boxes",
+  "metaDescription": "Comparing impact survival, magnet degradation, scuff resistance, and weight across Boulder, Xenoskin, Nexofyber, and tuck boxes.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "wordCount": 1260,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Shell Material Guide",
+  "directAnswer": "Hard plastic deck boxes like the Ultimate Guard Boulder 100+ deliver rigid 1.8 mm polypropylene crush protection inside a 76 × 75 × 98.5 mm footprint. Magnetic leatherette shells like the Gamegenic Squire 100+ XL expand internal stack clearance to 79 mm for thick double-sleeved Commander decks. Cardboard boxes suit stationary dry shelving but fail against moisture and bag compression.",
+  "keyTakeaways": [
+    "Rigid plastic cases save 20–25% bag volume, while XL magnetic leatherette shells clear 75+ mm double-sleeved stacks.",
+    "A 100-card deck measures 30.5 mm raw, 55 mm single-sleeved, and 66–76 mm double-sleeved depending on inner sleeve gauge.",
+    "Polypropylene resists water intrusion and backpack crush loads; 20-pt cardboard tuck boxes buckle under 5 lb of lateral pressure.",
+    "Standard 73 mm corrugated bulk rows pinch 76–78 mm rigid deck boxes, requiring 104 mm wide shoebox storage."
+  ],
+  "comparisonTable": {
+    "caption": "Plastic vs Leatherette Deck Boxes Chart: Shell Material Guide and Sizing",
+    "headers": [
+      "Shell & Model",
+      "Wall Material & Gauge",
+      "Outer Size (mm / in)",
+      "Inner Depth",
+      "100-Card & Pack Fit",
+      "Archival & Crush Rating"
+    ],
+    "rows": [
+      [
+        "Hard Plastic (Ultimate Guard Boulder 100+)",
+        "Polypropylene (1.8–2.0 mm)",
+        "76 × 75 × 98.5 mm (2.99 × 2.95 × 3.88 in)",
+        "70 mm (2.76 in)",
+        "100 standard double-sleeved (~66 mm) or 125 single-sleeved",
+        "Inert PP, moisture-resistant, high crush rigidity"
+      ],
+      [
+        "Magnetic Leatherette XL (Gamegenic Squire 100+ XL)",
+        "PU Nexofyber + rigid core (2.5–3.0 mm)",
+        "78 × 96 × 104 mm (3.07 × 3.78 × 4.09 in)",
+        "79 mm (3.11 in)",
+        "100 thick-inner double-sleeved (~74 mm) + 10 tokens",
+        "Microfiber interior, strong neodymium latch, padded shell"
+      ],
+      [
+        "Standard Magnetic Leatherette (100+ Flip)",
+        "PU leatherette + board (2.5 mm)",
+        "78 × 88 × 103 mm (3.07 × 3.46 × 4.06 in)",
+        "71 mm (2.80 in)",
+        "100 standard double-sleeved or 75-card deck + dice",
+        "Moderate crush defense; avoid >60% RH"
+      ],
+      [
+        "Cardboard Tuck Box (Retail Deck)",
+        "Coated paperboard (20–24 pt / 0.55 mm)",
+        "70 × 45 × 95 mm (2.76 × 1.77 × 3.74 in)",
+        "43 mm (1.69 in)",
+        "100 raw cards (30.5 mm) or ~9 booster packs",
+        "Lignin risk, zero water barrier, tabs tear"
+      ],
+      [
+        "Corrugated Archive (800-Ct Row)",
+        "200-lb B-flute board (3.0 mm)",
+        "375 × 79 × 102 mm (14.76 × 3.11 × 4.02 in)",
+        "355 × 73 mm row",
+        "~800 raw cards (~53 packs) or 640 single-sleeved",
+        "Dry shelves only; pinches 76 mm deck boxes"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Hard Polypropylene: Splash-resistant seam, zero exterior fabric wear, high vertical crush resistance.",
+        "Magnetic PU Leatherette: Shock-absorbing corners and removable convertible lid; adds weight and bag bulk.",
+        "Paperboard & Corrugated: Lowest unit cost for shelving, zero moisture seal during travel."
+      ],
+      "heading": "Shell Material Physics and Latch Durability",
+      "id": "shell-material-physics-and-latch-durability",
+      "paragraphs": [
+        "Any practical plastic vs leatherette deck boxes guide starts with wall rigidity and latch retention. Injection-molded shells like the Ultimate Guard Boulder 100+ rely on 1.8 to 2.0 mm polypropylene walls with interlocking friction seams that route backpack weight around the deck cavity rather than compressing card tops.",
+        "Magnetic leatherette boxes like the Gamegenic Squire 100+ XL wrap PU Nexofyber over a 2.5 to 3.0 mm fiberboard core with recessed neodymium magnets. Cardboard reverses those priorities: 20- to 24-pt (0.55 mm) paperboard tuck boxes fold under 5 lb of lateral pressure and fray at their tabs after roughly 30 openings."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Freshly double-sleeved decks trap micro-air pockets that inflate stack thickness by 6 to 9 mm. Press a new 100-card stack under a flat 2 lb weight overnight before seating it inside a 70 mm rigid plastic case.",
+        "title": "Pro Tip: Purge Trapped Air Before Boxing"
+      },
+      "heading": "Card Thickness Stack Math and Pack Capacity",
+      "id": "card-thickness-stack-math-and-pack-capacity",
+      "paragraphs": [
+        "Accurate millimeter stack math stops lid pinching before it creases sleeves. A raw 63.5 × 88.9 mm (2.5 × 3.5 in) card averages 0.305 mm (12 pt), putting 100 unsleeved cards at 30.5 mm—roughly 6.7 standard 15-card booster packs (4.57 mm each). Adding 120-micron matte outer sleeves expands 60 cards to 33 mm and 100 cards to 55 mm (2.17 in).",
+        "Double-sleeving reveals the sharpest sizing split in this shell material guide. Standard 50-micron inner sleeves produce a 66 mm stack that fits snugly inside the Boulder 100+'s 70 mm cavity. Switching to rigid 100-micron sealable or hard inner sleeves pushes 100 cards to 72–76 mm, requiring the 79 mm depth of the Gamegenic Squire 100+ XL."
+      ]
+    },
+    {
+      "bullets": [
+        "73 mm Bulk Rows: Fit raw cards or penny sleeves; too narrow for 76–78 mm rigid shells.",
+        "104 mm Shoebox Rows: Accept Boulders upright; tall 104 mm XL leatherette cases can bow cardboard lids."
+      ],
+      "heading": "Box-Insert Fit and Multi-Deck Carrier Realities",
+      "id": "box-insert-fit-and-multi-deck-carrier-realities",
+      "paragraphs": [
+        "Outer footprint dictates how cleanly decks nest inside archive trunks and tournament slings. Because the Ultimate Guard Boulder 100+ holds a 76 × 75 × 98.5 mm (2.99 × 2.95 × 3.88 in) cube, five Boulders drop side by side into standard modular 400+ carriers or sit upright inside 104 mm wide corrugated shoebox rows.",
+        "Oversized leatherette shells sacrifice modular density for interior width. At 78 × 96 × 104 mm (3.07 × 3.78 × 4.09 in), the Gamegenic Squire 100+ XL adds 21 mm of front-to-back depth and 5.5 mm of height over a Boulder. Standard 73 mm bulk corrugated rows pinch both shells, and padded camera-bag dividers often drop from four decks to three."
+      ]
+    },
+    {
+      "heading": "Archival Chemistry, Humidity, and Long-Term Storage",
+      "id": "archival-chemistry-humidity-and-long-term-storage",
+      "paragraphs": [
+        "Smart deck boxes storage archival planning balances polymer chemistry with climate control. Virgin polypropylene in rigid plastic cases is acid-free and contains zero PVC plasticizers that yellow card gloss. Quality PU leatherette boxes line their interiors with non-reactive microfiber, though storing glued leatherette cases inside 50°C (122°F) vehicles can soften exterior adhesive seams.",
+        "Cardboard requires the strictest environmental guardrails. Unbuffered brown kraft and retail tuck boxes contain natural lignin and acidic sizing that slowly discolor raw card edges over decades, while absorbing moisture above 55% relative humidity (RH). Use rigid polypropylene for travel, XL leatherette for thick-sleeved flagships, and buffered acid-free corrugated rows at 35–45% RH for bulk vaulting."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, provided you use standard 50- to 60-micron inner sleeves and standard 120-micron outer sleeves, which compress to roughly 66 mm inside the Boulder 100+'s 70 mm cavity. However, thicker 100-micron sealable or hard inner sleeves push a 100-card stack to 72–76 mm, leaving zero room for tokens. For thick-inner setups or 10+ sleeved tokens, step up to an XL box like the Gamegenic Squire 100+ XL.",
+      "question": "Can a 100-card double-sleeved Commander deck fit in an Ultimate Guard Boulder 100+?"
+    },
+    {
+      "answer": "No. Trading card inks, holofoil aluminum layers, and polypropylene sleeves are non-ferromagnetic, so neodymium lid magnets cannot warp, discolor, or demagnetize cards. The real risk in budget magnetic boxes is weak stitching or exposed metal rivets that scratch matte sleeves during insertion. Quality models like the Gamegenic Squire 100+ XL recess their magnets beneath soft microfiber lining, keeping both foil surfaces and sleeve corners completely insulated.",
+      "question": "Do magnetic leatherette deck boxes demagnetize foil cards or damage sleeves?"
+    },
+    {
+      "answer": "Standard white corrugated 800-count and 3200-count boxes are safe for multi-year home storage only if you sleeve valuable cards in archival polypropylene and keep closet humidity between 35% and 45% RH. Uncoated brown kraft and cheap retail tuck boxes contain lignin and acidic sizing that slowly yellow raw card edges over decades. For high-value vintage singles, use buffered acid-free archival boxes or airtight rigid plastic containers.",
+      "question": "Are cardboard storage boxes safe for long-term archival card collections?"
+    },
+    {
+      "answer": "A 60-card single-sleeved deck stacks to roughly 33 mm, or 41.3 mm with a 15-card sideboard, leaving 29 to 37 mm of empty air inside a 100+ deck box. Without filler, cards tilt diagonally during transit and bend outer corners against the lid seam. Slide an angled foam divider block, a sleeved token stack, or two 15-card booster packs behind the sideboard to lock the stack vertical.",
+      "question": "Why do standard 60-card decks rattle inside 100+ plastic or leatherette boxes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+    "best-hard-shell-graded-slab-carrying-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultimate Guard Boulder 100+",
+    "Gamegenic Squire 100+ XL"
+  ]
+}

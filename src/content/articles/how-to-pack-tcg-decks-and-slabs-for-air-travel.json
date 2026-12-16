@@ -1,0 +1,167 @@
+{
+  "id": 64,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "how-to-pack-tcg-decks-and-slabs-for-air-travel",
+  "primaryKeyword": "flying with trading cards tsa rules",
+  "secondaryKeywords": [
+    "flying with trading cards tsa rules chart",
+    "flying with trading cards tsa rules guide",
+    "tsa carry-on packing",
+    "deck boxes storage archival"
+  ],
+  "title": "Flying with TCG Decks & Graded Slabs: TSA & Carry-On Guide",
+  "metaDescription": "Why TSA x-rays flag dense brick-like card stacks—and how to pack decks and crushproof slab cases in carry-on bags for fast screening.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-20",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "wordCount": 1221,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "TSA Carry-On Packing",
+  "directAnswer": "Flying with trading cards is fully allowed under TSA rules in both carry-on and checked bags, though high-value decks and graded slabs belong in your carry-on. Dense card stacks (31–68 mm thick per deck) and 6.3–8.0 mm acrylic slabs scan as opaque blocks on X-ray, so packing decks flat inside accessible dividers prevents manual inspection damage.",
+  "keyTakeaways": [
+    "TSA permits raw cards, sleeved decks, binders, and slabs in carry-on luggage without card-count limits.",
+    "Pack decks in one horizontal layer so X-ray scanners do not flag stacked opaque cubes.",
+    "Purge trapped air from double-sleeved 100-card decks (63–68 mm) before cabin pressurization swells sleeves.",
+    "Use a CASEMATIX Graded Slab Case for PSA (6.3 mm), CGC (7.0 mm), and BGS (8.0 mm) slabs.",
+    "Carry decks under-seat in an ENHANCE TCG Collector Backpack (432 x 330 x 216 mm) to avoid gate-checks."
+  ],
+  "comparisonTable": {
+    "caption": "TSA Carry-On Packing Dimensions & Stack Math Chart",
+    "headers": [
+      "Item / Format",
+      "Dimensions (mm / in)",
+      "Stack / Slab Thickness",
+      "TSA X-Ray Profile",
+      "Travel Protection"
+    ],
+    "rows": [
+      [
+        "60-Card Single-Sleeved",
+        "66 x 91 mm (2.60 x 3.58 in)",
+        "31–33 mm (1.22–1.30 in)",
+        "Low-moderate density",
+        "80+ rigid box"
+      ],
+      [
+        "100-Card Double-Sleeved",
+        "67 x 92 mm (2.64 x 3.62 in)",
+        "63–68 mm (2.48–2.68 in)",
+        "Opaque brick; common swab",
+        "100+ XL box"
+      ],
+      [
+        "PSA Standard Slab",
+        "80 x 135 mm (3.15 x 5.31 in)",
+        "6.3 mm (0.25 in)",
+        "Clear upright in foam",
+        "CASEMATIX Graded Slab Case"
+      ],
+      [
+        "CGC Cards Slab",
+        "82 x 135 mm (3.23 x 5.31 in)",
+        "7.0 mm (0.28 in)",
+        "Moderate; scans cleanly",
+        "Slotted hard shell"
+      ],
+      [
+        "BGS Standard Slab",
+        "84 x 133 mm (3.31 x 5.24 in)",
+        "8.0 mm (0.31 in)",
+        "Thick acrylic; stack opaque",
+        "85+ mm foam slot"
+      ],
+      [
+        "9-Pocket Zip Binder",
+        "260 x 350 mm (10.24 x 13.78 in)",
+        "35–50 mm (1.38–1.97 in)",
+        "Flat sheet; fast pass",
+        "ENHANCE TCG Collector Backpack"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Lay deck boxes side-by-side in a single tier rather than stacking boxes vertically.",
+        "Leave heavy metal dice, sharp alloy counters, and solid-metal deck boxes out of carry-on bags.",
+        "Avoid taping deck boxes shut so agents never cut into protective shells during manual checks."
+      ],
+      "callout": {
+        "body": "If TSA flags your bag for secondary screening, politely ask to watch the check and request clean gloves before anyone touches unsealed cards. Packing slabs in removable foam trays lets officers swab the exterior without handling raw cards.",
+        "title": "TSA Manual Inspection Protocol"
+      },
+      "heading": "TSA Rules and X-Ray Screening for Trading Cards",
+      "id": "tsa-rules-and-xray-screening-for-trading-cards",
+      "paragraphs": [
+        "Under current TSA rules, trading cards, sleeved decks, sealed packs, and graded slabs are permitted in carry-on and checked luggage with no card-count cap. Always pack high-value decks and slabs in cabin baggage. Checked holds expose cardboard to freezing temperatures, conveyor drops, and unmonitored handling, whereas carry-on storage keeps archival collections under your direct control.",
+        "Screening delays stem from X-ray density rather than legality. Standard 12-point card stock measures 0.305 mm per card; compressing 100 foil-heavy cards creates a 65 mm opaque block on scanners. Stacked deck boxes obscure internal detail, triggering trace-detection swabs. Arranging boxes in one flat layer lets officers clear your bag without unpacking loose sleeves."
+      ]
+    },
+    {
+      "bullets": [
+        "Compress double-sleeved decks under a flat weight for 12 hours before packing to expel trapped air.",
+        "Insert 3–5 mm closed-cell EVA foam shims inside loose boxes so partial decks cannot rattle."
+      ],
+      "heading": "Deck Box Stack Math and Altitude Pressure",
+      "id": "deck-box-stack-math-and-altitude-pressure",
+      "paragraphs": [
+        "Proper box clearances prevent corner crush mid-flight. A 63.5 x 88.9 mm card in a 100-micron sleeve averages 0.505 mm thick, making a 60-card deck 31–33 mm tall—an easy fit in an 80+ box. Adding a 60-micron inner sleeve pushes a 100-card Commander deck to 63–68 mm compressed, testing standard 100-card tolerances.",
+        "Aircraft cabins pressurize near 8,000 feet equivalent altitude (11.8 psi versus 14.7 psi at sea level), causing tiny pockets of trapped air between inner and outer sleeves to expand mid-flight. If un-burped sleeves fill a rigid box wall-to-wall, expansion binds cards against the interior seams. Purge sleeve air before departure and use 100+ XL boxes offering 72–75 mm of internal depth."
+      ]
+    },
+    {
+      "bullets": [
+        "Slide each slab into a 2-mil polypropylene sleeve before foaming to prevent micro-abrasions.",
+        "Keep 1.5–2.0 mm of side-wall foam give when mixing thicker BGS slabs with PSA holders."
+      ],
+      "heading": "Graded Slab Fit Tolerances and Hard Cases",
+      "id": "graded-slab-fit-tolerances-and-hard-cases",
+      "paragraphs": [
+        "Encapsulated slabs vary enough across grading services to break poorly matched travel dividers. PSA holders measure 80 x 135 x 6.3 mm, CGC Cards slabs measure 82 x 135 x 7.0 mm, and Beckett (BGS) slabs run 84 x 133 x 8.0 mm. Forcing an 8.0 mm BGS slab into a rigid 6.8 mm PSA-only slot stresses the ultrasonic weld and scuffs frosted rails.",
+        "A hard carrier like the CASEMATIX Graded Slab Case handles mixed-company tolerances cleanly. Its rigid polymer shell blocks overhead-bin crush, while precision EVA foam slots sized around 85 mm hold PSA, CGC, and BGS slabs upright with foam spacers. Store slabs vertically on their spine, and release waterproof O-ring latches carefully after cabin pressure shifts."
+      ]
+    },
+    {
+      "heading": "Under-Seat Backpacks and Cabin Humidity Control",
+      "id": "under-seat-backpacks-and-cabin-humidity-control",
+      "paragraphs": [
+        "US mainline airlines generally allow 22 x 14 x 9 inch (558 x 356 x 229 mm) overhead carry-ons and 18 x 14 x 8 inch (457 x 356 x 203 mm) personal items. Keeping decks under your seat in a soft-shell ENHANCE TCG Collector Backpack (432 x 330 x 216 mm) prevents forced valet gate-checks on regional jets. Its modular hook-and-loop dividers keep six to eight boxes flat alongside a 9-pocket binder.",
+        "Flights also swing relative humidity (RH) from 10–20% mid-air to 70%+ at coastal hubs, curling unprotected foils. Keep deck boxes closed in transit and tuck one 49%–55% two-way humidity packet inside an outer bag pocket rather than against raw cardboard. Let cold hard cases warm 30 minutes before opening to prevent condensation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. TSA imposes no card-count limit on raw cards, sleeved decks, binders, or graded slabs in either carry-on or checked luggage. However, tightly compressed stacks of foil cards over 60 mm thick appear as opaque blocks on airport X-ray scanners, which commonly triggers a manual bag check. Packing deck boxes in a single horizontal layer and leaving heavy metal dice at home keeps security screening fast.",
+      "question": "Does TSA limit how many trading cards you can fly with?"
+    },
+    {
+      "answer": "Always pack a CASEMATIX Graded Slab Case inside your carry-on or under-seat personal item rather than checking it. Although hard-shell polymer and cut EVA foam resist baggage impacts, checked cargo holds expose slabs to sub-freezing temperatures, delayed luggage routing, and unsupervised inspections. Keeping the case in the cabin ensures your slabs stay with you and lets you observe any required TSA swab directly.",
+      "question": "Should a CASEMATIX Graded Slab Case go in carry-on or checked baggage?"
+    },
+    {
+      "answer": "Yes, on most mainline US aircraft. Measuring roughly 17 x 13 x 8.5 inches (432 x 330 x 216 mm), the ENHANCE TCG Collector Backpack slides beneath standard economy seats when the front accessory pocket is not overpacked. On ultra-low-cost carriers enforcing strict 18 x 14 x 8 inch sizer frames, remove any external playmat tube so the soft outer shell compresses cleanly.",
+      "question": "Does the ENHANCE TCG Collector Backpack fit under airplane seats?"
+    },
+    {
+      "answer": "Airplane cabins pressurize near 8,000 feet equivalent altitude (about 11.8 psi compared to 14.7 psi at sea level). Any tiny air pockets trapped between 60-micron inner sleeves and 100-micron outer sleeves expand under lower cabin pressure, swelling a 100-card stack from 63 mm toward 68–70 mm. Pressing air out before packing and choosing 100+ XL boxes with 72–75 mm depth prevents sleeve binding.",
+      "question": "Why do double-sleeved decks swell inside deck boxes during flights?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-bulk-trading-card-storage-boxes",
+    "best-deck-boxes-with-dice-and-token-tray",
+    "best-deck-boxes-for-double-sleeved-sealable-decks",
+    "how-many-cards-fit-in-bcw-800-1600-3200-5000-boxes",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "CASEMATIX Graded Slab Case",
+    "ENHANCE TCG Collector Backpack"
+  ]
+}

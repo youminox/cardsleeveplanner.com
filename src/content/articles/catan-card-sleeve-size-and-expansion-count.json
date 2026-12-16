@@ -1,0 +1,170 @@
+{
+  "id": 62,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "catan-card-sleeve-size-and-expansion-count",
+  "primaryKeyword": "catan card sleeve size",
+  "secondaryKeywords": [
+    "catan card sleeve size chart",
+    "catan card sleeve size guide",
+    "54×80 mm us / 44×68 mm eu",
+    "board game sleeves archival"
+  ],
+  "title": "Catan Card Sleeve Size & Count (Base + All Expansions)",
+  "metaDescription": "Complete sizing chart separating 54×80 mm English 4th–6th Ed Catan from 44×68 mm Kosmos editions, including 5–6 Player, Seafarers & Cities & Knights.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-18",
+  "publishedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "wordCount": 1433,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "54×80 mm US / 44×68 mm EU",
+  "directAnswer": "For modern US English editions (Mayfair 4th and Catan Studio 5th/6th Editions), the Catan card sleeve size is 54×80 mm (2.13 × 3.15 inches), needing 120 sleeves for the Base Game or 154 with the 5–6 Player Extension. European Kosmos and older printings use 44×68 mm (Mini European) cards. Pick 60-micron sleeves for stock trays or 100-micron matte sleeves for archival play.",
+  "keyTakeaways": [
+    "Modern US Editions (4th–6th) use 54×80 mm cards (Sleeve Kings Catan 54x80mm or Gamegenic Matte Red Code 56x82mm); European Kosmos sets use 44×68 mm Mini European sleeves.",
+    "Base Catan contains 120 standard cards (95 Resource, 25 Development), rising to 154 cards with the 5–6 Player Extension.",
+    "Cities & Knights adds 96 cards (116 with 5–6 players), while Seafarers and Explorers & Pirates add zero standard cards.",
+    "Sleeve gauge dictates storage: 60-micron sleeves fit most stock plastic trays, whereas 100-micron matte sleeves double deck height."
+  ],
+  "comparisonTable": {
+    "caption": "Catan Card Sleeve Size Chart: Card Counts & Pack Math (US 54×80 mm / EU 44×68 mm)",
+    "headers": [
+      "Catan Set / Expansion",
+      "Card Breakdown",
+      "Total Cards",
+      "Sleeve Kings (110/pk)",
+      "Gamegenic Red (50/pk)"
+    ],
+    "rows": [
+      [
+        "Catan Base Game (3–4 Players)",
+        "95 Resource, 25 Development",
+        "120",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Base 5–6 Player Extension",
+        "25 Resource, 9 Development",
+        "34",
+        "0 extra (covered by Base 2nd pk)",
+        "1 extra (4 pks for 154)"
+      ],
+      [
+        "Seafarers (+ 5–6 Extension)",
+        "Hex tiles, ships & tokens only",
+        "0",
+        "0 packs",
+        "0 packs"
+      ],
+      [
+        "Cities & Knights (Base + 5–6)",
+        "54 Commodity, 54 Progress, 8 VP",
+        "116 (96 + 20)",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Traders & Barbarians (+ 5–6)",
+        "36 Event, 26 Dev, Trade cards",
+        "102–120",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Explorers & Pirates (+ 5–6)",
+        "Mission tiles & tokens only",
+        "0",
+        "0 packs",
+        "0 packs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Never order bulk sleeves from box cover art alone. Bilingual or imported English-market copies occasionally ship with 44×68 mm EU cards. Measure one Resource card edge-to-edge with a millimeter ruler before tearing open a multi-pack bundle.",
+        "title": "Measure Before Bulk Buying"
+      },
+      "heading": "54×80 mm US vs. 44×68 mm EU: Identifying Your Catan Edition",
+      "id": "us-vs-eu-dimensions",
+      "paragraphs": [
+        "Choosing the right catan card sleeve size starts with identifying your printing region. North American English releases—Mayfair 4th Edition (2007), Catan Studio 5th Edition (2015), and 6th Edition (2025)—standardized on 54×80 mm cards (2.13 × 3.15 inches). By contrast, German Kosmos editions, 999 Games, Devir, and early Mayfair 3rd Edition boxes use 44×68 mm (1.73 × 2.68 inches) Mini European cards, creating the 54×80 mm US / 44×68 mm EU split found in every serious Catan card sleeve size guide.",
+        "Watch how manufacturers label dimensions on packaging. Some brands print the internal card size they fit, while others list external cut dimensions. For instance, Sleeve Kings Catan 54x80mm references the card itself (with a ~56×81 mm outer sleeve), whereas Gamegenic Matte Red Code 56x82mm prints its exterior footprint—giving cards up to 54×80 mm a clean 1 mm perimeter buffer on all sides."
+      ]
+    },
+    {
+      "bullets": [
+        "Base Game only (120 cards): 2 packs of Sleeve Kings Catan 54x80mm (220 total; 100 spares) or 3 packs of Gamegenic Matte Red Code 56x82mm (150 total; 30 spares).",
+        "Base + 5–6 Player Extension (154 cards): 2 packs of Sleeve Kings (66 spares) or 4 packs of Gamegenic (46 spares—3 packs leave you 4 sleeves short).",
+        "Base + 5–6 + Cities & Knights + 5–6 (270 cards): 3 packs of Sleeve Kings (330 sleeves) or 6 packs of Gamegenic (300 sleeves)."
+      ],
+      "heading": "Complete Catan Card Counts & Expansion Pack Math",
+      "id": "base-and-expansion-pack-math",
+      "paragraphs": [
+        "A standard Base Catan box holds 120 cards: 95 Resource cards (19 each of Brick, Lumber, Ore, Grain, and Wool) and 25 Development cards. Adding the Base 5–6 Player Extension brings in 25 Resource and 9 Development cards for 154 cards total. Skip Building Cost reference cards and Largest Army/Longest Road tiles—those are thick cardboard plates rather than 54×80 mm deck cards.",
+        "Among the four major expansions, card requirements diverge sharply. Seafarers and Explorers & Pirates add zero standard cards, relying solely on Base Game decks alongside hexes and tokens. Cities & Knights introduces 96 cards (36 Commodity, 54 Progress, 6 Defender of Catan VP cards) plus 20 in its 5–6 extension. Traders & Barbarians adds 102–120 cards across Events on Catan (36), Barbarian Attack (26), and Trade decks, as detailed in the Catan card sleeve size chart above."
+      ]
+    },
+    {
+      "heading": "Board Game Sleeves Archival Guide: 60-Micron vs. 100-Micron",
+      "id": "micron-thickness-and-archival-protection",
+      "paragraphs": [
+        "Evaluating board game sleeves archival quality matters most for Catan because Resource cards endure relentless face-up dealing, tabletop sliding, and frequent shuffling. Archival storage requires 100% polypropylene sleeves that are strictly acid-free and PVC-free. Cheap polyvinyl chloride sleeves leach plasticizers over time, yellowing card borders and sticking permanently to dark Ore and Lumber card backs stored in humid closets.",
+        "Gauge selection balances durability against deck footprint. Thin 40-micron penny sleeves split quickly at corners during mash shuffles. Upgrading to 60-micron Sleeve Kings Catan 54x80mm (~2.4 mil per side) delivers reliable seam strength while keeping bulk low for budget multi-expansion sleeving. For heavy playgroups, 100-micron Gamegenic Matte Red Code 56x82mm (~4 mil per side) offers stiff corner protection and an anti-glare matte face that eliminates overhead light reflections."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Freshly sleeved 120-card Resource and Development stacks trap air pockets that cause piles to topple. Press newly sleeved decks under two heavy hardcover books overnight to flatten seams, or choose textured matte sleeves for immediate table grip.",
+        "title": "Taming Slippery Sleeved Stacks"
+      },
+      "heading": "Stock Card Tray Fit & Box Insert Realities",
+      "id": "tray-fit-and-box-insert-realities",
+      "paragraphs": [
+        "Sleeve thickness directly governs whether your cards return cleanly to the box insert. The twin plastic card holders packed inside Catan 5th Edition boxes feature rigid ~57 mm interior slots sized for unsleeved 300 gsm cardstock. An unsleeved 19-card Resource stack sits roughly 6 mm tall, sliding into each slot with spare headroom.",
+        "Sleeving doubles that vertical footprint. A 19-card stack inside 60-micron sleeves expands to ~10.5 mm tall and still clears most 5th Edition tray wells if you avoid cramming extra Development cards into the same compartment. Stepping up to 100-micron Gamegenic Matte Red Code 56x82mm pushes a 19-card pile to ~13.5–14 mm tall; combined with its 56×82 mm outer width, cards bind against stock plastic dividers and require a wooden organizer or separate deck boxes."
+      ]
+    },
+    {
+      "heading": "Practical Deck Setup & Mixing Prevention",
+      "id": "color-coding-and-deck-management",
+      "paragraphs": [
+        "Once you expand beyond Base Catan, teardown sorting becomes a hidden bottleneck. Base Development cards share similar visual weight with Barbarian Attack Development cards, and Cities & Knights Commodity cards must stay cleanly separated from standard Resource banks between sessions so setup does not stall.",
+        "Keep clear archival sleeves across all 54×80 mm decks so scenario markings and card backs remain readable at a glance. Rather than sorting with colored opaque backs that hide double-sided references, divide sleeved expansion decks into labeled 50-count tuck boxes and stash 15–20 spare sleeves inside the main box lid for instant mid-game replacements."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Catan 5th and 6th Edition US English boxes use 54×80 mm cards (2.13 × 3.15 inches). Retailers label compatible packs either by internal card size—like Sleeve Kings Catan 54x80mm—or by outer sleeve dimensions, such as Gamegenic Matte Red Code 56x82mm. Both fit standard North American Catan cards cleanly, whereas European Kosmos sets and older Mayfair 3rd Edition boxes require smaller 44×68 mm Mini European sleeves.",
+      "question": "What is the exact Catan card sleeve size for 5th and 6th Edition boxes?"
+    },
+    {
+      "answer": "You need 120 sleeves for the 3–4 player Base Game plus Seafarers, or 154 sleeves when adding the 5–6 Player Extensions. Seafarers introduces ocean hexes, wooden ships, and harbor tokens, contributing zero standard 54×80 mm cards. Buying two 110-count packs of Sleeve Kings Catan 54x80mm (220 sleeves total) covers the combined Base and 5–6 Extension decks while leaving 66 spares for future wear.",
+      "question": "How many card sleeves do I need for Catan Base Game plus Seafarers?"
+    },
+    {
+      "answer": "In 5th Edition plastic card trays, 60-micron sleeves (roughly 56×81 mm outer footprint) fit snugly if you keep each well at 20 cards or fewer. Thicker 100-micron sleeves like Gamegenic Matte Red Code 56x82mm increase both stack height and perimeter width enough that cards pinch against rigid tray dividers. Collectors using 100-micron matte sleeves or 6th Edition paperboard holders should store decks in tuck boxes or wooden inserts.",
+      "question": "Will sleeved Catan cards still fit inside the original plastic card trays?"
+    },
+    {
+      "answer": "Matte archival sleeves outperform glossy sleeves for Catan because Resource cards sit face-up in open supply banks under overhead dining lights. Glossy polypropylene catches harsh reflections that obscure Brick, Ore, and Wheat icons and causes fresh stacks to slide apart. Matte finishes diffuse glare, improve hand grip during rapid trading, and still provide acid-free, PVC-free protection against sweat, food oils, and edge fraying.",
+      "question": "Are matte or glossy archival sleeves better for Catan Resource cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Catan 54x80mm",
+    "Gamegenic Matte Red Code 56x82mm"
+  ]
+}

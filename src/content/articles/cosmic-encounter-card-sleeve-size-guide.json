@@ -1,0 +1,184 @@
+{
+  "id": 265,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "cosmic-encounter-card-sleeve-size-guide",
+  "primaryKeyword": "cosmic encounter card sleeve size",
+  "secondaryKeywords": [
+    "cosmic encounter card sleeve size chart",
+    "cosmic encounter card sleeve size guide",
+    "57.5×89 mm · 162+ cards",
+    "board game sleeves archival"
+  ],
+  "title": "Cosmic Encounter Card Sleeve Size & Expansion Counts",
+  "metaDescription": "57.5×89 mm Standard American (Green Code) card counts for Base (162) plus Cosmic Incursion, Conflict, and Alliance expansions.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-09",
+  "publishedAt": "2027-07-09",
+  "updatedAt": "2027-07-09",
+  "wordCount": 1215,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "57.5×89 mm · 162+ Cards",
+  "directAnswer": "Cosmic Encounter uses Standard American cards measuring 56×87 mm (2.20×3.43 inches), fitting **57.5×89 mm** sleeves (FFG Green Code). The Fantasy Flight base game contains **162 cards**, needing two packs of Sleeve Kings Standard USA 57.5x89mm (110/pack, 60 microns) or four packs of Gamegenic Matte Green Code (50/pack, 100 microns). A complete expansion collection reaches 578 cards.",
+  "keyTakeaways": [
+    "Standard Card Size: Cosmic, Flare, Destiny, Tech, Reward, and Hazard cards measure 56×87 mm (2.20×3.43 in) and fit 57.5×89 mm Green Code sleeves.",
+    "Base Game Pack Math: 162 cards require 2 packs of Sleeve Kings Standard USA 57.5x89mm (110/pack) or 4 packs of Gamegenic Matte Green Code (50/pack).",
+    "Expansion Totals: Base plus six expansions equals 431 cards; adding Cosmic Odyssey hits 578 cards.",
+    "Use Clear Backs: Clear or clear-matte sleeves preserve distinct Cosmic, Destiny, and Reward card backs."
+  ],
+  "comparisonTable": {
+    "caption": "Cosmic Encounter Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Set / Scope",
+      "Cards",
+      "Card Size",
+      "Sleeve Kings 57.5×89mm (110/pk)",
+      "Gamegenic Matte Green (50/pk)"
+    ],
+    "rows": [
+      [
+        "Base Game (FFG / 42nd Anniv.)",
+        "162",
+        "56×87 mm (2.20×3.43 in)",
+        "2 packs (220)",
+        "4 packs (200)"
+      ],
+      [
+        "Cosmic Incursion",
+        "55",
+        "56×87 mm (2.20×3.43 in)",
+        "1 pack (+55)",
+        "2 packs (+45)"
+      ],
+      [
+        "Cosmic Conflict",
+        "47",
+        "56×87 mm (2.20×3.43 in)",
+        "1 pack (+63)",
+        "1 pack (+3)"
+      ],
+      [
+        "Alliance + Storm",
+        "67",
+        "56×87 mm (2.20×3.43 in)",
+        "1 pack (+43)",
+        "2 packs (+33)"
+      ],
+      [
+        "Dominion + Eons",
+        "100",
+        "56×87 mm (2.20×3.43 in)",
+        "1 pack (+10)",
+        "2 packs (exact)"
+      ],
+      [
+        "Cosmic Odyssey",
+        "147",
+        "56×87 mm (2.20×3.43 in)",
+        "2 packs (+73)",
+        "3 packs (+3)"
+      ],
+      [
+        "All-In (Base + 7 Expansions)",
+        "578",
+        "56×87 mm (2.20×3.43 in)",
+        "6 packs (660)",
+        "12 packs (600)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card cut: 56 × 87 mm (2.20 × 3.43 in) linen-finish cardstock.",
+        "Snug fit: 57.5 × 89 mm (2.26 × 3.50 in), ~1.5 mm width clearance.",
+        "Matte outer fit: 59 × 91 mm (2.32 × 3.58 in) for 100-micron seams."
+      ],
+      "heading": "Cosmic Encounter Card Dimensions and Sleeve Tolerance",
+      "id": "cosmic-encounter-card-sleeve-size-specs",
+      "paragraphs": [
+        "Every shuffled deck in Fantasy Flight Games' Cosmic Encounter—across the 2008 base set, 42nd Anniversary Edition, and all seven expansions—uses Standard American cards measuring 56 × 87 mm (2.20 × 3.43 inches). Legacy Fantasy Flight Supply sleeves designated this cut 'Green Code' at 57 × 89 mm, which is why modern archival guides specify 57.5 × 89 mm or 59 × 91 mm sleeves.",
+        "Sleeve tolerance matters in a negotiation game where players hold eight-card hands and pass decks constantly. A 57.5 × 89 mm sleeve leaves 0.75 mm of side margin and 2 mm of top clearance, shielding card edges without floppy overhang that snags during mash shuffles."
+      ]
+    },
+    {
+      "bullets": [
+        "Base Game (162 cards): 72 Cosmic, 50 Flare, 20 Destiny, 20 Tech.",
+        "Incursion & Conflict (102 combined): Reward deck, Hazard deck, Orange and Black sets.",
+        "Alliance, Storm, Dominion & Eons (167 combined): Team, Station, Reward, and Essence cards.",
+        "Cosmic Odyssey (147 cards): Campaign, Luxuries, Alternate Timelines, and 42 Flares."
+      ],
+      "heading": "Base Game and Expansion Card Counts (Pack Math)",
+      "id": "base-game-and-expansion-card-counts",
+      "paragraphs": [
+        "The core Cosmic Encounter box holds 162 cards: 72 Cosmic cards (Attacks, Negotiates, Morphs, Reinforcements, and Artifacts), 50 Alien Flares, 20 Destiny cards, and 20 Tech cards. Even though Tech cards stay face-up after research, sleeving them prevents table wear and matches deck thickness.",
+        "When expanding your set, calculate pack totals across your entire collection rather than per box. Combining the core game with the first six expansions yields 431 cards, while adding Cosmic Odyssey brings an all-in library to 578 cards."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avoid opaque colored-back sleeves in Cosmic Encounter. Flares shuffle straight into the Cosmic deck using a shared back, while Destiny, Reward, and Hazard cards rely on distinct backs to stay separated. Clear or clear-matte sleeves protect every card without hiding deck identity.",
+        "title": "Archival Tip: Stick to Clear or Clear-Matte Sleeves"
+      },
+      "heading": "Sleeve Kings 57.5×89 mm vs. Gamegenic Matte Green Code",
+      "id": "sleeve-kings-vs-gamegenic-matte-green-code",
+      "paragraphs": [
+        "For cost-effective protection, Sleeve Kings Standard USA 57.5x89mm (SKS-8807) closely replicates classic FFG sleeve sizing. Each pack includes 110 polypropylene sleeves at 60 microns (2.4 mil), allowing 4 packs to cover 431 cards or 6 packs to cover all 578 cards with spares.",
+        "Players who shuffle heavily or play under bright overhead lights often choose Gamegenic Matte Green Code sleeves. Sold 50 per pack at 100 microns (4 mil) with a 59 × 91 mm outer profile, they cut glare on glossy Cosmic artwork and provide rigid mash-shuffle corners—requiring 4 packs for the base game or 12 packs all-in."
+      ]
+    },
+    {
+      "bullets": [
+        "Base 162 cards (60 microns): ~68 mm (2.68 in) combined deck thickness.",
+        "Base 162 cards (100 microns): ~81 mm (3.19 in); requires insert removal.",
+        "All-in 578 cards (100 microns): ~289 mm (11.38 in) total; needs multi-box storage."
+      ],
+      "heading": "Deck Stack Height, Shuffling, and Box Insert Fit",
+      "id": "stack-height-and-box-insert-fit",
+      "paragraphs": [
+        "Sleeving adds noticeable vertical height to the Cosmic deck. An unsleeved 72-card Cosmic stack measures about 21.6 mm (0.85 in). In 60-micron Sleeve Kings, that pile grows to 30 mm (1.18 in); in 100-micron Gamegenic Matte sleeves, it reaches 36 mm (1.42 in). Merging 50 Flares into the deck often requires splitting the draw pile into two stacks.",
+        "The stock Fantasy Flight cardboard valley insert fits unsleeved stacks tightly and will pinch corners on sleeved cards. Remove the factory cardboard insert if using 100-micron sleeves or expansions, storing decks in upright deck boxes or a custom organizer."
+      ]
+    },
+    {
+      "heading": "Alien Sheets and Vintage Edition Exceptions",
+      "id": "non-standard-components-and-vintage-editions",
+      "paragraphs": [
+        "Exclude Alien Power Sheets from your 57.5 × 89 mm sleeve count. In FFG printings, Alien sheets are oversized 5 × 7 inch cardstock tiles that remain face-up on the table; protect them with 5 × 7 inch archival photo sleeves instead.",
+        "Pre-2008 editions from Eon Products (1977), Mayfair Games (1991), and Avalon Hill (2000) used different card cuts and smaller card counts. Measure a card with calipers before buying bulk sleeves for vintage copies."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Cosmic Encounter cards in all Fantasy Flight Games editions measure 56 × 87 mm (2.20 × 3.43 inches), matching the Standard American (FFG Green Code) sleeve standard. For a snug fit with minimal edge overhang, use 57.5 × 89 mm sleeves such as Sleeve Kings Standard USA 57.5x89mm. For thicker 100-micron glare-free protection, Gamegenic Matte Green Code sleeves (59 × 91 mm outer size) fit cleanly.",
+      "question": "What sleeve size fits Cosmic Encounter cards?"
+    },
+    {
+      "answer": "The FFG base game includes 162 cards. Adding the first six expansions totals 431 cards, and including Cosmic Odyssey reaches 578 cards overall. Using 110-count Sleeve Kings Standard USA 57.5x89mm packs, buy 2 packs for the base game, 4 packs for six expansions, or 6 packs all-in. Using 50-count Gamegenic Matte Green Code packs, buy 4, 9, or 12 packs respectively.",
+      "question": "How many sleeves does Cosmic Encounter with all expansions need?"
+    },
+    {
+      "answer": "Not with the factory cardboard trough installed. The stock FFG folded insert has narrow wells cut for unsleeved 56 × 87 mm cards and will bend corners on 57.5 × 89 mm or 59 × 91 mm sleeves. Removing that cardboard insert frees enough space inside the core box for all 162 sleeved cards, ships, planets, and Alien sheets without lid lift.",
+      "question": "Do sleeved Cosmic Encounter cards fit in the base box insert?"
+    },
+    {
+      "answer": "Always choose clear or clear-matte sleeves rather than opaque colored backs. Cosmic Encounter relies on distinct card backs to separate the Cosmic, Destiny, Reward, and Hazard decks, while Alien Flares shuffle directly into the Cosmic deck using a shared back. Clear-matte sleeves like Gamegenic Matte Green Code cut overhead glare while keeping every deck identity instantly visible on the table.",
+      "question": "Should Cosmic Encounter sleeves be clear or colored on the back?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "dominion-card-sleeve-size-and-box-guide",
+    "7-wonders-card-sleeve-size-guide",
+    "best-bulk-board-game-sleeves-for-large-collections",
+    "7-wonders-duel-card-sleeve-size-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Gamegenic Matte Green Code"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 55,
+  "type": "informational",
+  "cluster": "toploaders-grading-protection",
+  "slug": "how-to-pack-and-ship-trading-cards-pwe-vs-bmwt",
+  "primaryKeyword": "how to ship trading cards safely",
+  "secondaryKeywords": [
+    "how to ship trading cards safely chart",
+    "how to ship trading cards safely guide",
+    "zero-damage mail guide",
+    "toploaders grading protection archival"
+  ],
+  "title": "How to Pack & Ship Trading Cards Safely (PWE vs. BMWT)",
+  "metaDescription": "Step-by-step eBay and TCGplayer packing rules: penny sleeve, toploader, team bag, Ding Defend cardboard sandwich, and zero scotch tape.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1248,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Zero-Damage Mail Guide",
+  "directAnswer": "To ship trading cards safely, place each card inside a polypropylene penny sleeve and a 35pt toploader (76.2 × 101.6 mm) or semi-rigid holder, sealed in an Ultra PRO Resealable Team Bag. Use a Plain White Envelope (PWE) under 6.35 mm (0.25 in) thick for 1–2 cards under $20, and a Bubble Mailer With Tracking (BMWT) with rigid protectors for $20+ orders.",
+  "keyTakeaways": [
+    "Always insert cards into acid-free penny sleeves first; bare PVC toploaders scratch foil and gloss surfaces.",
+    "Keep PWE inserts under 6.35 mm (0.25 in) thick and lay multiple toploaders side-by-side, never stacked.",
+    "Seal toploaders inside Ultra PRO Resealable Team Bags instead of using clear tape across the opening.",
+    "Add Ding Defend Shipping Protectors inside #000 or #0 bubble mailers for $20+ singles and slabs."
+  ],
+  "comparisonTable": {
+    "caption": "How to Ship Trading Cards Safely Chart: PWE vs. BMWT Specs",
+    "headers": [
+      "Mail Tier",
+      "Value & Count",
+      "Outer Size",
+      "Max Stack / Weight",
+      "Protection Stack"
+    ],
+    "rows": [
+      [
+        "PWE (Machinable)",
+        "$1–$20 (1–2 cards)",
+        "105 × 241 mm (#10)",
+        "≤ 6.35 mm (0.25 in) / 28–85 g",
+        "Sleeve + 35pt or semi-rigid + folded invoice"
+      ],
+      [
+        "PWE (Non-Machinable)",
+        "$5–$20 (1–4 cards)",
+        "105 × 241 mm (#10)",
+        "≤ 6.35 mm (0.25 in) / 56 g",
+        "Sleeve + toploader + Team Bag + cardstock"
+      ],
+      [
+        "BMWT (#000 Mailer)",
+        "$20+ (1–6 toploaders)",
+        "101.6 × 203.2 mm",
+        "10–16 mm / ≤ 113 g (4 oz)",
+        "Sleeve + toploader + Team Bag + Ding Defend"
+      ],
+      [
+        "BMWT (#0 Thick / Slab)",
+        "$25+ (55–180pt / slab)",
+        "152.4 × 254 mm",
+        "15–26 mm / 85–170 g (3–6 oz)",
+        "Matched holder or slab + Ding Defend + bubble"
+      ],
+      [
+        "Rigid Boxed Parcel",
+        "$150+ or 50+ cards",
+        "178 × 127 × 51 mm",
+        "25–51 mm / 170–450 g (6–16 oz)",
+        "35-card Team Bag bricks + void fill + box"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "PWE sweet spot: 1–2 standard 35pt cards laid side-by-side inside a #10 envelope.",
+        "Non-machinable PWE: Pay the non-machinable surcharge when rigid toploaders prevent letter-drum flexing.",
+        "BMWT mandatory: Any shipment over $20, thicker than 6.35 mm, or containing an encapsulated slab."
+      ],
+      "heading": "PWE vs. BMWT: Value Thresholds and Postal Physics",
+      "id": "pwe-vs-bmwt-rules",
+      "paragraphs": [
+        "Choosing between a Plain White Envelope (PWE) and a Bubble Mailer With Tracking (BMWT) comes down to card value and sorting machinery. Standard USPS First-Class Mail letters must measure 88.9 × 127 mm (3.5 × 5 in) to 155.6 × 292.1 mm (6.125 × 11.5 in), stay under 6.35 mm (0.25 in) thick, and flex through rollers. Limiting PWEs to cards under $20 balances postage savings against minimal tracking.",
+        "Orders over $20, thick 55pt–180pt relics, and graded slabs belong in a BMWT via USPS Ground Advantage. A #000 (101.6 × 203.2 mm) or #0 (152.4 × 254 mm) padded mailer routes through parcel sorting instead of letter drums, providing tracking scans and clearance for rigid armor."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Stick a folded tab of blue painter's tape onto the back of the penny sleeve before inserting it into a snug toploader or semi-rigid holder so buyers can pull the sleeve out without pinching corners.",
+        "title": "Pro Tip: Add a Painter's Tape Pull-Tab"
+      },
+      "heading": "Toploaders, Grading Protection, and Point-Gauge Fit Math",
+      "id": "archival-sleeves-and-point-gauges",
+      "paragraphs": [
+        "Sound toploaders grading protection archival prep starts with inner sleeve clearance. A standard 63.5 × 88.9 mm (2.5 × 3.5 in) card measures ~0.30 mm (12pt) for Pokémon or Magic: The Gathering and 0.35–0.40 mm (14pt–16pt) for modern sports base cards. Always seat cards in acid-free polypropylene penny sleeves (66 × 91 mm) to prevent PVC scratching.",
+        "Matching holder gauge prevents rattle and compression dings. A 35pt toploader (76.2 × 101.6 mm outer, ~1.0 mm cavity) holds sleeved cards up to 0.89 mm. Step up to 55pt (1.4 mm), 75pt (1.9 mm), 100pt (2.5 mm), 130pt (3.3 mm), or 180pt (4.6 mm) for thicker patches, or semi-rigid holders (84.1 × 123.8 mm) for grading submissions."
+      ]
+    },
+    {
+      "heading": "Zero-Damage Mail Guide: Sealing and PWE Stack Geometry",
+      "id": "sealing-and-pwe-stack-geometry",
+      "paragraphs": [
+        "Clear office tape across a toploader mouth ruins cards when mail warms in transit and top edges slide directly into adhesive. For a clean zero-damage mail guide workflow, slip one to three 35pt toploaders inside an Ultra PRO Resealable Team Bag (85.7 × 98.4 mm). Its fold-over flap keeps cards sealed inside the holder and shields against moisture without leaving glue residue on PVC.",
+        "A single sleeved card in a 35pt toploader (1.8 mm) inside an Ultra PRO Resealable Team Bag (0.1 mm) and tri-folded 20 lb invoice paper (0.6 mm) totals 2.5 mm—comfortably below the 6.35 mm PWE limit. Never stack two or more toploaders vertically in a PWE; stacking creates a rigid 3.8–5.7 mm lump that tears envelopes. Lay two toploaders side-by-side in a #10 envelope instead."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Group up to 35 sleeved cards in one Ultra PRO Resealable Team Bag, flank the stack with Ding Defend Shipping Protectors, and keep height under 18 mm so a #0 mailer seals flat.",
+        "title": "Box-Insert Fit Rule for 20+ Card Lots"
+      },
+      "heading": "BMWT Armor: Rigid Shields, Mailer Fit, and Weight Math",
+      "id": "bmwt-armor-and-pack-math",
+      "paragraphs": [
+        "Bubble wrap cushions impact, not bending loads when heavy parcels press against padded mailers. Cardboard scraps shed dust and soften in humidity, whereas Ding Defend Shipping Protectors (88.9 × 114.3 mm corrugated plastic panels) deliver crisp stiffness at ~1.6 mm per sheet. Sandwiching team-bagged toploaders between two Ding Defend Shipping Protectors adds ~3.2 mm of armor with a 6 mm corner overhang.",
+        "Factor seam loss into mailer sizing. A #000 bubble mailer (101.6 × 203.2 mm outer) shrinks to ~95 × 175 mm internally—a snug fit for 88.9 mm Ding Defend shields. A #0 mailer (~145 × 225 mm usable) fits graded slabs (~82.5 × 136 mm) or multi-card bricks. A sleeved 35pt card (12 g), Team Bag (2 g), two Ding Defend panels (16 g), and #000 mailer (14 g) weigh ~44 g (1.55 oz), well under the 113 g (4 oz) Ground Advantage tier."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A single 35pt toploader wrapped in tri-folded paper measures roughly 2.5 mm thick, well under the 6.35 mm USPS letter cap, and often clears automated sorting. However, USPS classifies rigid inserts that cannot bend around an 11-inch drum as non-machinable. Using a flexible semi-rigid holder lowers jam risk, while adding a non-machinable stamp ensures hand sorting for stiff toploaders.",
+      "question": "Can I mail a 35pt toploader in a Plain White Envelope (PWE) without a non-machinable stamp?"
+    },
+    {
+      "answer": "One Ultra PRO Resealable Team Bag (85.7 × 98.4 mm) holds up to 35 penny-sleeved raw cards or one to three 35pt toploaders stacked flat. For single high-value cards, limit each bag to one or two toploaders so the adhesive flap folds snugly over the mouth with zero slack. For 30+ card lots, split bricks evenly across bags between rigid shields.",
+      "question": "How many cards fit in an Ultra PRO Resealable Team Bag for shipping?"
+    },
+    {
+      "answer": "Yes, for most singles and graded slabs. Hand-cut cardboard varies in crush strength, sheds paper dust, and buckles once damp. Ding Defend Shipping Protectors are uniform 88.9 × 114.3 mm corrugated plastic panels weighing ~8 g each, offering higher bending resistance at roughly half the thickness of double-walled cardboard. They protect toploader corners inside #000 and #0 bubble mailers while staying well under 4 oz.",
+      "question": "Are Ding Defend Shipping Protectors better than cardboard for BMWT shipping?"
+    },
+    {
+      "answer": "Upgrade to a rigid corrugated mailer box (such as 178 × 127 × 51 mm) whenever shipments hold three or more graded slabs, exceed $150 to $200 in value, or top 50 raw cards. Graded PSA, BGS, and CGC slabs (5.5 to 7.5 mm thick) ride safely inside a padded #0 BMWT when flanked by Ding Defend shields, while boxes eliminate flexing on larger lots.",
+      "question": "When should I upgrade from a BMWT to a rigid corrugated shipping box?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-semi-rigid-card-holders-for-psa-grading",
+    "best-graded-card-slab-sleeves-and-bumpers",
+    "should-you-put-a-penny-sleeve-inside-a-toploader",
+    "magnetic-one-touch-vs-toploader-protection-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ding Defend Shipping Protectors",
+    "Ultra PRO Resealable Team Bags"
+  ]
+}

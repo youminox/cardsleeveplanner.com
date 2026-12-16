@@ -1,0 +1,171 @@
+{
+  "id": 85,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "star-wars-unlimited-sleeve-size-guide",
+  "primaryKeyword": "star wars unlimited card sleeve size",
+  "secondaryKeywords": [
+    "star wars unlimited card sleeve size chart",
+    "star wars unlimited card sleeve size guide",
+    "63.5×88 mm · leader cases",
+    "tcg card sleeves archival"
+  ],
+  "title": "Star Wars: Unlimited Card Sleeve Size & Leader Protection",
+  "metaDescription": "Standard 63.5×88 mm sizing for Premier and Twin Suns decks plus clear snap-case options for double-sided Leader cards.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "wordCount": 1237,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 mm · Leader Cases",
+  "directAnswer": "Star Wars: Unlimited cards measure 63.5 × 88 mm (2.5 × 3.5 inches), matching standard TCG card dimensions. Use 66 × 91 mm outer sleeves at 100 microns (4 mil) for your 50-card draw deck and 10-card sideboard. Because Leaders are double-sided and stay outside the deck, house them in clear 63.5 × 88 mm rigid cases.",
+  "keyTakeaways": [
+    "Card & Sleeve Size: Star Wars: Unlimited cards measure 63.5 × 88 mm (2.5 × 3.5 in), fitting standard 66 × 91 mm outer sleeves and 64 × 89 mm inner sleeves.",
+    "Premier Pack Math: One 100-pack of Gamegenic Prime Matte Standard sleeves covers a 50-card deck, 10-card sideboard, and 40 spares.",
+    "Leader Cases: Use a clear Gamegenic Slide Card Case to flip double-sided Leaders safely without un-sleeving.",
+    "Archival Safety: Choose acid-free, PVC-free polypropylene to protect foil and Showcase inks."
+  ],
+  "comparisonTable": {
+    "caption": "Star Wars: Unlimited Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Format / Component",
+      "Card Size",
+      "Recommended Fit",
+      "Units Needed",
+      "Pack & Stack Math (100 µm)"
+    ],
+    "rows": [
+      [
+        "Premier Deck + Sideboard",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "66 × 91 mm Opaque Outer",
+        "60 sleeves",
+        "1 × 100-pack + 40 spares (~22 mm stack)"
+      ],
+      [
+        "Twin Suns Deck",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "66 × 91 mm Opaque Outer",
+        "80 sleeves",
+        "1 × 100-pack + 20 spares (~29 mm stack)"
+      ],
+      [
+        "Double-Sided Leader",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "Clear Rigid Case",
+        "1 (Premier) / 2 (Twin Suns)",
+        "1 × 12-pack Gamegenic Slide Card Case (~3.5 mm thick)"
+      ],
+      [
+        "Base & Tokens",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "Clear 66 × 91 mm Sleeve",
+        "1 Base + 6–10 Tokens",
+        "Clear fit prevents accidental deck shuffling"
+      ],
+      [
+        "Inner Seal Layer",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "64 × 89 mm Perfect-Fit",
+        "60–80 sleeves",
+        "Adds 100 µm/card (~29 mm for 60 double-sleeved)"
+      ],
+      [
+        "Limited (Draft/Sealed)",
+        "63.5 × 88 mm (2.5 × 3.5 in)",
+        "66 × 91 mm Matte Outer",
+        "30+ deck + spares",
+        "1 × 100-pack outfits two Limited decks"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card dimensions: 63.5 × 88 mm (2.5 × 3.5 in), ~0.30 mm stock",
+        "Outer sleeve spec: 66 × 91 mm, 100 microns (4 mil) polypropylene",
+        "Inner sleeve spec: 64 × 89 mm, 50–60 microns (2 mil) tight seal"
+      ],
+      "heading": "Star Wars: Unlimited Card Sleeve Size & Tolerance Specs",
+      "id": "swu-card-dimensions-and-sleeve-fit",
+      "paragraphs": [
+        "Every card in Star Wars: Unlimited measures 63.5 × 88 mm (2.5 × 3.5 inches) on ~0.30 mm stock. For this star wars unlimited card sleeve size guide, 66 × 91 mm outer sleeves are the standard benchmark. That 2.5 mm width and 3 mm height margin absorbs factory cutting variance while keeping the top edge sealed during mash shuffles.",
+        "For double-sleeving, pair 64 × 89 mm inner sleeves (50–60 microns / 2 mil) with a 100-micron (4 mil) outer layer. Models like Gamegenic Prime Matte Standard sleeves (66 × 91 mm) deliver consistent dye-lot sizing, crisp shuffle feel, and a matte surface that cuts overhead glare during long store tournaments."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Place Foil or Showcase Leaders inside a 64 × 89 mm perfect-fit sleeve before sliding them into a Gamegenic Slide Card Case. This soft barrier prevents micro-scratches against hard plastic.",
+        "title": "Pro Tip: Inner-Sleeve Leaders Before Casing"
+      },
+      "heading": "Why Leaders & Bases Require Separate Protection",
+      "id": "leader-and-base-protection-mechanics",
+      "paragraphs": [
+        "Leaders in Star Wars: Unlimited start horizontally in play and flip vertically into a Leader Unit after triggering their Epic Action. Standard opaque sleeves cover the reverse unit stats, forcing repeated mid-game un-sleeving that wears down corners on Hyperspace and Showcase copies.",
+        "A rigid Gamegenic Slide Card Case eliminates that friction. Its clear two-piece sliding frame holds 63.5 × 88 mm cards—including inner-sleeved cards—without exposing edges, and its hard shell ensures you never accidentally shuffle a Leader into your deck. Keep your Base and double-sided Experience or Shield tokens in clear 66 × 91 mm sleeves for easy post-game sorting."
+      ]
+    },
+    {
+      "bullets": [
+        "Premier (50 + 10 sideboard): 60 opaque sleeves + 1 Leader case + 1 clear Base sleeve",
+        "Twin Suns (80-card minimum): 80 opaque sleeves + 2 Leader cases + 1 clear Base sleeve",
+        "Limited (30-card minimum): 30–40 opaque sleeves + 1 Leader case + 1 clear Base sleeve"
+      ],
+      "heading": "Pack Math Across Premier, Twin Suns, and Limited",
+      "id": "deck-pack-math-and-format-counts",
+      "paragraphs": [
+        "Smart pack math avoids mid-event batch mismatches. A Premier build uses at least 50 draw-deck cards plus up to a 10-card sideboard. One 100-count pack of Gamegenic Prime Matte Standard sleeves covers all 60 matching cards and leaves 40 identical spares to swap out split corners.",
+        "Multiplayer Twin Suns uses an 80-card minimum draw deck alongside two Leaders and a Base, leaving 20 spare sleeves from a single 100-pack. In Booster Draft or Sealed (30-card minimum), one 100-pack comfortably outfits two Limited decks."
+      ]
+    },
+    {
+      "heading": "Stack Height Math & Deck Box Insert Realities",
+      "id": "stack-height-and-deck-box-fit",
+      "paragraphs": [
+        "Sleeve gauge determines whether deck boxes close cleanly. Un-sleeved, 60 cards stack to ~18 mm. Single-sleeved in 100-micron (4 mil) sleeves, that Premier stack grows to ~22–24 mm once pressed flat, while double-sleeving pushes 60 cards to ~29–31 mm.",
+        "Rigid cases also change box-insert clearance. A Gamegenic Slide Card Case measures roughly 70 × 94 × 3.5 mm externally, so tight 68 mm cardboard tuck boxes will bow or snag. Choose 80+ or 100+ side-loading deck boxes with wider trays to house your deck, sideboard, and rigid Leader cases cleanly."
+      ]
+    },
+    {
+      "heading": "Archival Storage for Showcase & Hyperspace Variants",
+      "id": "archival-storage-for-showcases-and-foils",
+      "paragraphs": [
+        "Long-term storage for high-rarity pulls requires strict tcg card sleeves archival standards. Always verify that sleeves and binder pages are acid-free and PVC-free polypropylene. Cheap vinyl (PVC) outgasses plasticizers over time, clouding sleeve clarity and bonding to metallic Hyperspace Foil and Showcase inks.",
+        "Use side-loading 9-pocket or 12-pocket binder pages with at least 67 × 92 mm pocket clearance so sleeved cards rest flat without edge curling. Store binders between 35% and 50% relative humidity; sealed inner sleeves slow moisture uptake that warps multi-layer foil stock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Star Wars: Unlimited uses the standard 63.5 × 88 mm (2.5 × 3.5 inch) TCG footprint shared by Magic: The Gathering and Pokémon. Any 66 × 91 mm outer sleeve—including Gamegenic Prime Matte Standard—fits cleanly with roughly 1.25 mm side clearance and 1.5 mm top margin. Smaller Japanese-size sleeves (59 × 86 mm) used for Yu-Gi-Oh! will not fit.",
+      "question": "Are Star Wars: Unlimited cards the same size as Magic or Pokémon cards?"
+    },
+    {
+      "answer": "No, opaque backs create unnecessary friction during matches. Every Leader is double-sided and flips from a horizontal base side to a vertical Leader Unit when deployed, so opaque sleeves force you to un-sleeve mid-game. Using a transparent 63.5 × 88 mm sleeve or a Gamegenic Slide Card Case keeps both sides visible and prevents shuffling your Leader into the deck.",
+      "question": "Should I use opaque sleeves on my Star Wars: Unlimited Leader?"
+    },
+    {
+      "answer": "Usually yes, provided the box has at least 35 mm of interior depth and you press trapped air out first. Sixty cards in 64 × 89 mm inner sleeves plus 100-micron outer sleeves measure roughly 29 to 31 mm compressed, leaving room for a 10-card sideboard. Rigid Leader cases add ~3.5 mm each and fit best in 100+ capacity boxes.",
+      "question": "Will a double-sleeved Premier deck fit inside an 80-card deck box?"
+    },
+    {
+      "answer": "Many Common Bases in booster packs feature Experience or Shield tokens on the reverse side, making clear sleeves ideal. Place your active Base in a transparent 66 × 91 mm sleeve—or a contrasting color—so it stays distinct from your draw deck. Keep 6 to 10 tokens in clear sleeves alongside your dice for fast flips during combat.",
+      "question": "How should I sleeve double-sided Common Bases and Tokens in SWU?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Prime Matte Standard",
+    "Gamegenic Slide Card Case"
+  ]
+}

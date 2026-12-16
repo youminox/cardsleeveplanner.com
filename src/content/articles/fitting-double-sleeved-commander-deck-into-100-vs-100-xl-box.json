@@ -1,0 +1,182 @@
+{
+  "id": 47,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "fitting-double-sleeved-commander-deck-into-100-vs-100-xl-box",
+  "primaryKeyword": "will double sleeved commander deck fit in boulder 100",
+  "secondaryKeywords": [
+    "will double sleeved commander deck fit in boulder 100 chart",
+    "will double sleeved commander deck fit in boulder 100 guide",
+    "72 mm vs 80+ mm cavity",
+    "deck boxes storage archival"
+  ],
+  "title": "Fitting a Double-Sleeved Commander Deck: 100+ vs. 100+ XL",
+  "metaDescription": "Exact internal cavity depth in millimeters explaining why Dragon Shield + Sealable inners need 80+ mm XL boxes over 72 mm standard boxes.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1575,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "72 mm vs 80+ mm Cavity",
+  "directAnswer": "A standard 100-card double-sleeved Commander deck fits in an Ultimate Guard Boulder 100+ (72 mm cavity) only with thin 100-micron outer sleeves like Katana, 50-micron inner sleeves, and pressed-out air. Thicker 120-micron Dragon Shield Mattes, sealable or hard inners, heavy foils, or tokens push stack depth past 73 mm, requiring an 80+ mm box like the Gamegenic Bastion 100+ XL.",
+  "keyTakeaways": [
+    "Standard 100+ deck boxes offer roughly 71–72 mm of internal depth, leaving minimal clearance for thick sleeves or tokens.",
+    "True 100+ XL boxes expand internal cavity depth to 80–84 mm, holding 100 thick double-sleeved cards plus tokens.",
+    "A 100-card deck in 120-micron outer sleeves and sealable or hard inner sleeves compresses to 68–78 mm.",
+    "Expelling trapped air overnight prevents top-edge sleeve pinching when seating friction-fit lids."
+  ],
+  "comparisonTable": {
+    "caption": "100-Card Commander Stack Thickness vs. 72 mm and 80+ mm Deck Box Cavities",
+    "headers": [
+      "Sleeve Configuration (100 Cards)",
+      "Per-Card Thickness",
+      "Compressed Stack Depth",
+      "Fresh / Uncompressed Depth",
+      "Boulder 100+ (72 mm)",
+      "Bastion 100+ XL (80+ mm)"
+    ],
+    "rows": [
+      [
+        "Single-Sleeved (100–120 µm Matte)",
+        "0.51–0.55 mm",
+        "51–55 mm (2.01–2.17 in)",
+        "56–60 mm",
+        "Fits + 15+ tokens",
+        "Loose fit; needs filler"
+      ],
+      [
+        "50 µm Inner + 100 µm Katana / Eclipse",
+        "0.61 mm",
+        "61–63 mm (2.40–2.48 in)",
+        "67–71 mm",
+        "Snug fit; 0–2 tokens",
+        "Easy fit + 15 tokens"
+      ],
+      [
+        "50 µm Inner + 120 µm Dragon Shield Matte",
+        "0.65 mm",
+        "65–68 mm (2.56–2.68 in)",
+        "72–76 mm",
+        "Tight; risks lid pinch",
+        "Clean fit + 10–12 tokens"
+      ],
+      [
+        "Sealable Inner + 120 µm Dragon Shield",
+        "0.68 mm",
+        "68–71 mm (2.68–2.80 in)",
+        "75–79 mm",
+        "Fails to close cleanly",
+        "Clean fit + 6–8 tokens"
+      ],
+      [
+        "100 µm Perfect Hard + 120 µm Dragon Shield",
+        "0.75 mm",
+        "75–78 mm (2.95–3.07 in)",
+        "81–85 mm",
+        "Will not fit",
+        "Snug fit; 0–2 tokens"
+      ],
+      [
+        "Heavy Foil (40+ Foils) + Standard Double",
+        "0.67–0.70 mm",
+        "67–71 mm (2.64–2.80 in)",
+        "74–78 mm",
+        "Overfills 72 mm cavity",
+        "Clean fit + 5–8 tokens"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Thin outer + standard inner (Katana + KMC Perfect Fit): compresses to 61–63 mm and fits a 72 mm cavity with minimal effort.",
+        "Thick outer + standard inner (Dragon Shield Matte + Perfect Fit): settles at 65–68 mm compressed, leaving almost no safety margin against the lid bevel.",
+        "Sealable or hard inner builds: measure 68–78 mm even when flattened, making a 72 mm box unworkable without bending cards."
+      ],
+      "callout": {
+        "body": "Never force a freshly double-sleeved deck into a 72 mm box if you feel spring resistance on the final 3 mm of lid travel. Trapped air turns the deck into a wedge that bows foil cards and creases top sleeve openings against the inner shell seam.",
+        "title": "Collector Check: The 3 mm Lid Resistance Rule"
+      },
+      "heading": "Will a Double-Sleeved Commander Deck Fit in a Boulder 100+?",
+      "id": "will-double-sleeved-commander-deck-fit-boulder-100",
+      "paragraphs": [
+        "Players asking whether a double-sleeved Commander deck will fit in a Boulder 100+ get conflicting answers online because sleeve tolerances vary by more than 14 mm across a 100-card stack. The Ultimate Guard Boulder 100+ has an internal cavity depth of approximately 72 mm (2.83 inches), engineered around a slim outer footprint rather than generous token clearance. That geometry works reliably for thin outer sleeves paired with 50-micron inner sleeves, provided the air has been pressed out first.",
+        "Problems start the moment your build deviates from thin, non-foil cardstock. Dragon Shield Matte sleeves measure roughly 120 microns per wall compared to 100 microns on Ultimate Guard Katana or Ultra PRO Eclipse sleeves. Across 100 cards, that seemingly minor 20-micron difference per wall adds 4 mm to total stack depth, pushing freshly sleeved decks past the Boulder's usable 72 mm threshold and leaving zero room for tokens or dividers."
+      ]
+    },
+    {
+      "bullets": [
+        "Outer matte sleeves: 1 box of 100 (Dragon Shield, Katana, or Eclipse), or 2 boxes if you want matching-lot tournament spares.",
+        "Standard or sealable inner sleeves: 1 pack of 100 (KMC Perfect Fit or Dragon Shield Sealable).",
+        "Heavy inner sleeves: 2 packs of 50 (KMC Perfect Hard ships in 50-count packs rather than 100-count packs).",
+        "Token budget: 10 single-sleeved tokens add roughly 5.5 mm to your internal stack measurement."
+      ],
+      "heading": "72 mm vs. 80+ mm Cavity: Exact Stack Math and Pack Sizing",
+      "id": "72-mm-vs-80-mm-cavity-stack-math",
+      "paragraphs": [
+        "Understanding the 72 mm vs. 80+ mm cavity gap starts with raw card stock. A standard Magic: The Gathering card measures roughly 0.305 mm (12 pt), so 100 unsleeved non-foil cards stand 30.5 mm tall. Foil cards add 0.03 to 0.04 mm of laminated layer thickness each, meaning a half-foil Commander list gains nearly 2 mm before sleeves are even added.",
+        "Double-sleeving multiplies plastic walls across all 100 cards. Standard 50-micron inner sleeves add 0.10 mm per card (10 mm per deck), while 100-micron outer sleeves add 0.20 mm per card (20 mm per deck), bringing a 100-card build to roughly 60.5–63 mm once compressed. Upgrading to 120-micron Dragon Shield Mattes adds 24 mm instead of 20 mm, and swapping to sealable or 100-micron hard inners pushes the compressed stack to 68–78 mm.",
+        "For deck boxes and archival storage, pack math matters just as much as millimeter gauge. Most collectors forget that sleeve counts do not always scale evenly to a 100-card singleton format, especially when factoring in single-sleeved tokens that share the main cavity."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When sizing archival storage for high-value Commander staples, match the box to your thickest card layer rather than your compressed baseline. An 80+ mm XL cavity eliminates friction wear on outer matte backs whenever you draw or return the deck.",
+        "title": "Archival Sizing Tip: Leave 4–6 mm of Play"
+      },
+      "heading": "Ultimate Guard Boulder 100+ vs. Gamegenic Bastion 100+ XL",
+      "id": "boulder-100-vs-bastion-100-xl-insert-fit",
+      "paragraphs": [
+        "The Ultimate Guard Boulder 100+ remains the gold standard for minimalist bag footprint, especially when dropped inside larger multi-deck cases like an Arkhive. Its soft-touch polycarbonate shell closes with a tight friction seal that keeps moisture and dust out. However, because the upper half slides over the lower rim, any stack taller than 71 mm presses directly into the angled internal lip, risking corner dings on the front and back cards.",
+        "The Gamegenic Bastion 100+ XL solves that clearance ceiling by extending the internal cavity to 80+ mm (roughly 81–84 mm of usable depth). Its rigid click-lock housing uses straight vertical walls instead of deep tapered overlaps, letting 100 cards in Dragon Shield Mattes and Sealable inners slide in vertically without scraping. You also retain enough slack to slip in 10 to 12 single-sleeved tokens and a plastic divider without compressing the main deck."
+      ]
+    },
+    {
+      "bullets": [
+        "Orient inner sleeves opening-down and outer sleeves opening-up so trapped air escapes naturally when pressed.",
+        "Compress freshly sleeved decks in four 25-card stacks for 12–24 hours under a flat hardcover book before boxing.",
+        "Store your commander in a slim mini-snap case inside an XL cavity, or keep only 99 cards in a tight 72 mm box if carrying the commander separately.",
+        "Skip thick cardstock dividers inside 72 mm boxes; even a 1 mm divider steals critical corner clearance."
+      ],
+      "heading": "De-Gassing, Foil Curl, and Box-Insert Fit Realities",
+      "id": "archival-degassing-and-box-insert-realities",
+      "paragraphs": [
+        "Freshly double-sleeved decks always fail box tests on day one because air gets trapped between the smooth inner film and the textured outer back. Across 100 cards, that microscopic cushion adds 6 to 9 mm of spongy height—turning a 65 mm Dragon Shield build into a 74 mm stack that pops friction lids open. Pressing the deck too aggressively with bare hands risks creasing foils; steady, flat weight is far safer.",
+        "Box-insert fit also changes how tight a 100-card cavity feels during regular play. While a tightly packed 72 mm box actually helps keep mild foil curl flat over long-term storage, an overcrowded deck becomes frustrating to pull out mid-game because your fingers cannot pinch the front and rear cards cleanly. Choosing an 80+ mm XL box gives you effortless finger access while keeping cards upright and protected."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Barely, and only after compressing trapped air. With standard 50-micron inner sleeves and non-foil cardstock resting flat for 24 hours, 100 Dragon Shield Matte cards measure 65 to 68 mm—just inside the Boulder 100+ 72 mm cavity. Freshly sleeved decks trap air at 73 to 76 mm, and adding Dragon Shield Sealables, multiple foils, or tokens prevents the friction-fit lid from closing without pinching top sleeve edges.",
+      "question": "Will a double-sleeved Commander deck in Dragon Shield Mattes fit in an Ultimate Guard Boulder 100+?"
+    },
+    {
+      "answer": "Yes, an 80+ mm XL box is required for KMC Perfect Hard inner sleeves. Perfect Hard inners use 100-micron walls instead of standard 50-micron film, adding roughly 20 mm across 100 cards rather than 10 mm. Combined with 120-micron outer matte sleeves, the compressed deck stack measures 75 to 78 mm, which exceeds a 72 mm cavity and fits comfortably inside the Gamegenic Bastion 100+ XL.",
+      "question": "Do I need a 100+ XL box if I use KMC Perfect Hard inner sleeves?"
+    },
+    {
+      "answer": "Inside an 80+ mm cavity like the Gamegenic Bastion 100+ XL, a compressed 100-card double-sleeved deck leaves 12 to 16 mm of spare depth. That clearance holds 15 to 20 single-sleeved tokens at roughly 0.55 mm each, or 10 to 12 tokens alongside a rigid plastic divider. Heavy foil lists or sealable inner sleeves narrow that leftover clearance to roughly 6 to 10 tokens.",
+      "question": "How many extra tokens fit in an 80+ mm XL deck box with a double-sleeved deck?"
+    },
+    {
+      "answer": "Double-sleeving traps thin pockets of air between the inner sleeve, outer sleeve, and card face. Across 100 cards, that cushion adds 6 to 9 mm of springy height, turning a 65 mm stack into a 73 mm brick. Pressing the deck in 25-card batches or setting a flat hardcover book on top overnight expels trapped air and stabilizes the stack for archival storage.",
+      "question": "Why does a newly double-sleeved deck feel too thick for its deck box on day one?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "mtg-cube-sleeving-and-storage-blueprint-360-540-720",
+    "how-to-organize-10000-bulk-trading-card-collection",
+    "preventing-moisture-and-mold-in-cardboard-monster-boxes",
+    "best-mtg-commander-deck-boxes",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Bastion 100+ XL",
+    "Ultimate Guard Boulder 100+"
+  ]
+}

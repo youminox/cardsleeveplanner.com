@@ -1,0 +1,174 @@
+{
+  "id": 208,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "sorting-pokemon-bulk-for-trade-in-or-set-building",
+  "primaryKeyword": "how to sort pokemon bulk cards",
+  "secondaryKeywords": [
+    "how to sort pokemon bulk cards chart",
+    "how to sort pokemon bulk cards guide",
+    "zero-damage bulk prep",
+    "deck boxes storage archival"
+  ],
+  "title": "How to Sort & Pack Pokémon Bulk for Trade-Ins or Master Sets",
+  "metaDescription": "Separating holos, reverse holos, trainers, and energies into 100-card bundles without rubber bands that crease card edges.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-13",
+  "publishedAt": "2027-05-13",
+  "updatedAt": "2027-05-13",
+  "wordCount": 1372,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Zero-Damage Bulk Prep",
+  "directAnswer": "Sort Pokémon bulk by rarity first, then expansion set and collector number. Keep 63 × 88 mm Commons and Uncommons unsleeved, and protect foils in 66 × 91 mm penny sleeves. Each ~12 pt (0.31 mm) unsleeved card stacks to 31 mm (1.22 in) per 100 cards. Pack tight, rubber-band-free bricks inside rigid boxes like a BCW Super Monster Box 5000.",
+  "keyTakeaways": [
+    "Triage Commons, Uncommons, Rares, Reverse Holos, and hits during pack openings using a 6-cell BCW Modular Card Sorting Tray.",
+    "Budget 31 mm (1.22 in) per 100 unsleeved cards and 43 mm (1.69 in) per 100 penny-sleeved cards when sizing rows.",
+    "Use 86 × 114 mm (3-3/8 × 4-1/2 in) team bags or acid-free paper strips—never rubber bands—for zero-damage bulk prep.",
+    "Pull code cards and molded plastic dividers, and brace row gaps with closed-cell foam spacers."
+  ],
+  "comparisonTable": {
+    "caption": "How to Sort Pokémon Bulk Cards Chart: Stack Thickness & BCW 5000 Row Fit (63 × 88 mm)",
+    "headers": [
+      "Bulk Prep State",
+      "Card Gauge",
+      "100-Card Stack",
+      "1,000-Card Run",
+      "BCW 5000 Row Fit",
+      "Prep Rule"
+    ],
+    "rows": [
+      [
+        "Matte C/UC/Rare (Unsleeved)",
+        "~12 pt (0.31 mm)",
+        "31 mm (1.22 in)",
+        "310 mm (12.20 in)",
+        "~1,400 / row (~7,000 max)",
+        "Uniform facing; 100-card bricks"
+      ],
+      [
+        "Reverse Holo / Holo (Unsleeved)",
+        "~13.5 pt (0.34 mm)",
+        "34 mm (1.34 in)",
+        "340 mm (13.39 in)",
+        "~1,300 / row (~6,500 max)",
+        "Separate from matte bulk"
+      ],
+      [
+        "Penny-Sleeved (2-mil PP)",
+        "~17 pt (0.43 mm)",
+        "43 mm (1.69 in)",
+        "430 mm (16.93 in)",
+        "~1,020 / row (~5,100 max)",
+        "Use for ex/V, IR & master sets"
+      ],
+      [
+        "Team-Bagged 100-Card Brick",
+        "~12 pt + 2-mil bag",
+        "32 mm (1.26 in)",
+        "320 mm (12.60 in)",
+        "~1,380 / row (~6,900 max)",
+        "Trade-in shipping; zero dents"
+      ],
+      [
+        "35 pt Toploader (76 × 102 mm)",
+        "~67 pt (1.70 mm)",
+        "170 mm (6.69 in)",
+        "1,700 mm (66.93 in)",
+        "Does not fit upright",
+        "Use 5-in toploader boxes"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Cells 1–2 (BCW Modular Card Sorting Tray): Commons and Uncommons facing the same direction.",
+        "Cell 3: Non-holo Rares and playable Trainer staples routed to deck boxes.",
+        "Cell 4: Reverse Holos and Holo Rares separated from matte bulk.",
+        "Cells 5–6: Penny-sleeved ex/V hits, Basic Energies, and pulled code cards."
+      ],
+      "heading": "Triage Workflow: Trade-Ins vs. Master Sets",
+      "id": "triage-workflow-for-trade-ins-vs-master-sets",
+      "paragraphs": [
+        "Learning how to sort Pokémon bulk cards starts by matching your workflow to your end goal. Trade-in buylists pay flat rates by rarity tier—Commons/Uncommons, non-holo Rares, Reverse Holos, Holo Rares, and Basic Energies—regardless of expansion. Sorting trade-in bulk by set wastes hours; buyers only require uniform orientation, clean edges, and English-only consistency.",
+        "Master sets reverse that priority: sort by expansion code (such as SVI, PAL, or SSP) and ascending collector number (`001` upward), pairing regular prints beside Reverse Holos. One 36-pack Scarlet & Violet booster box yields 396 cards (360 playable plus 36 Basic Energies and 36 code cards)—roughly 144 Commons, 108 Uncommons, 72 Reverse Holo/Illustration slots, and 36 Holo Rare or higher hits. Sorting pulls straight into a 6-cell BCW Modular Card Sorting Tray separates every tier in one pass."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Do not penny-sleeve $0.01 Commons, Uncommons, or bulk Reverse Holos for trade-ins; buyers charge fees to un-sleeve stacks. Reserve 66 × 91 mm PVC-free penny sleeves for Double Rares (ex/V), Illustration Rares, and foils above $0.50.",
+        "title": "Sleeve Thresholds for Trade-In Compliance"
+      },
+      "heading": "Zero-Damage Bulk Prep & Stack Math",
+      "id": "zero-damage-bulk-prep-and-stack-math",
+      "paragraphs": [
+        "Zero-damage bulk prep depends on exact cardstock gauge and tension-free bundling. Standard 63 × 88 mm (2.5 × 3.5 in) English Pokémon cards measure ~12 pt (0.31 mm) for matte Commons/Uncommons and ~13.5 pt (0.34 mm) for laminated Holos and Reverse Holos. A 100-card unsleeved stack stands 31 mm (1.22 in) tall for matte stock or 34 mm (1.34 in) for foils.",
+        "Never wrap stacks with rubber bands, zip-ties, or direct masking tape; bands crush soft 12 pt edges within hours and stain borders as latex degrades. Measure 100-card bricks against a 31 mm spacer block—or weigh ~177 g—then slip each brick into an 86 × 114 mm (3-3/8 × 4-1/2 in) 2-mil polypropylene team bag or wrap it in acid-free paper taped only to itself."
+      ]
+    },
+    {
+      "bullets": [
+        "Leave 10–15 mm at row ends for acid-free foam spacer blocks.",
+        "Keep rows 85–95% full so Reverse Holos stay flat without corner crush."
+      ],
+      "heading": "Box Sizing, Row Tolerances & Insert Fit",
+      "id": "box-sizing-and-insert-fit-realities",
+      "paragraphs": [
+        "Box capacity labels mislead Pokémon collectors because makers benchmark with thicker 20 pt sports cards. A BCW Super Monster Box 5000 measures 483 × 397 × 102 mm (19 × 15-5/8 × 4 in) externally, with five 454 mm (17-7/8 in) rows measuring 73 mm (2-7/8 in) wide by 95 mm (3-3/4 in) high. At ~12 pt per card, each row fits ~1,400 unsleeved Pokémon cards (~7,000 total) or ~1,020 penny-sleeved cards (~5,100 total).",
+        "Verify accessory clearances before loading rows. Standard 66 × 91 mm penny sleeves clear the 73 mm row width and 95 mm height with 3.5 mm of side play per margin. By contrast, 35 pt toploaders (76 × 102 mm / 3 × 4 in) are too wide and too tall to stand upright inside a Super Monster Box. When staging sets in Elite Trainer Boxes (~170 mm depth, ~525 unsleeved cards), pad the 74 mm width gap with dividers."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Pull glossy code cards and sharp plastic ETB dividers before compressing any row. Molded plastic tabs press permanent dents into adjacent 12 pt card faces whenever heavy storage boxes shift.",
+        "title": "Remove Code Cards & Molded Plastic Dividers"
+      },
+      "heading": "Master Set Indexing & Archival Storage",
+      "id": "master-set-indexing-and-archival-storage",
+      "paragraphs": [
+        "For deck boxes, storage, and archival master sets, treat bulk boxes as the overflow reservoir behind your binders. Sleeve one near-mint copy of every standard card and Reverse Holo in 66 × 91 mm PVC-free penny sleeves inside a side-loading binder, then file excess pulls by set code and collector range into labeled corrugated rows.",
+        "Trim rigid polypropylene dividers to 93 mm tall so index tabs clear the 95 mm Super Monster Box lid, labeling ranges in archival ink (e.g., `PAL 001–193`). Hold rooms at 35–50% relative humidity and 18–21 °C (65–70 °F) so foil-laminated Reverse Holos do not curl in half-empty rows."
+      ]
+    },
+    {
+      "heading": "Packing Bulk Safely for Mail-In Trade-Ins",
+      "id": "packing-bulk-for-mail-in-trade-ins",
+      "paragraphs": [
+        "Weigh mail-in bulk early: 1,000 unsleeved Pokémon cards weigh ~1.77 kg (3.9 lbs), pushing a 5,000-card box past 9 kg (20 lbs). Use USPS Priority Mail Flat Rate Boxes or double-walled cartons holding 800-count boxes or snug 100-card team-bagged bricks.",
+        "Eliminate dead air inside both card rows and outer cartons using folded kraft paper or closed-cell foam sheets—never loose peanuts, which shift and let stacks telescope. Seal seams in an H-pattern with reinforced tape, enclose an itemized rarity-count sheet, and photograph packed rows before sealing."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A BCW Super Monster Box 5000 holds roughly 6,500 to 7,000 unsleeved modern Pokémon cards, or about 5,000 to 5,100 cards in 66 × 91 mm penny sleeves. Each of its five rows measures 454 mm (17-7/8 in) long, and modern ~12 pt (0.31 mm) Pokémon cards are thinner than the 20 pt sports cards BCW uses for baseline ratings. Leave 10–15 mm per row for foam spacers.",
+      "question": "How many Pokémon bulk cards fit in a BCW Super Monster Box 5000?"
+    },
+    {
+      "answer": "No—keep Commons, Uncommons, non-holo Rares, and low-value Reverse Holos unsleeved when submitting bulk for trade-ins. Bulk buyers verify counts by hand and deduct sorting fees if staff must strip thousands of penny sleeves. Only sleeve Double Rares (ex/V), Illustration Rares, and higher-value foils in 66 × 91 mm polypropylene sleeves, and pack them in a separate labeled brick.",
+      "question": "Should I sleeve Pokémon bulk cards before sending them for trade-in?"
+    },
+    {
+      "answer": "Slide each 100-card brick (31 mm thick for matte bulk, 34 mm for holos) into an 86 × 114 mm (3-3/8 × 4-1/2 in) 2-mil polypropylene team bag, or wrap a 25 mm strip of acid-free paper around the stack and tape the paper to itself. Never use rubber bands or masking tape directly on 63 × 88 mm borders, which dent edges.",
+      "question": "How do you bundle 100-card Pokémon bulk stacks without damaging edges?"
+    },
+    {
+      "answer": "Sort master-set cards by expansion code first, then strictly by ascending collector number (`001` upward), placing standard and Reverse Holo variants side by side. Keep one near-mint copy of each card inside 66 × 91 mm PVC-free penny sleeves in a side-loading binder, and route excess duplicates into set-labeled rows inside a BCW Super Monster Box 5000 padded with foam blocks.",
+      "question": "What is the best way to sort Pokémon cards for a master set?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+    "best-hard-shell-graded-slab-carrying-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "BCW Super Monster Box 5000",
+    "BCW Modular Card Sorting Tray"
+  ]
+}

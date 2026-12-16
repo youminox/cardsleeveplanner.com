@@ -1,0 +1,189 @@
+{
+  "id": 293,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "splendor-and-century-sleeve-size-guide",
+  "primaryKeyword": "splendor card sleeve size",
+  "secondaryKeywords": [
+    "splendor card sleeve size chart",
+    "splendor card sleeve size guide",
+    "3 sizes · engine builders",
+    "board game sleeves archival"
+  ],
+  "title": "Splendor, Splendor Duel & Century: Spice Road Sleeve Guide",
+  "metaDescription": "63.5×88 mm for Splendor (90 cards), 44×68 mm for Splendor Duel (67 cards), and 70×120 mm Tarot for Century: Spice Road (94 cards).",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-06",
+  "publishedAt": "2027-08-06",
+  "updatedAt": "2027-08-06",
+  "wordCount": 1472,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "3 Sizes · Engine Builders",
+  "directAnswer": "The standard splendor card sleeve size is 63.5 × 88 mm (2.5\" × 3.5\") for all 90 base development cards. Splendor Duel shifts down to 67 Mini Euro cards requiring 45 × 68 mm sleeves, while Century: Spice Road uses 94 Tarot cards measuring 70 × 120 mm. Using 60-micron archival polypropylene sleeves protects heavily shuffled engine-builder decks while preserving stock insert fit.",
+  "keyTakeaways": [
+    "Splendor & Expansions: 90 base cards (120 with Cities of Splendor) measure 63.5 × 88 mm; one 110-pack of Sleeve Kings Standard 63.5x88mm covers the base box.",
+    "Splendor Duel Sizing: Contains 67 Jewel cards at 44 × 68 mm (45 × 68 mm Mini Euro sleeves); the 4 punchboard Royal tiles stay unsleeved.",
+    "Century: Spice Road Sizing: All 94 Tarot cards (70 × 120 mm) fit inside one 110-pack of Sleeve Kings Tarot 70x120mm with 16 spares left over.",
+    "Insert Compatibility: 60-micron sleeves seat flush inside stock vacuum-formed trays, whereas 100-micron sleeves swell stack height by over 60% and lift box lids."
+  ],
+  "comparisonTable": {
+    "caption": "Splendor Card Sleeve Size Chart & Pack Math (3 Sizes · Engine Builders)",
+    "headers": [
+      "Game / Edition",
+      "Sleeve Size",
+      "Card Count",
+      "Recommended Model",
+      "Packs (110/pk)",
+      "Insert Fit (60µm vs 100µm)"
+    ],
+    "rows": [
+      [
+        "Splendor (Base Game)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "90 cards",
+        "Sleeve Kings Standard 63.5x88mm",
+        "1 pack (20 spares)",
+        "60µm snug; 100µm overflows"
+      ],
+      [
+        "Splendor: Cities of Splendor",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "30 Orient cards (120 total)",
+        "Sleeve Kings Standard 63.5x88mm",
+        "2 packs (100 spares)",
+        "60µm fits split; 100µm too tall"
+      ],
+      [
+        "Splendor Marvel",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "90 cards",
+        "Sleeve Kings Standard 63.5x88mm",
+        "1 pack (20 spares)",
+        "60µm fits molded tray wells"
+      ],
+      [
+        "Splendor Duel",
+        "45 × 68 mm (1.77\" × 2.68\")",
+        "67 Jewel cards",
+        "Mini Euro (45 × 68 mm)",
+        "1 pack (43 spares)",
+        "60µm fits stock insert cleanly"
+      ],
+      [
+        "Century: Spice Road",
+        "70 × 120 mm (2.75\" × 4.72\")",
+        "94 Tarot cards (89 + 5 mats)",
+        "Sleeve Kings Tarot 70x120mm",
+        "1 pack (16 spares)",
+        "60µm flush; 100µm lifts tray"
+      ],
+      [
+        "Century: Golem Edition",
+        "70 × 120 mm (2.75\" × 4.72\")",
+        "94 Tarot cards (89 + 5 mats)",
+        "Sleeve Kings Tarot 70x120mm",
+        "1 pack (16 spares)",
+        "60µm fits well; 100µm tight"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Level 1 / Level 2 / Level 3 split: 40 + 30 + 20 = 90 cards (base).",
+        "Cities of Splendor Orient expansion: +30 cards (10 per tier) = 120 total.",
+        "Unsleeved components: 10 Noble cardboard tiles (4 Avenger or Location tiles in Splendor Marvel)."
+      ],
+      "callout": {
+        "body": "Splendor Level 2 and Level 3 cards feature deep black and navy edges that chip after a dozen mash shuffles. Sleeving early prevents subtle corner whitening from giving away high-value draws on top of the deck.",
+        "title": "Preventing Marked Dark Borders"
+      },
+      "heading": "Splendor Card Sleeve Size Guide & Expansion Math",
+      "id": "splendor-card-sleeve-size-guide",
+      "paragraphs": [
+        "When planning protection for this trio of 3 sizes · engine builders, base Splendor is the easiest starting point. Every copy of original Splendor (2014 and 2024 editions) contains 90 development cards split across three tiers: 40 Level 1, 30 Level 2, and 20 Level 3 cards. Each card measures 63.5 × 88 mm, matching standard Poker and Magic: The Gathering dimensions. Because the 10 Noble tiles are thick punchboard squares, they never enter a shuffle pile and stay unsleeved.",
+        "Buying by pack count keeps waste low. One 110-count pack of Sleeve Kings Standard 63.5x88mm covers all 90 base cards with 20 backups. Adding the Cities of Splendor expansion introduces 30 Orient module cards at the same 63.5 × 88 mm size, pushing your total to 120 cards and requiring two packs. Splendor Marvel also uses 90 standard cards."
+      ]
+    },
+    {
+      "bullets": [
+        "Jewel deck breakdown: 30 Level 1, 24 Level 2, and 13 Level 3 cards.",
+        "Recommended fit: 45 × 68 mm Mini Euro (avoid 41 × 63 mm Mini American sleeves, which are too narrow and short)."
+      ],
+      "heading": "Splendor Duel: Mini Euro Dimensions & Card Counts",
+      "id": "splendor-duel-mini-euro-dimensions",
+      "paragraphs": [
+        "Splendor Duel condenses the market grid for two players by shrinking its development deck to Mini Euro proportions. The box contains 67 Jewel cards—30 Level 1, 24 Level 2, and 13 Level 3—measuring roughly 44 × 68 mm. Pairing them with 45 × 68 mm Mini Euro sleeves leaves minimal side overhang so pyramid rows stay aligned on small tables.",
+        "Avoid over-buying sleeves for non-card components. The 4 Royal cards in Splendor Duel are thick punchboard tiles, and the 3 Privilege tokens are heavy cardboard or resin pieces depending on print run. Only the 67 Jewel cards experience shuffle friction, leaving 43 spare sleeves from a standard 110-pack."
+      ]
+    },
+    {
+      "bullets": [
+        "Shuffled & hand cards (89 total): 43 Merchant cards, 36 Point cards, and 10 Starter cards (2 per player).",
+        "Stationary player mats (5 total): 5 Caravan cards at 70 × 120 mm (optional to sleeve if you want uniform stack height)."
+      ],
+      "heading": "Century: Spice Road & Golem Edition Tarot Sleeving",
+      "id": "century-spice-road-tarot-sizing",
+      "paragraphs": [
+        "Century: Spice Road—along with its crystal-themed Century: Golem Edition sibling—goes the opposite direction with 94 oversized Tarot cards measuring 70 × 120 mm (2.75\" × 4.72\"). Unlike Splendor's static market flips, Century asks players to hold their entire Merchant engine in hand, fan cards repeatedly, and slap played actions onto the table every turn, accelerating edge wear and skin-oil transfer.",
+        "Legacy board game sleeve brands often sell Tarot sleeves in 50-count packs, forcing collectors to buy two packs and still end up tight on spares. A single 110-pack of Sleeve Kings Tarot 70x120mm wraps all 94 cards—including the 5 stationary Caravan player-mat cards—with 16 extras left for replacements."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Freshly sleeved 70 × 120 mm Century decks trap pockets of air and can topple mid-game. Stack the sleeved Point and Merchant piles under two heavy hardcover books for 12 hours before your first session.",
+        "title": "Flattening Newly Sleeved Tarot Decks"
+      },
+      "heading": "Box Insert Fit Realities & Micron Stack Math",
+      "id": "box-insert-fit-and-micron-math",
+      "paragraphs": [
+        "Sleeve thickness dictates whether your game still closes flush. Unsleeved cardstock averages 0.30 mm thick, giving Splendor's 90-card deck a 27 mm stack height. Sleeving with 60-micron polypropylene adds 0.12 mm per card (both front and back walls), raising the stack to 37.8 mm. Stepping up to 100-micron premium sleeves adds 0.20 mm per card, inflating the stack to 45 mm—a 67% jump.",
+        "In classic Splendor's rigid vacuum-formed tray and Century: Spice Road's molded Tarot well, 60-micron sleeves sit flush inside the dividers. Thick 100-micron sleeves force cards above the plastic rim, warping the rulebook and lifting the box lid."
+      ]
+    },
+    {
+      "bullets": [
+        "Material check: Acid-free, PVC-free clear polypropylene.",
+        "Optimal gauge: 60 microns for balanced shuffle snap and factory tray retention."
+      ],
+      "heading": "Archival Protection Standards for Frequently Shuffled Decks",
+      "id": "board-game-sleeves-archival-standards",
+      "paragraphs": [
+        "Evaluating board game sleeves archival quality comes down to resin chemistry and cut consistency. Cheap soft-vinyl or PVC sleeves leach plasticizers over three to five years, causing surfaces to cloud and stick to high-gloss ink. Always specify 100% acid-free, PVC-free polypropylene (CPP or BOPP) so your Century artwork and Splendor gem borders stay chemically inert in long-term shelf storage.",
+        "Consistent side-seam welds matter just as much as thickness. Look for tolerances within ±0.5 mm across a 110-pack so corners never snag during quick mash shuffles between rounds, and keep leftover spares from the same batch inside the box."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Base Splendor uses 90 standard 63.5 × 88 mm (2.5\" × 3.5\") cards, matching standard Poker and Magic: The Gathering sleeves. One 110-pack of Sleeve Kings Standard 63.5x88mm covers the entire base game with 20 spares. If you add the Cities of Splendor expansion, you will need 30 more 63.5 × 88 mm sleeves for the Orient deck, bringing the total to 120 cards across two packs.",
+      "question": "What splendor card sleeve size fits the base game and expansions?"
+    },
+    {
+      "answer": "No. In base Splendor, the 10 Noble tiles are thick punchboard squares that remain face-up on the table and are never shuffled. Likewise, Splendor Duel uses 4 thick cardboard Royal tiles and 3 Privilege tokens that stay unsleeved. You only need 67 Mini Euro 45 × 68 mm sleeves for Splendor Duel's shuffled Jewel card decks across Tiers 1, 2, and 3.",
+      "question": "Do you sleeve the Noble tiles in Splendor or the Royal cards in Splendor Duel?"
+    },
+    {
+      "answer": "Yes, as long as you stick to 60-micron sleeves rather than bulky 100-micron matte sleeves. Both Sleeve Kings Standard 63.5x88mm and Sleeve Kings Tarot 70x120mm use a 60-micron profile that adds about 0.12 mm per card, letting Splendor's 90 cards and Century's 94 Tarot cards seat cleanly inside their vacuum-formed trays. Thick 100-micron sleeves swell stack height by 67% and lift box lids.",
+      "question": "Will sleeved cards fit inside the original Splendor and Century: Spice Road inserts?"
+    },
+    {
+      "answer": "Century: Spice Road includes 94 Tarot-sized 70 × 120 mm cards in total: 43 Merchant cards, 36 Point cards, 10 Starter cards, and 5 Caravan cards. Because the 5 Caravan cards function as stationary player mats for holding spice cubes, skipping them reduces your count to 89 shuffled cards. Either way, one 110-pack of Sleeve Kings Tarot 70x120mm covers everything with spares.",
+      "question": "How many sleeves does Century: Spice Road need if I leave the Caravan cards unsleeved?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "munchkin-card-sleeve-size-guide",
+    "exploding-kittens-and-party-game-sleeves",
+    "uno-phase-10-skip-bo-card-sleeve-sizes",
+    "unstable-unicorns-here-to-slay-sleeve-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard 63.5x88mm",
+    "Sleeve Kings Tarot 70x120mm"
+  ]
+}

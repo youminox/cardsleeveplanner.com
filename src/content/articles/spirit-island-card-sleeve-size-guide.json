@@ -1,0 +1,178 @@
+{
+  "id": 206,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "spirit-island-card-sleeve-size-guide",
+  "primaryKeyword": "spirit island card sleeve size",
+  "secondaryKeywords": [
+    "spirit island card sleeve size chart",
+    "spirit island card sleeve size guide",
+    "63.5×88 + 44×68 mm",
+    "board game sleeves archival"
+  ],
+  "title": "Spirit Island Card Sleeve Size & Complete Expansion Count",
+  "metaDescription": "Standard 63.5×88 mm Power/Fear/Event counts plus 44×68 mm Mini Euro Invader counts across Base, Branch & Claw, Jagged Earth, and Nature Incarnate.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-11",
+  "publishedAt": "2027-05-11",
+  "updatedAt": "2027-05-11",
+  "wordCount": 1266,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 + 44×68 mm",
+  "directAnswer": "Spirit Island uses two card sizes: 63.5×88 mm (2.5\" × 3.5\" Standard American) for Power, Fear, Event, Blight, Aspect, and Progression cards, and 44×68 mm (1.73\" × 2.68\" Mini Euro) for the 15 Invader cards. The base game holds 111 Standard and 15 Mini Euro cards (126 total); a full all-expansion set needs 511 Standard and 15 Mini Euro sleeves.",
+  "keyTakeaways": [
+    "Two sizes only: The 63.5×88 + 44×68 mm pairing covers every deck—63.5×88 mm for Powers, Events, Fear, Blight, and Aspects; 44×68 mm for the 15 Invader cards.",
+    "Base game packs: Two 110-count packs of Sleeve Kings Standard 63.5x88mm cover all 111 base cards with spares, plus one pack of Sleeve Kings Mini Euro 45x68mm.",
+    "All-in total: Every expansion through Nature Incarnate plus Horizons' unique spirits equals 511 Standard and 15 Mini Euro cards (5× Standard + 1× Mini Euro packs).",
+    "60-micron sweet spot: Controls deck toppling on the 100-card Minor Power pile without excessive box bloat."
+  ],
+  "comparisonTable": {
+    "caption": "Spirit Island Card Sleeve Size Chart & Expansion Pack Math",
+    "headers": [
+      "Edition / Expansion",
+      "Standard (63.5×88 mm)",
+      "Mini Euro (44×68 mm)",
+      "Total Cards",
+      "Sleeve Kings Packs (110/pack)"
+    ],
+    "rows": [
+      [
+        "Spirit Island (Base Game)",
+        "111",
+        "15",
+        "126",
+        "2× Standard + 1× Mini Euro"
+      ],
+      [
+        "Branch & Claw",
+        "107",
+        "0",
+        "107",
+        "1× Standard"
+      ],
+      [
+        "Jagged Earth",
+        "157",
+        "0",
+        "157",
+        "2× Standard"
+      ],
+      [
+        "Feather & Flame (Promos 1 & 2)",
+        "28",
+        "0",
+        "28",
+        "1× Standard (shared spares)"
+      ],
+      [
+        "Nature Incarnate",
+        "83",
+        "0",
+        "83",
+        "1× Standard"
+      ],
+      [
+        "Horizons (Unique Only / Standalone)",
+        "25 / 98",
+        "0 / 15",
+        "25 / 113",
+        "Shared spares / 1× Std + 1× Mini"
+      ],
+      [
+        "Complete Combined Collection",
+        "511",
+        "15",
+        "526",
+        "5× Standard + 1× Mini Euro"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Standard 63.5×88 mm (2.5\" × 3.5\"): Minor, Major, and Unique Powers, Events, Fear, Blight, Aspects, and Aids.",
+        "Mini Euro 44×68 mm (1.73\" × 2.68\"): All 15 Stage I–III Invader cards.",
+        "Unsleeved components: Die-cut chipboard Spirit Panels, Adversary/Scenario panels, and Island Boards."
+      ],
+      "heading": "Spirit Island Card Dimensions and Stock Specifications",
+      "id": "spirit-island-card-dimensions-and-stock",
+      "paragraphs": [
+        "Every core gameplay deck in this Spirit Island card sleeve size guide uses the 63.5×88 mm (2.5\" × 3.5\") standard poker footprint. This covers Minor Powers, Major Powers, Unique Powers, Fear, Blight, Events, Aspects, Power Progression aids, and Adversary/Scenario reminder cards. Printed on ~310 gsm black-core cardstock, these cards share consistent cut tolerances across printings, though subtle back-tint shifts between expansions make uniform sleeves practical for blind draws.",
+        "The sole exception in the 63.5×88 + 44×68 mm spec is the 15-card Invader deck (4 Stage I, 5 Stage II including Coastal Lands, and 6 Stage III cards), which measures 44×68 mm (1.73\" × 2.68\"). Pairing them with Sleeve Kings Mini Euro 45x68mm provides 1 mm of horizontal clearance so sharp corners do not split side welds. Chipboard Spirit Panels and Island Boards stay unsleeved, though Horizons' cardstock Spirit sheets fit standard 4×6-inch photo sleeves."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Horizons of Spirit Island includes 98 Standard and 15 Mini Euro cards, but 73 Standard cards and all Invader cards duplicate the Base Game. When merging Horizons into your core box, sleeve only the 20 new Unique Powers and 5 optional Progression cards.",
+        "title": "Avoid Sleeving Duplicate Horizons Decks"
+      },
+      "heading": "Complete Expansion Card Counts and Pack Math",
+      "id": "complete-expansion-card-counts-and-pack-math",
+      "paragraphs": [
+        "The Spirit Island base box holds 111 Standard cards—36 Minor Powers, 22 Major Powers, 32 Unique Powers, 15 Fear, 2 Blight, and 4 Power Progression cards—plus 15 Mini Euro Invader cards. Because 111 sits one card above a 110-count pack, two packs of Sleeve Kings Standard 63.5x88mm cover the base game and leave 109 spares.",
+        "For a complete collection, bulk math cuts waste. Combining Base (111), Branch & Claw (107), Jagged Earth (157), Feather & Flame (28), Nature Incarnate (83), and Horizons' unique cards (20 Unique Powers plus 5 Progression cards) totals 511 Standard and 15 Mini Euro cards. Five packs of Sleeve Kings Standard 63.5x88mm (550 sleeves) and one pack of Sleeve Kings Mini Euro 45x68mm cover everything with 39 Standard spares."
+      ]
+    },
+    {
+      "heading": "Sleeve Thickness and Deck Stack Height Reality",
+      "id": "sleeve-thickness-and-stack-height-math",
+      "paragraphs": [
+        "Combined Spirit Island expansions produce massive communal decks: 100 Minor Powers, 78 Major Powers, and 64 Events. Sleeve thickness dictates whether these tall stacks hold together on smooth tables or slip apart whenever someone reaches for a draft.",
+        "Mid-weight 60-micron sleeves like Sleeve Kings Standard 63.5x88mm add ~0.12 mm per card, turning the 100-card Minor Power stack from 30 mm raw into a stable 42 mm pile once trapped air settles. Heavy 100-micron sleeves add ~0.20 mm per card, pushing that same deck past 50 mm and often forcing players to split draw piles in half."
+      ]
+    },
+    {
+      "bullets": [
+        "Lane width: Cut custom compartments at least 69 mm wide for 63.5×88 mm decks and 49 mm wide for 45×68 mm Invader cards.",
+        "De-airing: Weight newly sleeved Minor and Major decks under a heavy book overnight so trapped air escapes.",
+        "Finish: Clear sleeves preserve tiny icon legibility; matte backs help if overhead glare is distracting."
+      ],
+      "heading": "Box Insert Fit and Multi-Box Storage Solutions",
+      "id": "box-insert-fit-and-storage-solutions",
+      "paragraphs": [
+        "The factory plastic insert in the Spirit Island base box fits unsleeved cards only. Even 60-micron sleeves expand card width from 63.5 mm to roughly 66 mm, pinching corners against sloped tray walls while raising decks above the rim. Most collectors remove the stock tray once they add their first expansion.",
+        "Splitting storage across the Base and Jagged Earth boxes with foam-core lanes, 3D-printed dividers, or BCW tuck boxes keeps all 526 sleeved cards accessible without lid lift."
+      ]
+    },
+    {
+      "heading": "Archival Protection for High-Shuffle Decks",
+      "id": "archival-care-for-high-shuffle-decks",
+      "paragraphs": [
+        "Deck wear in Spirit Island is uneven: the 15-card Invader deck shuffles every match, Power and Event piles endure constant mash-shuffling, and Unique Powers cycle repeatedly between hands and Spirit tableaus. Uniform sleeves prevent color differences across print runs from telegraphing draws.",
+        "For reliable board game sleeves archival protection, stick to 100% acid-free, PVC-free virgin polypropylene. Cheap PVC sleeves leach plasticizers that stick to Spirit Island's dark card borders. Keeping 39 spare sleeves from a five-pack bulk buy lets you replace split or scuffed sleeves instantly without batch-color mismatches."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A complete Spirit Island collection—Base Game, Branch & Claw, Jagged Earth, Feather & Flame, Nature Incarnate, and the unique cards from Horizons—requires 511 Standard (63.5×88 mm) sleeves and 15 Mini Euro (44×68 mm) sleeves. Purchasing five 110-count packs of Sleeve Kings Standard 63.5x88mm and one pack of Sleeve Kings Mini Euro 45x68mm covers all 526 cards with 39 Standard spares left over.",
+      "question": "How many sleeves do you need for Spirit Island and all expansions?"
+    },
+    {
+      "answer": "No. The stock vacuum-formed plastic insert in the base Spirit Island box has tight card wells cut to exact 63.5×88 mm unsleeved dimensions. Sleeved cards widen to roughly 66 mm and bow against the sloped plastic walls, while added sleeve thickness lifts the deck above the tray rim. Removing the factory tray in favor of foam-core dividers or tuck boxes solves the fit issue.",
+      "question": "Do sleeved Spirit Island cards fit in the original box insert?"
+    },
+    {
+      "answer": "Spirit Island's Invader cards measure 44×68 mm, so a 45×68 mm sleeve such as Sleeve Kings Mini Euro 45x68mm provides 0.5 mm of clearance on each vertical edge. That 1 mm total tolerance prevents tight seams from splitting when you shuffle the 15-card Invader deck before every match, while keeping the top edge flush enough to stop fingernail nicks and corner wear.",
+      "question": "Why are Sleeve Kings Mini Euro sleeves 45×68 mm for 44×68 mm Invader cards?"
+    },
+    {
+      "answer": "Only if you plan to keep Horizons as a standalone travel box. Horizons contains 98 Standard and 15 Mini Euro cards, but 73 Standard cards and all 15 Invader cards duplicate the Base Game decks with refreshed wording. When merging Horizons into your main collection, you only need to sleeve the 20 new Unique Power cards and 5 optional Progression cards.",
+      "question": "Should I sleeve all of Horizons of Spirit Island if I own the Base Game?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard 63.5x88mm",
+    "Sleeve Kings Mini Euro 45x68mm"
+  ]
+}

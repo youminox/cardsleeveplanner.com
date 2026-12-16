@@ -1,0 +1,181 @@
+{
+  "id": 36,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "gamegenic-and-fantasy-flight-sleeve-color-codes-chart",
+  "primaryKeyword": "gamegenic sleeve color code chart",
+  "secondaryKeywords": [
+    "gamegenic sleeve color code chart chart",
+    "gamegenic sleeve color code chart guide",
+    "ffg → gamegenic crosswalk",
+    "board game sleeves archival"
+  ],
+  "title": "Gamegenic & Fantasy Flight Sleeve Color Code Chart",
+  "metaDescription": "Complete crosswalk matching legacy FFG color codes (Gray, Green, Purple, Red, Yellow, Ruby, Brown, Sand, Orange) to Gamegenic & Sleeve Kings.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1204,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "FFG → Gamegenic Crosswalk",
+  "directAnswer": "Gamegenic's color-coded Board Game Sleeves directly mirror all six retired Fantasy Flight Supply (FFG) sleeve colors: Gray (63.5×88 mm), Green (56×87 mm), Purple (59×92 mm), Red (44×68 mm), Yellow (41×63 mm), and Orange (70×120 mm). Both lines use 100-micron (4-mil) PVC-free polypropylene in 50-count packs, though Gamegenic trims 1–3 mm tighter at the top edge.",
+  "keyTakeaways": [
+    "1:1 color match: Gray, Green, Purple, Red, Yellow, and Orange map directly from Fantasy Flight Supply to Gamegenic Prime and Matte sleeves.",
+    "Never mix brands in one deck: older FFG sleeves sit 1–3 mm taller than Gamegenic, creating detectable height steps.",
+    "100-micron stack math: FFG and Gamegenic add 0.20 mm per card, growing a 100-card deck from ~30 mm to ~50 mm.",
+    "Tight trays favor 60-micron: Sleeve Kings 60-Micron ships in 110-count packs and saves ~8 mm per 100 cards."
+  ],
+  "comparisonTable": {
+    "caption": "FFG to Gamegenic Sleeve Color Code Crosswalk (100-Micron, 50-Count Packs)",
+    "headers": [
+      "Color",
+      "Format",
+      "Card Size (mm / in)",
+      "Gamegenic Size",
+      "FFG Variance",
+      "Example Games"
+    ],
+    "rows": [
+      [
+        "Gray",
+        "Standard Card",
+        "63.5×88 mm (2.50×3.46 in)",
+        "66×91 mm",
+        "+2–3 mm taller",
+        "Arkham Horror LCG, Marvel Champions"
+      ],
+      [
+        "Green",
+        "Standard American",
+        "56×87 mm (2.20×3.43 in)",
+        "59×91 mm",
+        "+1–2 mm taller",
+        "Ticket to Ride: Europe, Eldritch Horror"
+      ],
+      [
+        "Purple",
+        "Standard European",
+        "59×92 mm (2.32×3.62 in)",
+        "62×94 mm",
+        "+1–2 mm taller",
+        "Agricola, Dominion, Puerto Rico"
+      ],
+      [
+        "Red",
+        "Mini European",
+        "44×68 mm (1.73×2.68 in)",
+        "46×71 mm",
+        "+2 mm taller",
+        "Gloomhaven (Items), Brass, Scythe"
+      ],
+      [
+        "Yellow",
+        "Mini American",
+        "41×63 mm (1.61×2.48 in)",
+        "44×67 mm",
+        "+1–2 mm taller",
+        "Twilight Imperium 4e, Imperial Assault"
+      ],
+      [
+        "Orange",
+        "Tarot",
+        "70×120 mm (2.76×4.72 in)",
+        "73×122 mm",
+        "+2 mm taller",
+        "War of the Ring, Elder Sign"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Gray (FFS05 → Gamegenic Gray): Standard Card Game up to 64×89 mm (fits 63.5×88 mm LCGs and TCGs).",
+        "Green (FFS03 → Gamegenic Green): Standard American up to 57×89 mm (fits 56×87 mm cards).",
+        "Purple (FFS04 → Gamegenic Purple): Standard European up to 59×92 mm.",
+        "Red (FFS01 → Gamegenic Red): Mini European up to 44×68 mm.",
+        "Yellow (FFS02 → Gamegenic Yellow): Mini American up to 41×63 mm.",
+        "Orange (FFS65 → Gamegenic Orange): Tarot up to 70×120 mm."
+      ],
+      "heading": "How the FFG-to-Gamegenic Color Crosswalk Works",
+      "id": "ffg-to-gamegenic-color-crosswalk-explained",
+      "paragraphs": [
+        "When Asmodee retired Fantasy Flight Supply (FFG) sleeves in 2020, accessory production moved to sister brand Gamegenic. To protect collectors mid-campaign, Gamegenic preserved FFG's exact six core color badges across its 100-micron (4-mil), PVC-free polypropylene 50-count packs.",
+        "This 1:1 crosswalk applies across glossy Prime and anti-glare Gamegenic Matte Board Game Sleeves. Beyond FFG's six legacy colors, Gamegenic added Blue for Square cards (70×70 mm) and White for oversized Dixit-style cards (80×120 mm)."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Out of FFG Gray sleeves mid-campaign in Arkham Horror: The Card Game? Move legacy FFG sleeves onto static locations, scenarios, and investigator cards, then sleeve shuffled player and encounter decks in Gamegenic Matte Board Game Sleeves.",
+        "title": "Lived-In LCG Migration Tip"
+      },
+      "heading": "Outer Sleeve Dimensions and Why Mixing Brands Fails",
+      "id": "cut-height-and-mixing-tolerance-warning",
+      "paragraphs": [
+        "Matching color badges guarantees card width, not identical outer height. FFG sleeves carried generous vertical headroom—often 93–94 mm tall on Gray packs—leaving 4–5 mm of empty plastic above an 88 mm card. Gamegenic trimmed that excess lip to 66×91 mm.",
+        "That 1–3 mm height step turns mixed FFG and Gamegenic sleeves into marked cards during shuffling or blind draws. Partition your collection by deck function: keep FFG sleeves on static investigator or reference cards, and sleeve unified shuffled decks in Gamegenic."
+      ]
+    },
+    {
+      "bullets": [
+        "Arkham Horror LCG (Revised Core, 349 cards): 7 packs of Gamegenic Gray (350 sleeves) or 4 packs of Sleeve Kings 60-Micron (440 sleeves).",
+        "Dominion (Base Set, 500 cards): 10 packs of Gamegenic Purple (500 sleeves) or 5 packs of Sleeve Kings 60-Micron (550 sleeves).",
+        "Gloomhaven (Attack Modifiers & Items, ~700 Mini Euro cards): 14 packs of Gamegenic Red (700 sleeves) or 7 packs of Sleeve Kings 60-Micron (770 sleeves)."
+      ],
+      "heading": "Pack Math, Micron Gauge, and Stack Height Calculations",
+      "id": "pack-math-and-stack-height-planning",
+      "paragraphs": [
+        "Because FFG and Gamegenic color-coded packs hold 50 sleeves, divide your card count by 50, round up, and add one buffer pack per 400–500 cards. Twilight Imperium (4th Edition) packs 454 Mini American (Yellow) cards in its base box alone, requiring 10 packs of Gamegenic Yellow (500 sleeves).",
+        "Stack thickness scales quickly. A 310 gsm card measures ~0.30 mm thick, and 100-micron sleeves add two 0.10 mm walls (0.20 mm per card). A 100-card deck expands from 30 mm (1.18 in) unsleeved to 50 mm (1.97 in)—a 67% jump, plus temporary trapped air right after sleeving."
+      ]
+    },
+    {
+      "heading": "Choosing Gamegenic Matte vs. Sleeve Kings 60-Micron",
+      "id": "matte-vs-prime-and-60-micron-alternatives",
+      "paragraphs": [
+        "Gamegenic Matte Board Game Sleeves feature an anti-glare frosted finish on both clear faces, eliminating overhead light reflections while keeping double-sided cards readable. They mash-shuffle smoothly and resist humidity clumping, though fine card art appears slightly softer than in glossy Prime sleeves.",
+        "For massive decks or budget-conscious eurogames, Sleeve Kings 60-Micron offers a smart middle ground. Sold in 110-count packs, 60-micron polypropylene adds only 0.12 mm per card—saving 8 mm of stack height per 100 cards over 100-micron sleeves while staying far tougher than 40-micron penny sleeves."
+      ]
+    },
+    {
+      "heading": "Box-Insert Fit Realities and Long-Term Archival Storage",
+      "id": "box-insert-fit-and-archival-storage",
+      "paragraphs": [
+        "Molded plastic trays rarely accommodate 100-micron sleeves cleanly. Inserts for Dominion, Splendor, and Twilight Imperium leave tight vertical lids and minimal side clearance. Gamegenic's shorter 1–3 mm trim avoids top-lip bending better than old FFG sleeves, yet 67% taller stacks still overflow shallow card wells.",
+        "Test-sleeve 50 cards before committing a full box. If corners bow or lids lift, drop to Sleeve Kings 60-Micron or swap in foamcore or 3D-printed dividers. Confirm every pack is acid-free, PVC-free polypropylene to prevent ink adhesion over years of storage."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No—avoid mixing them in any shuffled deck. Although both brands share identical color codes and 100-micron thickness, older Fantasy Flight Supply sleeves are cut 1 to 3 mm taller than Gamegenic sleeves. That extra top lip creates a tactile step when shuffling or drawing, effectively marking cards. Instead, move legacy FFG sleeves onto static reference, hero, or location cards and sleeve shuffled decks completely in Gamegenic.",
+      "question": "Can I mix old Fantasy Flight Supply sleeves with Gamegenic sleeves in the same deck?"
+    },
+    {
+      "answer": "Yes. Gamegenic uses the exact same color-coding standard across both glossy Prime and anti-glare Gamegenic Matte Board Game Sleeves. A Gray pack is always Standard Card Game (up to 64×89 mm), Green is always Standard American (up to 57×89 mm), and Yellow is always Mini American (41×63 mm). You only choose between a crystal-clear glossy surface and a diffused anti-glare matte finish.",
+      "question": "Do Gamegenic Matte Board Game Sleeves use the exact same color codes as Gamegenic Prime?"
+    },
+    {
+      "answer": "Divide your total card count by 110 instead of 50 and round up, which typically cuts your pack count more than in half. A 300-card board game requires 6 packs of 50-count Gamegenic sleeves (300 sleeves) versus just 3 packs of 110-count Sleeve Kings 60-Micron (330 sleeves), leaving 30 spare sleeves for split corners or future promo cards.",
+      "question": "How many packs do I need if I switch from 50-count Gamegenic to 110-count Sleeve Kings 60-Micron?"
+    },
+    {
+      "answer": "Lengthwise, Gamegenic sleeves fit stock box inserts better than retired FFG sleeves thanks to their tighter 1–3 mm top trim. However, stack thickness still catches many vacuum-formed trays off guard because 100-micron sleeves expand a 100-card deck from 30 mm to roughly 50 mm tall. In tight molded wells, split decks across adjacent slots, switch to 60-micron sleeves, or install custom organizers.",
+      "question": "Will 100-micron Gamegenic sleeves still fit inside stock board game box inserts?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-board-game-card-sleeves",
+    "best-catan-card-sleeves",
+    "best-wingspan-card-sleeves",
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Matte Board Game Sleeves",
+    "Sleeve Kings 60-Micron"
+  ]
+}

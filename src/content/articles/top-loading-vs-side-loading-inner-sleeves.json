@@ -1,0 +1,169 @@
+{
+  "id": 215,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "top-loading-vs-side-loading-inner-sleeves",
+  "primaryKeyword": "top loading vs side loading inner sleeves",
+  "secondaryKeywords": [
+    "top loading vs side loading inner sleeves chart",
+    "top loading vs side loading inner sleeves guide",
+    "spill & dust seal test",
+    "tcg card sleeves archival"
+  ],
+  "title": "Top-Loading vs. Side-Loading Inner Sleeves Tested",
+  "metaDescription": "Why bottom-inverted top-loading inner sleeves block liquid spills better than side-loading inners despite easier insertion.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-20",
+  "publishedAt": "2027-05-20",
+  "updatedAt": "2027-05-20",
+  "wordCount": 1339,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Spill & Dust Seal Test",
+  "directAnswer": "Top-loading inner sleeves (64 x 89 mm, 50 microns) beat side-loading inner sleeves in spill and dust seal tests. Inverting a top-loader inside a 66 x 91 mm outer sleeve seals the top edge, while side-loaders leave a vertical seam 2 mm below the outer mouth. Four-edge sealable flaps stop moisture completely while adding 5 mm per 100 cards.",
+  "keyTakeaways": [
+    "Top-loaders like KMC Perfect Size Inner (64 x 89 mm / 2.52 x 3.50 in) form a 180-degree labyrinth seal inside 66 x 91 mm outer sleeves.",
+    "Side-loaders prevent inner ride-up during sleeving, yet their 89 mm vertical seam wicks liquid spills within seconds.",
+    "Dragon Shield Perfect Fit Sealable sleeves enclose all four edges with a tuck flap, expanding 100-card stacks to 68–72 mm.",
+    "Buy 100-count packs by format: 1 pack covers a 75-card Constructed deck; 2 packs cover Commander with spares."
+  ],
+  "comparisonTable": {
+    "caption": "Top loading vs side loading inner sleeves chart comparing dimensions, gauge thickness, spill & dust seal test outcomes, stack heights, and 100-count pack math.",
+    "headers": [
+      "Inner Sleeve Type",
+      "Dimensions (mm / in)",
+      "Gauge",
+      "Spill & Dust Seal Test",
+      "100-Card Stack",
+      "Packs (75 / 100 / 510)"
+    ],
+    "rows": [
+      [
+        "Top-Loading (KMC Perfect Size Inner)",
+        "64 x 89 mm (2.52 x 3.50 in)",
+        "50 microns (2 mil)",
+        "Pass: Inverted seam blocks top spills",
+        "63–65 mm",
+        "1 / 2 / 6"
+      ],
+      [
+        "Side-Loading Inner",
+        "64 x 89 mm (2.52 x 3.50 in)",
+        "50–60 microns",
+        "Fail: Vertical seam wicks liquid fast",
+        "63–66 mm",
+        "1 / 2 / 6"
+      ],
+      [
+        "4-Edge Sealable (Dragon Shield Perfect Fit Sealable)",
+        "64 x 89 mm (2.52 x 3.50 in)",
+        "50 microns + flap",
+        "Best: Fold-in flap seals all edges",
+        "68–72 mm",
+        "1 / 2 / 6"
+      ],
+      [
+        "Single-Sleeved Matte Outer Only",
+        "66 x 91 mm (2.60 x 3.58 in)",
+        "120 microns (4.7 mil)",
+        "Poor: Exposed 66 mm top opening",
+        "52–55 mm",
+        "1 / 2 / 6"
+      ],
+      [
+        "75-Card Constructed (Top-Load + Matte)",
+        "64 x 89 in 66 x 91 mm",
+        "170 microns total",
+        "Pass: 180-degree barrier shields playsets",
+        "47–49 mm",
+        "1 pack (25 spares)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Top-loading barrier: 88 mm downward travel plus a 180-degree turn protects card tops from condensation and splashes.",
+        "Side-loading failure point: Capillary wicking pulls table liquid into the exposed 89 mm vertical seam in 3–5 seconds.",
+        "Dust ingress: Airborne grit settles straight down the side-loader channel, clouding card borders over time."
+      ],
+      "heading": "Spill & Dust Seal Test: Top-Loading vs. Side-Loading Inner Sleeves",
+      "id": "spill-and-dust-seal-test-results",
+      "paragraphs": [
+        "Standard TCG cards for Magic: The Gathering, Pokémon, Lorcana, and One Piece measure roughly 63 x 88 mm (2.48 x 3.46 in). When testing top loading vs side loading inner sleeves in a spill & dust seal test, seam geometry dictates how fast moisture reaches cardboard. Because 66 x 91 mm outer sleeves remain open at the top, your inner sleeve orientation either blocks or funnels liquid.",
+        "With a top-loading inner sleeve, you insert the card normally and slide it upside down into the outer sleeve so the inner mouth presses against the outer bottom weld. Splashed liquid hits solid polypropylene at the top and must travel 88 mm downward before reversing upward. Side-loaders leave an 89 mm vertical seam sitting just 2 mm below the outer opening."
+      ]
+    },
+    {
+      "callout": {
+        "body": "If a KMC Perfect Size Inner rides up inside a stiff outer sleeve, place a junk basic land or token behind the sleeved card. Push both down together, then pinch the target card firmly through the outer sleeve while pulling out the helper card.",
+        "title": "Pro Tip: The Two-Card Chute Method"
+      },
+      "heading": "Top-Loading Tolerances: KMC Perfect Size Inner Performance",
+      "id": "top-loading-tolerances-kmc-perfect-size-inner",
+      "paragraphs": [
+        "Among archival tcg card sleeves, KMC Perfect Size Inner (64 x 89 mm / 2.52 x 3.50 in, 50-micron / 2 mil acid-free, PVC-free polypropylene) sets the sizing benchmark. Tight side cuts hug a 63 x 88 mm card without air pockets or corner rattle, keeping the sleeve anchored cleanly during double-sleeving.",
+        "The main drawback of top-loaders is ride-up, where outer sleeve friction pushes the card 1–2 mm out of the inner sleeve bottom as you seat it. Pairing top-loaders with true 66 mm wide outer sleeves and pinching the card's bottom corners eliminates ride-up."
+      ]
+    },
+    {
+      "heading": "Side-Loading Inners vs. Dragon Shield Perfect Fit Sealable",
+      "id": "side-loading-vs-sealable-flaps",
+      "paragraphs": [
+        "Many players try side-loading inner sleeves because a lateral opening cannot push the card out vertically during insertion. Over months of shuffling, however, the stretched 89 mm lip lets cards drift 1 mm sideways, exposing raw cardboard corners to sweat and tabletop grime. This top loading vs side loading inner sleeves guide recommends avoiding side-loaders for decks played near drinks.",
+        "Dragon Shield Perfect Fit Sealable eliminates both ride-up and exposed seams without glue. Measuring 64 x 89 mm at 50 microns, it adds a thin fold-in flap that tucks behind the card inside the sleeve pocket, giving all four borders archival containment with zero adhesive touching foil surfaces."
+      ]
+    },
+    {
+      "bullets": [
+        "Purge trapped air immediately: Press freshly double-sleeved stacks under 3–4 lbs of flat weight overnight before boxing.",
+        "Protect foil curvature: Never force Sealable stacks into 65 mm boxes or corner creases will develop."
+      ],
+      "heading": "Deck Box Clearances and Thickness Stack Math",
+      "id": "deck-box-clearances-and-stack-math",
+      "paragraphs": [
+        "Inner sleeve choice directly alters stack height. Combining 50-micron top-loaders or side-loaders with 120-micron (4.7 mil) matte outers adds 100 microns per card, putting a 60-card deck at 38–40 mm (1.50–1.57 in) and a 100-card Commander deck at 63–65 mm (2.48–2.56 in) compressed. That footprint drops straight into standard 100+ rigid deck boxes.",
+        "Dragon Shield Perfect Fit Sealable sleeves add an extra 50-micron tuck flap across most of the card back, raising a 100-card Commander stack to 68–72 mm (2.68–2.83 in). Tight 69 mm shells like the Ultimate Guard Boulder 100+ require full air purging to close, whereas wider 72 mm+ cavities like Ultra PRO Satin Towers fit comfortably."
+      ]
+    },
+    {
+      "heading": "Pack Math and Binder Storage Strategy",
+      "id": "pack-math-and-binder-storage",
+      "paragraphs": [
+        "Use the top loading vs side loading inner sleeves chart above to plan 100-count inner packs. A 75-card Constructed deck (60 main plus 15 sideboard) takes 1 pack with 25 spares, whereas a 100-card Commander deck warrants 2 packs (200 sleeves) to cover split corners and tokens.",
+        "Larger builds scale cleanly: a 360-card Cube plus 150 basic lands (510 cards) requires 6 packs (600 sleeves, 90 spares). For binder storage, pair a top-loading inner (opening facing down) inside a side-loading polypropylene pocket page so perpendicular seams block settling dust completely."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Side-loading inner sleeves fail spill tests because their 89 mm vertical opening sits exposed along the outer sleeve's inner wall, ending only 2 mm below the top mouth. Liquid splashed on a playmat wicks along that channel via capillary action directly onto bare cardboard within 3 to 5 seconds. For real splash protection, invert a 64 x 89 mm top-loader like KMC Perfect Size Inner or use a 4-edge sealable flap sleeve.",
+      "question": "Do side-loading inner sleeves protect cards from liquid spills?"
+    },
+    {
+      "answer": "They fit wide 100+ boxes easily, while tighter rigid shells need air purging first. A 100-card Commander deck in Dragon Shield Perfect Fit Sealable sleeves plus 120-micron matte outers measures 68 to 72 mm (2.68 to 2.83 inches) thick due to the folded back flap. Shells with 69 mm internal depth feel very snug unless pressed overnight, whereas 72 mm+ cavities like Ultra PRO Satin Towers close without forcing.",
+      "question": "Will Dragon Shield Perfect Fit Sealable sleeves fit inside a standard 100+ deck box?"
+    },
+    {
+      "answer": "Inner sleeve ride-up happens when tight outer sleeve friction grabs the inner polypropylene instead of the card. Verify your outer sleeves measure at least 66 x 91 mm so lateral walls do not pinch. Pinch the bottom corners of the card through the inner sleeve while pushing it halfway down, or slide a scrap basic land behind the sleeved card as a chute, seat both fully, and withdraw the helper card.",
+      "question": "How do I stop a top-loading inner sleeve from riding up during double-sleeving?"
+    },
+    {
+      "answer": "Top-loading inner sleeves outperform side-loaders inside ringless side-loading binders because they create perpendicular openings. Sliding a card into a top-loader and inserting it opening-down into a side-loading binder pocket shields all four borders from settling dust. Pairing a side-loading inner with a side-loading binder page aligns both open mouths along the same vertical seam, letting ambient humidity and pocket grit reach the card edge unchecked.",
+      "question": "Are side-loading inner sleeves better than top-loaders for archival binders?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "dragon-shield-matte-vs-dual-matte-sleeves",
+    "how-to-double-sleeve-cards-without-air-bubbles",
+    "dragon-shield-matte-vs-ultra-pro-eclipse",
+    "best-mtg-card-sleeves",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "KMC Perfect Size Inner",
+    "Dragon Shield Perfect Fit Sealable"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 136,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "organizing-board-game-expansions-into-one-base-box",
+  "primaryKeyword": "consolidating board game expansions into one box",
+  "secondaryKeywords": [
+    "consolidating board game expansions into one box chart",
+    "consolidating board game expansions into one box guide",
+    "expansion consolidation",
+    "deck boxes storage archival"
+  ],
+  "title": "Consolidating Sleeved Board Game Expansions into One Box",
+  "metaDescription": "How to calculate total sleeved millimeter volume for Catan, Wingspan, and Dominion expansions before buying custom organizers.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "wordCount": 1227,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Expansion Consolidation",
+  "directAnswer": "Consolidating board game expansions into one box requires replacing stock vacuform inserts and choosing 60-micron sleeves over 100-micron sleeves. In a standard 296 x 296 x 72 mm base box, 60-micron sleeves like Sleeve Kings 110ct compress to roughly 46 mm per 100 cards, saving 10–12 mm per hundred cards versus heavy 100-micron sleeves and preventing lid lift.",
+  "keyTakeaways": [
+    "Discard stock vacuform inserts: factory plastic trays waste up to 50% of box volume and reject the +2.5 to +3.5 mm width added by sleeves.",
+    "Use 60-micron sleeves for expansion pools: stepping down from 100-micron sleeves saves ~11 mm per 100 compressed cards—recovering over 60 mm across 600 cards.",
+    "Match 110ct packs to expansion counts: Sleeve Kings 60-Micron 110ct eliminates awkward partial packs across 440-, 550-, and 880-card builds.",
+    "Isolate tokens in one rigid shell: a Gamegenic Token Silo keeps chits contained away from full-length card lanes."
+  ],
+  "comparisonTable": {
+    "caption": "Consolidating Board Game Expansions Into One Box Chart: Sleeve Stack & Pack Math (Per 100 Standard 300 gsm Cards)",
+    "headers": [
+      "Sleeve Gauge",
+      "Micron / Mil Rating",
+      "Compressed 100-Card Stack",
+      "Fresh 100-Card Stack",
+      "Packs for 550 Cards",
+      "Best Consolidation Fit"
+    ],
+    "rows": [
+      [
+        "Unsleeved Baseline",
+        "0 µm (0 mil)",
+        "31 mm (1.22 in)",
+        "31 mm (1.22 in)",
+        "N/A",
+        "Base + 4+ expansions (high edge wear)"
+      ],
+      [
+        "Penny Soft Sleeves",
+        "40 µm (1.6 mil)",
+        "40 mm (1.57 in)",
+        "45 mm (1.77 in)",
+        "6 × 100ct packs",
+        "Budget storage; weak shuffle seam strength"
+      ],
+      [
+        "Medium Standard (Sleeve Kings 110ct)",
+        "60 µm (2.4 mil)",
+        "46 mm (1.81 in)",
+        "54 mm (2.13 in)",
+        "5 × 110ct packs",
+        "Optimal multi-expansion base-box fit"
+      ],
+      [
+        "Standard Thick (80–90 µm)",
+        "85 µm (3.3 mil)",
+        "52 mm (2.05 in)",
+        "62 mm (2.44 in)",
+        "11 × 50ct packs",
+        "Base + 1–2 medium expansions"
+      ],
+      [
+        "Heavy Archival (100 µm+)",
+        "100 µm (4.0 mil)",
+        "57 mm (2.24 in)",
+        "69 mm (2.72 in)",
+        "6 × 100ct packs",
+        "Single-box base or big-box upgrades"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Measure interior dimensions first; typical square Euro boxes average 285 x 285 x 72 mm internally.",
+        "Subtract 12–18 mm from lid depth if thick game boards and rulebooks sit on top."
+      ],
+      "heading": "Why Sleeved Expansions Overflow Base Game Boxes",
+      "id": "why-sleeved-expansions-overflow-base-boxes",
+      "paragraphs": [
+        "Board game expansions multiply card volume along two axes that factory packaging ignores. Sleeving pushes a standard 63.5 x 88 mm card to roughly 66 x 91 mm, while 59 x 92 mm Euro cards swell to 61.5 x 94.5 mm. Rigid vacuform trays rarely tolerate that +2.5 to +3.5 mm lateral jump, pinching sleeve corners immediately.",
+        "Vertical Z-axis growth is even steeper. Unsleeved 300 gsm cardstock averages 0.31 mm per card (31 mm per 100 cards), whereas 100-micron sleeves expand a compressed 100-card stack to 57 mm (2.24 in). Merging two expansions requires stripping the stock tray to reclaim dead air."
+      ]
+    },
+    {
+      "callout": {
+        "body": "New 60-micron sleeves trap air pockets that inflate 100 cards to 54 mm. Weight decks under hardcover books for 24 hours so stacks settle to their true 46 mm compressed height before cutting dividers.",
+        "title": "Pro Tip: Compress Freshly Sleeved Decks Overnight"
+      },
+      "heading": "Sleeve Gauge Math: 60-Micron vs. 100-Micron Stack Height",
+      "id": "sleeve-gauge-math-60-micron-vs-100-micron",
+      "paragraphs": [
+        "Sleeve thickness dictates how many expansions fit inside one footprint in any consolidating board game expansions into one box guide. Heavy 100-micron sleeves add 0.20 mm of plastic per card, pushing a 600-card pool to roughly 342 mm compressed—57 mm longer than a 285 mm box lane. Dropping to 60-micron sleeves cuts compressed height to 46 mm per 100 cards, fitting all 600 cards in one 276 mm row.",
+        "Sleeve Kings 60-Micron 110ct sleeves balance shuffle durability with pack-math efficiency. Because each pack holds 110 sleeves (2.4 mil per wall), a 440-card base-plus-expansion pool takes four exact packs and 550 cards take five—preventing wasted spare packs."
+      ]
+    },
+    {
+      "bullets": [
+        "Cut foamcore walls 3 mm shorter than the box rim so boards rest flat without crushing sleeve edges.",
+        "Add rigid 1 mm polypropylene dividers between expansions for instant setup sorting."
+      ],
+      "heading": "Card Orientation and Internal Box Architecture",
+      "id": "card-orientation-and-internal-box-architecture",
+      "paragraphs": [
+        "Card orientation determines whether your box lid closes flush. Standard 66 x 91 mm sleeved cards stored upright on their short edge stand 91 mm tall, causing 19 mm of lid lift in a 72 mm box. Rotating cards onto their long 91 mm edge drops height to 66 mm, clearing standard lids cleanly.",
+        "In a 285 mm interior, long-edge orientation supports three parallel card lanes separated by 3 mm foamcore walls—or two card lanes beside a component channel. Always verify board-stack clearance before gluing permanent dividers."
+      ]
+    },
+    {
+      "bullets": [
+        "Keep only the unified rulebook or errata sheet in the active box when expansions share core rules.",
+        "Plug partial card lanes with firm EVA foam blocks so remaining cards never slump or curl."
+      ],
+      "heading": "Streamlining Tokens, Boards, and Expansion Component Bloat",
+      "id": "streamlining-tokens-boards-and-expansion-bloat",
+      "paragraphs": [
+        "Excess punchboards, duplicate starter tokens, and bulky minis often steal more space than cards. Audit every expansion for obsolete pieces—such as superseded turn trackers or redundant player aids—and archive duplicates in an off-shelf closet box.",
+        "Loose zip-top bags deform unpredictably beside card rows. Storing active chits, coins, and dice inside a Gamegenic Token Silo keeps nine removable trays (in three sizes) locked in one predictable footprint. Its clip-on lid snaps underneath during play, turning storage straight into table setup."
+      ]
+    },
+    {
+      "heading": "Archival Protection and Weight Management in Packed Boxes",
+      "id": "archival-protection-for-tight-consolidated-boxes",
+      "paragraphs": [
+        "Merging three expansions can push one cardboard box past 3.5 kg (7.7 lbs). Under heavy horizontal compression, cheap PVC sleeves leach plasticizers onto card faces. Always use acid-free, PVC-free polypropylene sleeves to protect glossy ink in dense deck boxes storage archival setups.",
+        "Shelf orientation also protects aging chipboard. Storing a heavy consolidated box vertically forces shifting card weight against thin 1.5 mm side walls, splitting corners and sliding cards out of top-loading sleeves. Store consolidated boxes flat, stacked no more than two or three high, and reinforce stressed lid corners with linen book tape."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Inside a standard 296 x 296 x 72 mm square Euro box (roughly 285 x 285 mm internal footprint), you can fit three parallel 285 mm long-edge card lanes. Using 60-micron sleeves compressed to 46 mm per 100 cards, each lane holds about 600 cards, giving an absolute ceiling of roughly 1,800 sleeved cards—or 900 to 1,100 cards alongside boards and a compact token tray.",
+      "question": "How many sleeved cards fit in a standard board game box?"
+    },
+    {
+      "answer": "Yes. While 40-micron penny sleeves split easily along side seams during mash shuffles, 60-micron polypropylene sleeves such as Sleeve Kings 60-Micron 110ct provide reliable weld strength for heavy play without excessive bulk. They resist edge nicking and moisture while keeping stack heights nearly 20% shorter than 100-micron sleeves, making them the practical standard for 500- to 1,200-card expansion consolidation projects.",
+      "question": "Are 60-micron sleeves durable enough for frequently shuffled deck-builders?"
+    },
+    {
+      "answer": "Place a cut block of firm EVA foam, a folded corrugated cardboard spacer, or a small deck box behind the final card in any incomplete lane. Keeping gentle horizontal tension on the stack prevents sleeved cards from slumping at an angle, which stops card warping, protects sleeve corners, and keeps newly sleeved decks compressed at their true 46 mm per 100-card footprint.",
+      "question": "How do I stop sleeved cards from sliding or slumping in partial rows?"
+    },
+    {
+      "answer": "Store heavy consolidated boxes horizontally (flat) rather than vertically on edge. Once a single box holds 800+ sleeved cards plus expansion tiles, vertical storage concentrates several pounds of shifting weight against thin bottom box seams and forces cards to slide downward out of sleeves. Stacking flat distributes weight evenly across the base—just limit stacks to two or three boxes high to avoid lid dishing.",
+      "question": "Should I store consolidated board game boxes vertically or horizontally?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+    "best-hard-shell-graded-slab-carrying-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings 60-Micron 110ct",
+    "Gamegenic Token Silo"
+  ]
+}

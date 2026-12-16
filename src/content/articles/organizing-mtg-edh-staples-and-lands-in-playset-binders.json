@@ -1,0 +1,166 @@
+{
+  "id": 183,
+  "type": "informational",
+  "cluster": "card-binders-portfolios",
+  "slug": "organizing-mtg-edh-staples-and-lands-in-playset-binders",
+  "primaryKeyword": "how to organize mtg staples binder",
+  "secondaryKeywords": [
+    "how to organize mtg staples binder chart",
+    "how to organize mtg staples binder guide",
+    "mtg wubrg binder system",
+    "card binders portfolios archival"
+  ],
+  "title": "How to Organize MTG Commander Staples & Dual Lands in Binders",
+  "metaDescription": "WUBRG + Colorless + Multicolor + Land indexing blueprint for 12-pocket 480-card and 576-card playset portfolios.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "wordCount": 1434,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "MTG WUBRG Binder System",
+  "directAnswer": "Organize MTG Commander staples and dual lands in a side-loading 12-pocket portfolio using the MTG WUBRG binder system: White, Blue, Black, Red, Green, Multicolor, Colorless, and Nonbasic Lands. Store 63 × 88 mm (12 pt) cards in 64 × 89 mm inner sleeves—avoiding bulky double sleeves—to prevent spine warping, leaving 15% buffer slots open for new releases.",
+  "keyTakeaways": [
+    "Choose 4-column, 12-pocket pages (24 pockets per leaf) so playsets of four copies align cleanly across one horizontal row and 10-card dual land cycles fit on a single page.",
+    "Split collections exceeding 400 staples into two dedicated volumes: one for WUBRG and Artifact spells, and a second exclusively for Fetch, Shock, Dual, Triome, and Utility lands.",
+    "Use 64 × 89 mm (0.04 mm / 40-micron) inner sleeves instead of 66 × 91 mm outer sleeves to cut card stack bulk by nearly 40%.",
+    "Leave 10–15% vacant buffer pockets per section and insert labeled placeholder cards when pulling duals into active EDH decks."
+  ],
+  "comparisonTable": {
+    "caption": "How to Organize MTG Staples Binder Chart: 12-Pocket Capacity, Sleeve Tolerances & WUBRG Allocation",
+    "headers": [
+      "Binder & Sleeve Setup",
+      "Total Pockets (Leaves × 24)",
+      "Card + Sleeve Size & Gauge",
+      "Full Card Stack Thickness",
+      "Safe EDH Capacity (Buffer)",
+      "Ideal WUBRG Role"
+    ],
+    "rows": [
+      [
+        "Vault X Exo-Tec 12-Pocket (Inner-Sleeved)",
+        "480 pockets (20 leaves)",
+        "64 × 89 mm (0.38 mm / 15 pt)",
+        "15.2 mm (0.60 in) + pages",
+        "400–432 cards (10–15% open)",
+        "Nonbasic Duals, Fetches & Shocks"
+      ],
+      [
+        "Vault X Exo-Tec 12-Pocket (Double-Sleeved)",
+        "480 pockets (20 leaves)",
+        "66 × 91 mm (0.62 mm / 24 pt)",
+        "24.8 mm (0.98 in) — zip tension",
+        "336–360 cards (light load)",
+        "Reserved List & High-Value Foils"
+      ],
+      [
+        "Dragon Shield Card Codex 576 (Inner-Sleeved)",
+        "576 pockets (24 leaves)",
+        "64 × 89 mm (0.38 mm / 15 pt)",
+        "18.2 mm (0.72 in) + pages",
+        "480–512 cards (11–16% open)",
+        "Full WUBRG Mono + Guild Staples"
+      ],
+      [
+        "Dragon Shield Card Codex 576 (Matte-Sleeved)",
+        "576 pockets (24 leaves)",
+        "66 × 91 mm (0.54 mm / 21 pt)",
+        "25.9 mm (1.02 in) — strap stretch",
+        "432–460 cards (18–19 leaves)",
+        "Pre-Sleeved Modular Deck Swaps"
+      ],
+      [
+        "Standard 9-Pocket Portfolio (3×3 Reference)",
+        "360 pockets (20 leaves)",
+        "64 × 89 mm (0.38 mm / 15 pt)",
+        "15.2 mm (0.60 in) + pages",
+        "300–320 cards (splits playsets)",
+        "Single-Copy Trade Binder Only"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Playset alignment: Four horizontal pockets hold 1–4 copies of staples like Rhystic Study or Sol Ring on one visual row.",
+        "10-card land cycles: A complete guild cycle occupies ten slots per face, leaving two pockets for Command Tower and Exotic Orchard.",
+        "Ring-free protection: Fixed sewn spines prevent the D-ring and O-ring edge crimps common in three-ring binders."
+      ],
+      "heading": "Why 12-Pocket Portfolios Outperform 9-Pocket Binders for Commander",
+      "id": "why-12-pocket-binders-fit-mtg-edh-staples",
+      "paragraphs": [
+        "Learning how to organize an MTG staples binder starts with page geometry. Although Commander is a singleton format, active deckbuilders routinely maintain two to four copies of format pillars—Swords to Plowshares, Mystic Remora, Arcane Signet, and Teferi's Protection—across multiple pods. Standard 9-pocket (3×3) sheets break four-copy playsets awkwardly across rows, whereas 12-pocket (4×3) portfolios display a full playset on every line.",
+        "That 4×3 grid also solves Magic's 10-card dual land math. Fetchlands, Shocklands, ABUR Duals, Triomes, Battlebond crowd lands, and Surveil lands all ship in ten-card guild cycles. On a 12-pocket page, one cycle fills rows one, two, and half of row three—leaving two natural slots for five-color utility lands instead of spilling two orphan lands onto the next leaf."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Once your EDH library crosses 400 staples and lands, stop forcing everything into a single binder. Place Mono-Color, Multicolor, and Colorless spells in a 576-pocket binder, and move all Fetch, Shock, Dual, Triome, and Utility lands into a separate 480-pocket land portfolio.",
+        "title": "Pro Tip: Split Staples and Lands at 400+ Cards"
+      },
+      "heading": "The MTG WUBRG Binder System & Functional Sub-Sorting",
+      "id": "mtg-wubrg-binder-system-order",
+      "paragraphs": [
+        "The MTG WUBRG binder system mirrors the back of a Magic card: White, Blue, Black, Red, Green, followed by Multicolor, Colorless/Artifacts, and Nonbasic Lands. Inside Multicolor, keep allied guilds (Azorius, Dimir, Rakdos, Gruul, Selesnya) before enemy guilds (Orzhov, Izzet, Golgari, Boros, Simic), then three-color shards and wedges. Order Nonbasic Lands from highest utility down: Fetchlands, ABUR Duals, Shocklands, Triomes, Surveil/Crowd lands, and Rainbow utility lands.",
+        "Skip alphabetical sorting within each color—the fastest way to break any how to organize an MTG staples binder guide is forcing a 300-card shift every time Wizards prints a staple starting with \"A.\" Instead, sort each color by function and mana value: 0–1 CMC interaction first, then ramp, card draw engines, tutors, and board wipes. New additions slip straight onto the end of their functional row."
+      ]
+    },
+    {
+      "bullets": [
+        "Reserve two open pockets (10–15% buffer) at the tail of every WUBRG color block for upcoming Commander reprints.",
+        "Insert a backwards basic land or dry-erase proxy token bearing the deck name whenever you pull an expensive dual land into a deck.",
+        "Use strictly PVC-free, acid-free polypropylene pages stored upright on shelves rather than stacked flat."
+      ],
+      "heading": "Archival Sleeve Sizing, Millimeter Tolerances, and Spine Math",
+      "id": "archival-sleeve-sizing-and-spine-math",
+      "paragraphs": [
+        "Proper card binders and archival portfolios depend on exact millimeter tolerances. Raw Magic cards measure 63 × 88 mm (2.5 × 3.5 in) at roughly 0.30 mm (12 pt) thickness. Side-loading 12-pocket pages typically feature 68 × 94 mm pockets, providing 5 mm of width and 6 mm of height clearance—but welded pocket seams restrict total Z-axis volume.",
+        "Sleeve choice drives spine strain. Adding a 40-micron (0.04 mm per wall) 64 × 89 mm inner sleeve brings each card to 0.38 mm (15 pt), totaling 15.2 mm of card stack across 40 layers (20 double-sided leaves) plus ~6.5 mm of page film. Double-sleeving in 66 × 91 mm outer matte sleeves pushes thickness to 0.62 mm (24 pt)—24.8 mm of pure cards—bowing outer pages inside zippered spines. Store staples in inner sleeves only and keep 15% buffer slots empty."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Side-loading 12-pocket portfolios measure roughly 315–330 mm tall by 350–360 mm wide (12.4 × 14 in)—nearly 40% wider than 9-pocket binders. Neither model fits inside standard BCW card storage boxes or compact sling bags; plan for a 15-inch laptop backpack sleeve or wide bookshelf storage.",
+        "title": "Box-Insert & Backpack Fit Reality"
+      },
+      "heading": "Dragon Shield Card Codex 576 vs. Vault X Exo-Tec 12-Pocket",
+      "id": "dragon-shield-card-codex-576-vs-vault-x-exo-tec",
+      "paragraphs": [
+        "For a primary WUBRG spell library, the Dragon Shield Card Codex 576 offers 24 leaves (576 pockets) inside a reinforced Dragon Skin shell secured by an elastic strap. Because an elastic strap lacks a rigid perimeter zipper track, the spine tolerates slight expansion when you store 480–512 inner-sleeved staples or mix in occasional single-sleeved deck pulls across all five colors, multicolor guilds, and artifacts.",
+        "For dual lands and high-value Reserved List staples, the Vault X Exo-Tec 12-Pocket provides 20 leaves (480 pockets) wrapped in a padded Exo-Tec cover with a full perimeter zip. That zipper blocks dust, moisture, and accidental edge slides during tournament travel. Respect its fixed gusset ceiling by capping loads at 400–432 inner-sleeved lands so the zipper glides cleanly without pinching corner pockets."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Keep binder cards in 64 × 89 mm (40-micron) inner sleeves only. Double-sleeving raises each card from 0.38 mm (15 pt) to 0.62 mm (24 pt), adding roughly 9.6 mm of bulk across a 20-leaf portfolio. That extra stack strains zippered seams on the Vault X Exo-Tec 12-Pocket and stretches side-loading pockets over time. Inner sleeves guard against micro-scratches while letting you drop cards straight into matching deck outer sleeves.",
+      "question": "Should I double-sleeve cards before putting them in a 12-pocket MTG binder?"
+    },
+    {
+      "answer": "Arrange each 10-card cycle in guild order across three rows: Azorius, Dimir, Rakdos, and Gruul on row one; Selesnya, Orzhov, Izzet, and Golgari on row two; Boros and Simic on row three. That leaves two empty pockets on the bottom right for universal rainbow lands like Command Tower, Exotic Orchard, or Prismatic Vista. Every major cycle—ABUR Duals, Fetchlands, Shocklands, Triomes, and Surveil lands—stays unified on one page face.",
+      "question": "How do 10-card MTG dual land cycles fit cleanly on 12-pocket pages?"
+    },
+    {
+      "answer": "Sort each mono-color section by functional category first, then by mana value from lowest to highest. Group cheap interaction and removal together, followed by ramp, card draw engines, tutors, and top-end finishers. Unlike alphabetical sorting, functional grouping lets you scan one spread while tuning a Commander deck's curve. It also isolates new acquisitions to the end of a subsection, preventing tedious full-page shifts after every set release.",
+      "question": "What is the best sorting order inside each WUBRG color section?"
+    },
+    {
+      "answer": "Store up to four copies per card—one full horizontal row in a 12-pocket portfolio—for universal staples like Sol Ring, Arcane Signet, Swords to Plowshares, and Rhystic Study. Four copies comfortably supply multiple active Commander decks without constant teardown. For high-value Reserved List dual lands or $40+ staples, keep a single copy in the binder and slot clearly labeled placeholder cards into secondary decks for fast swaps.",
+      "question": "How many copies of a Commander staple should I keep in a binder?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "should-you-sleeve-cards-before-putting-them-in-a-binder",
+    "how-to-organize-a-pokemon-master-set-binder",
+    "best-graded-card-slab-binders-psa-cgc",
+    "how-to-store-filled-card-binders-vertical-vs-flat",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Card Codex 576",
+    "Vault X Exo-Tec 12-Pocket"
+  ]
+}

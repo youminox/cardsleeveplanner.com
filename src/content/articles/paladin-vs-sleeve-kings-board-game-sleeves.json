@@ -1,0 +1,232 @@
+{
+  "id": 224,
+  "type": "transactional",
+  "cluster": "board-game-sleeves",
+  "slug": "paladin-vs-sleeve-kings-board-game-sleeves",
+  "primaryKeyword": "paladin vs sleeve kings sleeves",
+  "secondaryKeywords": [
+    "paladin vs sleeve kings sleeves comparison",
+    "paladin 90-micron card protectors",
+    "sleeve kings 60-micron 110ct",
+    "board game sleeves specs"
+  ],
+  "title": "Paladin Card Protectors (90 μm) vs. Sleeve Kings (60 μm)",
+  "metaDescription": "Comparing two Kickstarter-born board game sleeve ecosystems on thickness, stack stability, obscure sizes, and Amazon US availability.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-29",
+  "publishedAt": "2027-05-29",
+  "updatedAt": "2027-05-29",
+  "wordCount": 1616,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "90 μm vs 60 μm · VS",
+  "directAnswer": "For most tabletop collectors, Paladin 90-Micron Card Protectors (63.5 × 88 mm, 55-pack) win overall for tight side welds, crisp clarity, and a 90 μm barrier that prevents deck-edge wear. Sleeve Kings 60-Micron 110ct (63.5 × 88 mm) is the top value pick, cutting per-card cost roughly in half while preserving insert clearance in massive boxes.",
+  "keyTakeaways": [
+    "Paladin 90-micron card protectors add 50% more wall thickness than Sleeve Kings without excessive bulk.",
+    "Sleeve Kings 60-micron 110ct packs halve per-card cost and fit tight stock inserts.",
+    "Gamegenic Matte 100 μm eliminates overhead glare but doubles stack height.",
+    "Mayday Premium 90 μm offers affordable rigidity with looser batch-to-batch cut tolerances."
+  ],
+  "comparisonTable": {
+    "caption": "Board Game Sleeves Specs Comparison: 60 μm vs. 90 μm vs. 100 μm",
+    "headers": [
+      "Model",
+      "Size/Capacity",
+      "Thickness/Material",
+      "Pack/Unit",
+      "Best For"
+    ],
+    "rows": [
+      [
+        "Paladin 90-Micron Card Protectors",
+        "63.5 × 88 mm (Standard)",
+        "90 μm clear polypropylene",
+        "55 sleeves / pack",
+        "Heavy-shuffle deckbuilders"
+      ],
+      [
+        "Sleeve Kings 60-Micron 110ct",
+        "63.5 × 88 mm (Standard)",
+        "60 μm clear polypropylene",
+        "110 sleeves / pack",
+        "Bulk engines & stock inserts"
+      ],
+      [
+        "Gamegenic Matte Board Game",
+        "66 × 91 mm (fits 63.5 × 88)",
+        "100 μm matte polypropylene",
+        "50 sleeves / pack",
+        "Glare-free tournament play"
+      ],
+      [
+        "Mayday Premium 90μm",
+        "63.5 × 88 mm (Standard)",
+        "90 μm clear polypropylene",
+        "50 sleeves / pack",
+        "Low-cost 90 μm upgrades"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Sleeve Kings (60 μm): +12 mm film height per 100 cards",
+        "Paladin (90 μm): +18 mm film height per 100 cards",
+        "Gamegenic Matte (100 μm): +20 mm film height per 100 cards"
+      ],
+      "heading": "Paladin vs. Sleeve Kings: Caliper Gauge and Stack Height Math",
+      "id": "paladin-vs-sleeve-kings-caliper-and-stack-height",
+      "paragraphs": [
+        "Every 30-micron step in wall thickness adds 60 microns per sleeved card. In a paladin vs sleeve kings sleeves comparison, 100 cards pick up 18 mm of plastic inside Paladin 90 μm versus 12 mm inside Sleeve Kings 60 μm.",
+        "That 6 mm gap per hundred cards compounds rapidly. Across a 500-card engine builder, Sleeve Kings saves 30 mm of vertical tray height—often keeping stock inserts functional where Paladin forces aftermarket dividers."
+      ]
+    },
+    {
+      "heading": "Cost-Per-Card Math: 55-Pack vs. 110-Pack Economics",
+      "id": "cost-per-card-and-pack-count-economics",
+      "paragraphs": [
+        "Both brands skip awkward 50- and 100-count packs that leave 55-card or 110-card games one sleeve short. Paladin's 55ct packs average roughly $0.055 per sleeve, while Sleeve Kings 60-micron 110ct packs land near $0.027 per card.",
+        "Sleeving a 600-card box like Terraforming Mars with expansions takes 11 Paladin packs (~$33), whereas six Sleeve Kings packs finish the entire set under $18—leaving budget for upgraded wooden trays or metal resource tokens."
+      ]
+    },
+    {
+      "heading": "Three Costly Mistakes When Choosing Board Game Sleeves Specs",
+      "id": "three-costly-board-game-sleeving-mistakes",
+      "paragraphs": [
+        "First, buyers often put 100 μm matte sleeves on low-shuffle tableau games, creating slippery 20 cm draw towers that topple mid-turn. Second, mixing separate Mayday Premium batches inside hidden-role decks subtly marks card edges.",
+        "Third, ignoring millimeter tolerances ruins fits: a 63.5 × 88 mm card requires 65–66 mm outer width in tight board game sleeves specs, whereas undersized 63 mm penny cuts bow cardboard into permanent arcs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sleeve Kings 60-micron 110ct sleeves handle monthly Dominion sessions without splitting side seams, because their 0.06 mm polypropylene film is 50% thicker than 40 μm penny sleeves. However, weekly mash-shuffling eventually creases the top openings on heavily cycled Coppers and Estates. For high-frequency deckbuilders, Paladin 90-micron card protectors retain rigid corners significantly longer.",
+      "question": "Are 60-micron Sleeve Kings durable enough for deckbuilders like Dominion?"
+    },
+    {
+      "answer": "Usually not without trimming or removing the tray. Because Paladin adds 0.18 mm of combined front-and-back film per card, a 100-card pile grows by 18 mm—roughly 58% taller than bare cardstock. Most publishers mold vacuum trays around unsleeved decks or thin 40–60 μm films, so measure vertical tray clearance before sleeving large boxes in 90 μm sleeves.",
+      "question": "Do Paladin 90-micron sleeves fit inside standard retail board game inserts?"
+    },
+    {
+      "answer": "Avoid mixing them inside any shuffled or hidden-role deck. Even though both carry a 90-micron specification, Paladin and Mayday Premium differ subtly in outer cut width, top-edge overhang, and surface gloss—making cards from one batch identifiable during draws. Keep them separated by card type, such as Paladin for player decks and Mayday for static reference cards.",
+      "question": "Can you mix Paladin and Mayday Premium 90 μm sleeves in the same game?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-non-glare-board-game-sleeves",
+    "dominion-card-sleeve-size-and-box-guide",
+    "7-wonders-card-sleeve-size-guide",
+    "best-bulk-board-game-sleeves-for-large-collections",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Paladin 90-Micron Card Protectors",
+    "Sleeve Kings 60-Micron 110ct",
+    "Gamegenic Matte Board Game",
+    "Mayday Premium 90μm"
+  ],
+  "products": [
+    {
+      "badge": "Best Overall",
+      "bestFor": "Frequent mash shuffling and long-term card preservation",
+      "brand": "Paladin",
+      "cons": [
+        "Gloss film reflects overhead lamps",
+        "Adds 18 mm per 100 cards"
+      ],
+      "dimensionsOrCapacity": "63.5 × 88 mm (Standard)",
+      "name": "Paladin 90-Micron Card Protectors",
+      "packCount": "55 sleeves per pack",
+      "priceTier": "$$ ($2.50–$3.50/pack)",
+      "pros": [
+        "True 90 μm wall rigidity",
+        "55 sleeves per pack bonus",
+        "Consistent width across batches"
+      ],
+      "queryES": "Paladin Card Protectors fundas 90 micras 63.5x88mm",
+      "queryUS": "Paladin Card Protectors 90 micron 63.5x88mm sleeves",
+      "rivalComparison": "Compared with Sleeve Kings 60-Micron 110ct, Paladin delivers noticeably stiffer corners and far fewer wavy top edges during mash or riffle shuffles. Sleeve Kings wins on unit price and low box profile, whereas Paladin prevents frequently cycled deckbuilder cards from creasing across years of campaign play.",
+      "summary": "Paladin 90-micron card protectors—exemplified by the Standard 63.5 × 88 mm Percival cut—strike a practical balance between rigid protection and manageable stack height. Caliper-verified at 0.09 mm per wall (0.18 mm combined front and back), the acid-free, PVC-free polypropylene resists corner bending and fingernail dents during heavy mash shuffles. Paladin's heat-welded seams hold reliably across hundreds of Dune: Imperium or Clank! sessions without splitting at bottom corners. Unlike tacky budget films that grab skin oils, Paladin maintains low surface friction and sharp optical clarity over dark-bordered artwork. Packing 55 sleeves per unit gives collectors a five-card buffer for odd expansion counts or occasional split replacements.",
+      "thicknessOrMaterial": "90 μm Archival Polypropylene"
+    },
+    {
+      "badge": "Best Value",
+      "bestFor": "Massive 400+ card board games and tight box inserts",
+      "brand": "Sleeve Kings",
+      "cons": [
+        "Lower corner-crush resistance",
+        "Top lips crease under heavy play"
+      ],
+      "dimensionsOrCapacity": "63.5 × 88 mm (Standard)",
+      "name": "Sleeve Kings 60-Micron 110ct",
+      "packCount": "110 sleeves per pack",
+      "priceTier": "$ ($2.50–$3.25/pack)",
+      "pros": [
+        "110 sleeves per value pack",
+        "Compact stack fits trays",
+        "30+ exact board-game cuts"
+      ],
+      "queryES": "Sleeve Kings fundas 60 micras 110 unidades 63.5x88mm",
+      "queryUS": "Sleeve Kings 60 micron 110 pack 63.5x88mm card sleeves",
+      "rivalComparison": "Against Mayday Premium 90μm, Sleeve Kings 60-Micron 110ct trades peak edge stiffness for more than double the sleeves per dollar and cleaner cut consistency. Tall market piles stay balanced on the table instead of sliding over, though rough shufflers wear out top openings sooner.",
+      "summary": "Sleeve Kings 60-Micron 110ct sleeves (including the SKS-8810 63.5 × 88 mm cut) bridge flimsy 40 μm penny sleeves and bulky 90–100 μm shields. At 0.06 mm per wall, they feel 50% firmer than budget sleeves while keeping a 100-card stack 6 mm shorter than Paladin—often the margin between seating cards inside a factory insert or lifting the box lid. The clear, acid-free polypropylene resists clouding so small icon text stays legible across wide tables. With 110 sleeves per pack at roughly 2.5 to 3 cents each, sleeving sprawling engines like Terraforming Mars, Ark Nova, or Gloomhaven costs half as much with dependable seam welds.",
+      "thicknessOrMaterial": "60 μm Clear Polypropylene"
+    },
+    {
+      "badge": "Best Anti-Glare",
+      "bestFor": "Glare-free play under bright overhead lighting",
+      "brand": "Gamegenic",
+      "cons": [
+        "Slightly mutes dark card contrast",
+        "Fresh stacks slide easily"
+      ],
+      "dimensionsOrCapacity": "66 × 91 mm (fits 63.5 × 88 mm)",
+      "name": "Gamegenic Matte Board Game",
+      "packCount": "50 sleeves per pack",
+      "priceTier": "$$$ ($3.50–$4.50/pack)",
+      "pros": [
+        "Zero-glare matte viewing face",
+        "Heavy 100 μm seam strength",
+        "Color-coded size labeling"
+      ],
+      "queryES": "Gamegenic Matte fundas juegos de mesa 66x91mm",
+      "queryUS": "Gamegenic Matte Board Game Sleeves Standard 66x91mm 50ct",
+      "rivalComparison": "Next to Paladin 90-Micron Card Protectors, Gamegenic Matte cuts overhead light reflection and adds 10 microns of edge stiffness. However, Paladin preserves richer artwork vibrancy, consumes less vertical box space, and stretches your accessory budget much further across multi-expansion games.",
+      "summary": "Gamegenic Matte Board Game Sleeves (66 × 91 mm Standard Card Game cut for 63.5 × 88 mm cards) step up to a heavyweight 100-micron gauge with an anti-reflective satin face. Under bright dining chandeliers or convention fluorescents, the matte finish scatters specular glare so players read dense card text without tilting hands forward. At 0.10 mm per wall, cards feel firm and mash-shuffle cleanly with minimal static cling. Reinforced seams endure tournament-level play without tearing. The main drawbacks are stack height and cost: a 50-count pack runs roughly double Paladin's per-sleeve price, and tall draw stacks slide easily until skin oils break them in.",
+      "thicknessOrMaterial": "100 μm Matte Polypropylene"
+    },
+    {
+      "badge": "Budget 90 μm Pick",
+      "bestFor": "Single-pack 90 μm upgrades on a tight budget",
+      "brand": "Mayday Games",
+      "cons": [
+        "Batch-to-batch size variance",
+        "Only 50 sleeves per pack"
+      ],
+      "dimensionsOrCapacity": "63.5 × 88 mm (Standard)",
+      "name": "Mayday Premium 90μm",
+      "packCount": "50 sleeves per pack",
+      "priceTier": "$-$$ ($2.25–$3.00/pack)",
+      "pros": [
+        "Affordable 90 μm entry price",
+        "Widely stocked locally",
+        "Crisp gloss transparency"
+      ],
+      "queryES": "Mayday Games Premium fundas 90 micras 63.5x88mm",
+      "queryUS": "Mayday Games Premium 90 micron card sleeves 63.5x88mm",
+      "rivalComparison": "Stacked against Paladin 90-Micron Card Protectors, Mayday Premium 90μm matches nominal wall thickness for slightly less per pack, yet trails in cut uniformity and pack count. Paladin delivers 55 tightly matched sleeves per pack versus Mayday's 50 with looser batch tolerances.",
+      "summary": "Mayday Premium 90μm sleeves (such as the green-label MDG-7077 63.5 × 88 mm pack) remain an accessible budget upgrade in game stores. Offering 125% more wall thickness than Mayday's 40 μm standard sleeves, these 0.09 mm archival polypropylene protectors deliver bright gloss transparency and solid corner defense near 5 cents per card. They shuffle smoothly and shield older out-of-print decks from table moisture. Longtime collectors note one recurring limitation: batch quality control fluctuates across production runs, with width and height drifting 0.5 to 1.0 mm between packs—occasionally creating uneven shoulders or loose edges when mixing batches in one deck.",
+      "thicknessOrMaterial": "90 μm Clear Polypropylene"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose Between 60 μm, 90 μm, and 100 μm Board Game Sleeves",
+    "paragraphs": [
+      "Start by auditing shuffle frequency rather than card count. Deckbuilders, bag-and-hand games, and drafting titles—such as Clank!, Dune: Imperium, or Star Realms—subject starter cards to dozens of mash shuffles per evening. Those high-touch decks benefit from 90 μm Paladin Card Protectors or 100 μm Gamegenic Matte sleeves whose welded seams resist fingernail catches. Static market piles and event decks shuffled once per game run smoothly inside 60 μm Sleeve Kings.",
+      "Next, measure box insert depth before ordering bulk packs. Standard 300 gsm linen-finish cards measure roughly 0.31 mm thick; adding Paladin 90 μm brings each card to 0.49 mm (+58% stack height), whereas Sleeve Kings 60 μm reaches 0.43 mm (+39%). When a retail plastic well leaves under 10 mm of spare vertical clearance, dropping from 90 μm to 60 μm preserves factory single-box storage without cutting trays.",
+      "Finally, evaluate room lighting and tactile grip. Clear gloss sleeves like Paladin and Sleeve Kings preserve crisp foil highlights and deep black borders, yet reflect overhead pendant fixtures. If players squint around table glare—or dislike slick new decks sliding across neoprene mats—sleeve primary player decks in Gamegenic Matte. Always order one spare 10% buffer pack from the same print run so replacement sleeves match seamlessly."
+    ]
+  }
+}

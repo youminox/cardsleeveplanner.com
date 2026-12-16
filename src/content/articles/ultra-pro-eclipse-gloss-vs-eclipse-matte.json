@@ -1,0 +1,234 @@
+{
+  "id": 241,
+  "type": "transactional",
+  "cluster": "tcg-card-sleeves",
+  "slug": "ultra-pro-eclipse-gloss-vs-eclipse-matte",
+  "primaryKeyword": "ultra pro eclipse gloss vs matte",
+  "secondaryKeywords": [
+    "ultra pro eclipse gloss vs matte comparison",
+    "ultra pro eclipse gloss 105ct",
+    "ultra pro eclipse matte 105ct",
+    "tcg card sleeves specs"
+  ],
+  "title": "Ultra PRO Eclipse Gloss vs. Eclipse Matte Sleeves",
+  "metaDescription": "Comparing foil brilliance, overhead glare reduction, and smudge resistance across Ultra PRO's two ChromaFusion 105-count sleeves.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-15",
+  "publishedAt": "2027-06-15",
+  "updatedAt": "2027-06-15",
+  "wordCount": 1677,
+  "readTimeMinutes": 8,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Gloss vs Frosted Front",
+  "directAnswer": "For competitive play, Ultimate Guard Katana (66 x 91 mm, 100 microns) is our #1 overall pick for its crisp seams and fast mash shuffle. For value and Commander decks, Ultra PRO Eclipse Gloss 105ct (66 x 91 mm, 100 microns) wins top value, offering five spare sleeves, opaque ChromaFusion backing, and clearer foils than Eclipse Matte.",
+  "keyTakeaways": [
+    "Eclipse Gloss uses a clear front and matte back; Eclipse Matte frosts the front.",
+    "105ct Eclipse packs include five spare sleeves for 100-card Commander decks.",
+    "Dragon Shield Matte Clear hits 120 microns, while Katana wins shuffle speed.",
+    "Eclipse Gloss and Matte both use opaque black ChromaFusion cores."
+  ],
+  "comparisonTable": {
+    "caption": "Ultra PRO Eclipse Gloss vs. Matte and Rival Standard TCG Sleeves (63.5 x 88.9 mm Cards)",
+    "headers": [
+      "Model",
+      "Size/Capacity",
+      "Thickness/Material",
+      "Pack/Unit",
+      "Best For"
+    ],
+    "rows": [
+      [
+        "Ultra PRO Eclipse Gloss 105ct",
+        "66 x 91 mm (Standard)",
+        "100 microns, ChromaFusion PP",
+        "105 sleeves",
+        "Foil-heavy Commander decks"
+      ],
+      [
+        "Ultra PRO Eclipse Matte 105ct",
+        "66 x 91 mm (Standard)",
+        "100 microns, Frosted PP",
+        "105 sleeves",
+        "Anti-glare tournament play"
+      ],
+      [
+        "Dragon Shield Matte Clear",
+        "66 x 91 mm (Standard)",
+        "120 microns, Clear PP",
+        "100 sleeves/box",
+        "Double-sided tokens, binders"
+      ],
+      [
+        "Ultimate Guard Katana",
+        "66 x 91 mm (Standard)",
+        "100 microns, Japanese PP",
+        "100 sleeves/box",
+        "Competitive mash shuffling"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Gloss vs. Frosted Front: Light Transmission and Glare Control",
+      "id": "gloss-vs-frosted-front-light-transmission",
+      "paragraphs": [
+        "In an Ultra PRO Eclipse gloss vs matte comparison, both 105ct models share identical textured backs; only the front film changes. Eclipse Gloss uses smooth polypropylene that passes light cleanly, preserving deep blacks and bright holofoil contrast.",
+        "Eclipse Matte applies micro-etching across the viewing window to scatter harsh venue spotlights and SpellTable webcam glare. While card text stays readable under angled lamps, that frosted layer diffuses foil highlights and adds mild haze over dark borders."
+      ]
+    },
+    {
+      "heading": "Caliper Fit Testing, Stack Height, and Double-Sleeving",
+      "id": "caliper-fit-testing-and-stack-height",
+      "paragraphs": [
+        "All four sleeves measure 66 x 91 mm externally to fit standard 63.5 x 88.9 mm cards and 64 x 89 mm inner sleeves. However, Ultimate Guard Katana trims closest to the top edge, leaving less spare overhang than Dragon Shield.",
+        "Wall thickness governs deck-box compatibility. At 100 microns, double-sleeved Eclipse and Katana 100-card decks slide easily into standard 100+ cases, whereas 120-micron Dragon Shield Matte Clear adds nearly 4 mm in stack height and crowds tight boxes."
+      ]
+    },
+    {
+      "heading": "Cost-Per-Sleeve Math and Common Buyer Mistakes",
+      "id": "cost-per-sleeve-math-and-buyer-mistakes",
+      "paragraphs": [
+        "Ultra PRO's 105-sleeve count removes a common Commander annoyance: 100-count boxes leave zero replacements after a split. Priced around nine to eleven dollars, Eclipse drops per-sleeve cost roughly 20% to 30% below Katana and Dragon Shield.",
+        "Two buyer mistakes drive most returns. Players frequently buy Dragon Shield Matte Clear expecting tournament opacity, forgetting its clear back exposes double-faced cards, or choose Eclipse Matte for foil-heavy showcase decks and accidentally mute their card treatments."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Despite the name, Ultra PRO Eclipse Gloss 105ct only features a high-gloss transparent front window. The back panel uses the same fine-textured matte finish found on Eclipse Matte sleeves. This hybrid design prevents sleeved cards from sliding off your library stack while keeping foils bright. Both Gloss and Matte backs share identical textured grip and ChromaFusion black opacity.",
+      "question": "Do Ultra PRO Eclipse Gloss sleeves have a glossy back?"
+    },
+    {
+      "answer": "Yes, with five spares left over. A standard Commander deck holds 100 cards, so 105 sleeves cover your entire list plus replacements if a seam splits. Both 100-micron Eclipse variants measure 66 x 91 mm externally and accept 64 x 89 mm inner sleeves, allowing a double-sleeved 100-card stack to fit inside most standard 100+ deck boxes.",
+      "question": "Are 105ct Eclipse packs enough for a double-sleeved Commander deck?"
+    },
+    {
+      "answer": "Dragon Shield Matte Clear has a transparent matte back rather than an opaque colored interior. Under tournament rules for Magic: The Gathering and similar TCGs, any exposed card back variation—including double-faced cards, worn backs, or ink differences—creates marked-card penalties. Unless you pair them with opaque smoke inner sleeves, save Matte Clear for tokens, binders, or casual single-faced decks.",
+      "question": "Why shouldn't I use Dragon Shield Matte Clear in tournaments?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Eclipse Gloss 105ct",
+    "Ultra PRO Eclipse Matte 105ct",
+    "Dragon Shield Matte Clear",
+    "Ultimate Guard Katana"
+  ],
+  "products": [
+    {
+      "badge": "Top Value Pick",
+      "bestFor": "Foil-heavy Commander decks",
+      "brand": "Ultra PRO",
+      "cons": [
+        "Gloss front picks up fingerprints faster",
+        "Corners soften after heavy tournament play",
+        "Soft pouch provides no deck storage"
+      ],
+      "dimensionsOrCapacity": "66 x 91 mm (Fits 63.5 x 88.9 mm)",
+      "name": "Ultra PRO Eclipse Gloss 105ct",
+      "packCount": "105 sleeves",
+      "priceTier": "$",
+      "pros": [
+        "105 sleeves cover Commander plus spares",
+        "Zero-bleed black ChromaFusion opaque backing",
+        "Crystal-clear front preserves holofoil contrast",
+        "Textured matte back stops deck sliding"
+      ],
+      "queryES": "Ultra PRO Eclipse Gloss 105 fundas cartas",
+      "queryUS": "Ultra PRO Eclipse Gloss 105ct card sleeves",
+      "rivalComparison": "Compared directly to Ultra PRO Eclipse Matte 105ct, Eclipse Gloss shares the same 66 x 91 mm cut, textured back, and black ChromaFusion core. Only the front window differs: Gloss keeps holofoil contrast crisp, whereas Matte adds frosted light diffusion to reduce overhead glare.",
+      "summary": "Ultra PRO Eclipse Gloss 105ct measures 66 x 91 mm to house standard 63.5 x 88.9 mm trading cards with room for 64 x 89 mm inner sleeves. Built from 100-micron, PVC-free polypropylene over a black ChromaFusion core, it blocks 100% of double-faced card bleed-through under tournament lights. Unlike sticky all-gloss sleeves, Eclipse Gloss pairs a crystal-clear viewing window with a textured matte back for steady shuffling. Foil treatments retain sharp contrast without milky haze, while five bonus sleeves cover a 100-card Commander deck plus splits. Side seams handle regular play reliably, though soft corners crease faster under heavy tournament mash shuffling than stiffer Japanese-cut rivals, and its soft retail pouch offers no deck storage.",
+      "thicknessOrMaterial": "100 microns, ChromaFusion PP"
+    },
+    {
+      "badge": "Best Anti-Glare Front",
+      "bestFor": "Webcam streaming and bright venues",
+      "brand": "Ultra PRO",
+      "cons": [
+        "Mutes holofoil shine and dark blacks",
+        "Cloudy front traps grime faster",
+        "Shorter corner lifespan than Katana"
+      ],
+      "dimensionsOrCapacity": "66 x 91 mm (Fits 63.5 x 88.9 mm)",
+      "name": "Ultra PRO Eclipse Matte 105ct",
+      "packCount": "105 sleeves",
+      "priceTier": "$",
+      "pros": [
+        "Frosted front cuts overhead spotlight glare",
+        "105-count pack includes five tournament spares",
+        "Compact stack fits tight 100+ cases"
+      ],
+      "queryES": "Ultra PRO Eclipse Matte 105 fundas cartas",
+      "queryUS": "Ultra PRO Eclipse Matte 105ct card sleeves",
+      "rivalComparison": "Against Ultimate Guard Katana, Eclipse Matte 105ct provides five extra sleeves, a thinner stack, and zero webcam glare. Katana counters with superior corner rigidity, faster mash shuffling, and a glossy front that keeps dark artwork and foils far sharper in dim tournament halls.",
+      "summary": "Ultra PRO Eclipse Matte 105ct uses the exact 66 x 91 mm footprint and 100-micron ChromaFusion polypropylene build as the Gloss model, swapping the clear window for a micro-frosted front. Designed around 63.5 x 88.9 mm cards, the anti-glare finish diffuses overhead venue lights and SpellTable webcam reflections so rules text remains legible across the table. Its opaque black interior stops double-faced bleed-through, and the 105-sleeve count equips a 100-card Commander deck with five replacements. Shuffling feels smooth out of the pack, and its low deck height fits standard 100-card cases easily. Expect skin oils to cloud the matte window sooner and noticeably flatten bright holofoil shine compared to clear-front competitors.",
+      "thicknessOrMaterial": "100 microns, Frosted ChromaFusion PP"
+    },
+    {
+      "badge": "Thickest Seam Build",
+      "bestFor": "Double-sided tokens and binders",
+      "brand": "Dragon Shield",
+      "cons": [
+        "Transparent back fails double-faced rules",
+        "Thick stack overflows compact 100+ boxes",
+        "Sharper corners catch during mash shuffles"
+      ],
+      "dimensionsOrCapacity": "66 x 91 mm (Fits 63.5 x 88.9 mm)",
+      "name": "Dragon Shield Matte Clear",
+      "packCount": "100 sleeves/box",
+      "priceTier": "$$",
+      "pros": [
+        "120-micron thickness resists splits and bends",
+        "Transparent matte back shows double-sided tokens",
+        "Gloss front keeps foils sharp and bright",
+        "Rigid box stores 75+ sleeved cards"
+      ],
+      "queryES": "Dragon Shield Matte Clear 100 fundas",
+      "queryUS": "Dragon Shield Matte Clear 100ct sleeves",
+      "rivalComparison": "Relative to Ultra PRO Eclipse Gloss 105ct, Dragon Shield Matte Clear brings 20-micron thicker walls, tougher seam welds, and a storage box. Eclipse Gloss still wins for sanctioned events and Commander value via full ChromaFusion opacity and five extra sleeves per pack at a lower cost.",
+      "summary": "Dragon Shield Matte Clear steps up to 120-micron PVC-free polypropylene inside a 66 x 91 mm cut, wrapping standard 63.5 x 88.9 mm cards in noticeably stiffer protection than 100-micron rivals. Similar to Eclipse Gloss, it pairs a crystal-clear front with a pebbled matte back that improves grip without muting foil artwork. However, the back panel stays fully transparent rather than opaque black, making it ideal for double-sided tokens or binder storage while disqualifying double-faced cards from sanctioned play. Heat-welded seams outlast Ultra PRO sleeves through extended play, and the rigid cardboard box doubles as a 75-card storage case. That extra 20-micron wall thickness builds a taller 100-card stack that crowds snug deck boxes.",
+      "thicknessOrMaterial": "120 microns, Archival Clear PP"
+    },
+    {
+      "badge": "#1 Overall Pick",
+      "bestFor": "Competitive mash shuffling",
+      "brand": "Ultimate Guard",
+      "cons": [
+        "Exactly 100 sleeves leave zero spares",
+        "Tight top margin slows double-sleeving",
+        "Higher cost per sleeve than Eclipse"
+      ],
+      "dimensionsOrCapacity": "66 x 91 mm (Fits 63.5 x 88.9 mm)",
+      "name": "Ultimate Guard Katana",
+      "packCount": "100 sleeves/box",
+      "priceTier": "$$",
+      "pros": [
+        "Fastest, lowest-friction mash shuffle feel",
+        "Precision 66 x 91 mm cut minimizes shift",
+        "Gloss front delivers crisp foil clarity",
+        "Stiff edges resist wavy tournament creasing"
+      ],
+      "queryES": "Ultimate Guard Katana fundas estandar",
+      "queryUS": "Ultimate Guard Katana standard card sleeves",
+      "rivalComparison": "Pitted against Ultra PRO Eclipse Gloss 105ct, Katana costs more per sleeve and lacks the five-sleeve buffer, yet outperforms Eclipse in shuffle glide and edge crease resistance. Both offer clear gloss fronts, making budget savings versus competitive shuffle durability the main deciding factor.",
+      "summary": "Ultimate Guard Katana sleeves are manufactured in Japan from 100-micron acid-free polypropylene to tight 66 x 91 mm tolerances, giving 63.5 x 88.9 mm cards minimal lateral play. Katana combines an ultra-clear gloss front with a finely textured matte back that slides effortlessly during rapid mash shuffles without catching corners. Compared with Dragon Shield's generous top overhang, Katana trims closer to the card's upper border while still fitting 64 x 89 mm inner sleeves for double-sleeving. Darker solid colors maintain full tournament opacity, and their rigid side edges resist the wavy creasing common on softer sleeves. You receive exactly 100 sleeves per cardboard box with zero extra spares included for Commander splits.",
+      "thicknessOrMaterial": "100 microns, Japanese Precision PP"
+    }
+  ],
+  "buyersGuide": {
+    "heading": "How to Choose Between Eclipse Gloss, Eclipse Matte, and Rivals",
+    "paragraphs": [
+      "Start by matching the front sleeve finish to your lighting conditions and card treatments. Choose Ultra PRO Eclipse Gloss 105ct if your deck relies on foils, borderless artwork, or dark ink contrast that looks muted behind frosted plastic. If you regularly compete beneath bright convention-hall spotlights or stream Commander over overhead webcams, switch to Ultra PRO Eclipse Matte 105ct; its micro-frosted window eliminates harsh reflections while keeping the same matte back texture.",
+      "Next, weigh shuffle volume against deck-box clearance. Casual weekend players and budget deckbuilders benefit from Eclipse's 105-sleeve count and slim 100-micron stack height. Competitive grinders who mash-shuffle 15 times per match should invest in Ultimate Guard Katana, whose stiffer edges resist corner creasing and glide with noticeably less friction. Always pack extra sleeves from a matching lot when running 100-count boxes in sanctioned tournaments.",
+      "Finally, verify tournament opacity and tcg card sleeves specs before buying. Any event permitting double-faced cards or mixed card conditions requires an opaque inner backing like Eclipse's ChromaFusion layer or darker solid-color Katanas. Reserve 120-micron Dragon Shield Matte Clear for transparent-back applications—such as double-sided tokens, showcase binders, or casual single-faced decks—and confirm your deck box accommodates its taller stack height."
+    ]
+  }
+}

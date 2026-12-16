@@ -1,0 +1,174 @@
+{
+  "id": 292,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "android-netrunner-null-signal-sleeve-guide",
+  "primaryKeyword": "android netrunner sleeve size",
+  "secondaryKeywords": [
+    "android netrunner sleeve size chart",
+    "android netrunner sleeve size guide",
+    "63.5×88 mm · runner/corp",
+    "board game sleeves archival"
+  ],
+  "title": "Android: Netrunner & Null Signal Games Card Sleeve Guide",
+  "metaDescription": "63.5×88 mm sleeve sizing for System Gateway (220 cards) plus two-color opaque Runner vs. Corp tournament setup.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-05",
+  "publishedAt": "2027-08-05",
+  "updatedAt": "2027-08-05",
+  "wordCount": 1318,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 mm · Runner/Corp",
+  "directAnswer": "The exact Android: Netrunner sleeve size is 66 × 91 mm to fit 63.5 × 88 mm (2.5 × 3.46 in) Fantasy Flight Games and Null Signal Games cards. Because Runner and Corp decks have separate card backs, and NSG cardstock differs from legacy FFG prints, tournaments require two contrasting opaque sleeve colors in 100–120 micron archival polypropylene.",
+  "keyTakeaways": [
+    "Universal Card Footprint: FFG Android: Netrunner and Null Signal Games cards measure 63.5 × 88 mm, fitting 66 × 91 mm (FFG Gray) sleeves.",
+    "Two-Color Tournament Rule: Sleeve Runner and Corp decks in contrasting opaque-backed sleeves like Dragon Shield Dual Matte to hide differing FFG and NSG backs.",
+    "Smart Pack Math: Two 100ct opaque boxes cover a tournament pairing; two Gamegenic Matte Gray 200ct packs sleeve a full 360–390 card cycle.",
+    "Box Insert Clearance: Factory FFG Core Set troughs cannot fit 91 mm sleeved stacks—upgrade to twin-compartment deck boxes or 2-row archival boxes."
+  ],
+  "comparisonTable": {
+    "caption": "Android: Netrunner Sleeve Size Chart & Expansion Pack Math",
+    "headers": [
+      "Release / Format",
+      "Card Count",
+      "Card Size (mm / in)",
+      "Outer Sleeve Size",
+      "Packs Needed (100ct / 200ct)"
+    ],
+    "rows": [
+      [
+        "Active Tournament Pairing (Corp + Runner)",
+        "90–105 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Opaque",
+        "2 × 100ct (1 color per side)"
+      ],
+      [
+        "FFG Original / Revised Core Set",
+        "247 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Clear/Matte",
+        "3 × 100ct or 2 × 200ct"
+      ],
+      [
+        "FFG Deluxe Expansion (each)",
+        "165 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Clear/Matte",
+        "2 × 100ct or 1 × 200ct"
+      ],
+      [
+        "FFG Cycle (6 Data Packs)",
+        "360 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Clear/Matte",
+        "4 × 100ct or 2 × 200ct"
+      ],
+      [
+        "NSG System Gateway (Complete)",
+        "213 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Clear/Matte",
+        "3 × 100ct or 2 × 200ct"
+      ],
+      [
+        "NSG Borealis or Liberation Cycle",
+        "375–390 cards",
+        "63.5 × 88 mm (2.5 × 3.46 in)",
+        "66 × 91 mm Clear/Matte",
+        "4 × 100ct or 2 × 200ct"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Combining FFG and Null Signal Games cards—or mixing retail printings with promos—inside clear sleeves creates marked cards. Reserve clear sleeves for uniform single-era cubes and use black-lined opaque sleeves for mixed decks.",
+        "title": "Archival Rule: Never Mix Eras in Clear Sleeves"
+      },
+      "heading": "Card Dimensions and Print Run Tolerances",
+      "id": "card-dimensions-and-print-tolerances",
+      "paragraphs": [
+        "Every release in this Android: Netrunner sleeve size guide shares a 63.5 × 88 mm (2.5 × 3.46 in) card profile—the classic Fantasy Flight Games 'Gray' Standard Card Game size. Whether sleeving 2012 FFG Core Set cards or Null Signal Games (NSG) sets like System Gateway and Liberation, 66 × 91 mm outer sleeves provide a clean 1.25 mm lateral margin and 1.5 mm top overhang.",
+        "Physical parity does not equal visual parity. Legacy FFG prints use blue-core satin stock with classic circuit backs, whereas NSG relies on print-on-demand cardstock with redesigned Runner and Corp backs. Even FFG World Championship decks and alt-art promos vary in gloss, disqualifying clear sleeves whenever eras mix."
+      ]
+    },
+    {
+      "bullets": [
+        "Tournament Play (Dragon Shield Dual Matte): 120-micron opaque backs, 100 per box—buy two contrasting colors (one Runner, one Corp).",
+        "Single-Era Cubes (Gamegenic Matte Gray 200ct): 100-micron anti-glare clear matte, 66 × 91 mm—ideal for uniform System Gateway kits or all-FFG drafts."
+      ],
+      "heading": "Opaque vs. Clear Sleeves for Runner and Corp Decks",
+      "id": "opaque-vs-clear-sleeves-runner-corp",
+      "paragraphs": [
+        "Because Netrunner pits an asymmetric Runner deck against a Corp deck, players need two distinct sleeve colors. Color separation stops cross-deck contamination during fast round teardowns and keeps a 40–45 card Runner list visually separate from a 45–54 card Corp stack.",
+        "For competitive events, Dragon Shield Dual Matte sleeves set the standard. Their 120-micron walls survive heavy R&D and Stack shuffling, while the black interior blocks show-through across contrasting FFG and NSG card backs. Keep Identities in clear sleeves so they never blend into either deck."
+      ]
+    },
+    {
+      "bullets": [
+        "Tournament Pairing (90–105 cards): 2 × 100ct Dragon Shield Dual Matte (two contrasting colors).",
+        "System Gateway (213 cards): 2 × Gamegenic Matte Gray 200ct (leaves 187 spares).",
+        "Full Cycle (360–390 cards): 2 × Gamegenic Matte Gray 200ct."
+      ],
+      "heading": "Pack Math for FFG Collections and Null Signal Cycles",
+      "id": "pack-math-and-expansion-planning",
+      "paragraphs": [
+        "Sleeving a full archive card-for-card pushes beyond 2,000 sleeves quickly. Most collectors use a hybrid board game sleeves archival workflow: store unplayed binder playsets raw in 9-pocket pages, and sleeve only active tournament decks, teaching kits, or curated 400-card draft cubes.",
+        "For full-set sleeving, anchor your math to playset counts. Each FFG Data Pack contains 60 cards (360 per six-pack cycle). Complete NSG System Gateway bundles total 213 cards, while Ashes (390), Borealis (375), and Liberation (390) each fit inside two Gamegenic Matte Gray 200ct value packs."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Fresh Dragon Shield Dual Matte sleeves trap micro-air pockets that cause sliding during riffle shuffles. Clamp newly sleeved 49-card stacks snugly inside a 100-card deck box or under heavy books overnight before event play.",
+        "title": "Pro Tip: Compress New 120-Micron Stacks Overnight"
+      },
+      "heading": "Deck Stack Height and Box-Insert Fit Realities",
+      "id": "deck-thickness-and-box-insert-fit",
+      "paragraphs": [
+        "Sleeve gauge controls deck box and insert clearance. Unsleeved cards measure 0.30 mm thick. Adding 100-micron Gamegenic Matte Gray 200ct sleeves brings a pressed 49-card Corp deck to 24.5 mm (0.96 in), while 120-micron Dragon Shield Dual Matte sleeves push 50 pressed cards to 27 mm (32 mm fresh).",
+        "That extra height breaks the original FFG Core Set cardboard insert, whose 68 mm trough pinches 91 mm sleeves and warps corners. Discard the factory paperboard insert and switch to twin-compartment deck boxes or 2-row archival cardboard boxes."
+      ]
+    },
+    {
+      "heading": "Archival Care and Shuffle Longevity",
+      "id": "archival-care-and-shuffle-longevity",
+      "paragraphs": [
+        "Constant tutoring off Project Atlas or Self-Modifying Code tests sleeve welds fast. Confirm your sleeves use PVC-free, acid-free polypropylene so plasticizers never fuse to satin FFG ink during long-term storage; both Dragon Shield Dual Matte and Gamegenic Matte Gray 200ct meet archival standards.",
+        "Extend box life by corner-first mash shuffling instead of slamming edges flat. Storing the ~50 leftover sleeves from each 100-count box inside your token case guarantees legal mid-tournament swaps whenever a corner splits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Both Fantasy Flight Games Android: Netrunner cards and Null Signal Games expansions measure 63.5 × 88 mm (2.5 × 3.46 inches), matching the standard poker card size. You need 66 × 91 mm outer sleeves—historically labeled FFG Standard Card Game (Gray). Avoid Japanese small-size sleeves (62 × 89 mm), which will either fail to fit entirely or warp cards horizontally, and avoid oversized 67 × 92 mm board game sleeves that feel sloppy during mash shuffles.",
+      "question": "What sleeve size fits both FFG Android: Netrunner and Null Signal Games cards?"
+    },
+    {
+      "answer": "No—not for organized play or fair casual matches. Null Signal Games cards feature completely redesigned Runner and Corp card backs along with print-on-demand cardstock differences that are immediately distinguishable from 2012–2018 Fantasy Flight Games printings. Even all-FFG decks sometimes show sheen differences across Core Sets and Data Packs. Always sleeve mixed-era decks in fully opaque sleeves with dark inner liners, such as Dragon Shield Dual Matte, using separate colors for Runner and Corp.",
+      "question": "Can I use clear sleeves if my deck mixes FFG and Null Signal Games cards?"
+    },
+    {
+      "answer": "A complete Null Signal Games System Gateway bundle contains 213 cards (77 in the Starter Pack and 136 in the Deckbuilding Pack), so you need two 200-count packs—such as Gamegenic Matte Gray 200ct—or three 100-count packs to sleeve every card. For a single competitive Runner and Corp pairing (roughly 90 to 105 cards combined), buying two contrasting 100-count opaque boxes gives you one dedicated color per faction plus roughly 50 spare sleeves each.",
+      "question": "How many sleeves do I need for System Gateway and a tournament pairing?"
+    },
+    {
+      "answer": "Double-sleeving with 64 × 89 mm inner perfect-fit sleeves inside 66 × 91 mm outer sleeves is worthwhile for scarce Fantasy Flight Games promos, World Championship decks, or expensive Reign and Reverie staples. However, double-sleeving inflates a 49-card Corp deck to roughly 34 mm thick and adds noticeable shuffle resistance. For standard Null Signal Games print-on-demand sets—which remain easy to replace—single-sleeving in 120-micron Dragon Shield Dual Matte sleeves offers ample protection.",
+      "question": "Should I double-sleeve Android: Netrunner cards for long-term protection?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "earth-board-game-sleeve-size-guide",
+    "flamecraft-card-sleeve-size-guide",
+    "agricola-revised-edition-sleeve-guide",
+    "great-western-trail-sleeve-size-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "Gamegenic Matte Gray 200ct"
+  ]
+}

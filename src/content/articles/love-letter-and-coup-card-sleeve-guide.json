@@ -1,0 +1,159 @@
+{
+  "id": 275,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "love-letter-and-coup-card-sleeve-guide",
+  "primaryKeyword": "love letter card sleeve size",
+  "secondaryKeywords": [
+    "love letter card sleeve size chart",
+    "love letter card sleeve size guide",
+    "anti-mark micro decks",
+    "board game sleeves archival"
+  ],
+  "title": "Love Letter, Coup & Avalon Card Sleeve Size Guide",
+  "metaDescription": "Why micro-deck bluffing games demand opaque sleeves—exact 63.5×88 mm (Love Letter), 65×100 mm (Coup), and 57.5×89 mm (Avalon) specs.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-19",
+  "publishedAt": "2027-07-19",
+  "updatedAt": "2027-07-19",
+  "wordCount": 1447,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Anti-Mark Micro Decks",
+  "directAnswer": "Standard retail editions of Love Letter (20–27 cards) and The Resistance: Avalon (24 core cards) use 63.5 × 88 mm (2.5\" × 3.5\") cards, fitting 120-micron Dragon Shield Dual Matte sleeves (100-pack). Coup (21 base cards; 50 with Reformation) uses taller 65 × 100 mm (2.56\" × 3.94\") cards, requiring Gamegenic Matte Brown Code 100-micron sleeves (50-pack) to protect anti-mark micro decks.",
+  "keyTakeaways": [
+    "Love Letter (2012 AEG & 2019 Z-Man) and The Resistance: Avalon share the 63.5 × 88 mm standard CCG footprint, while the 2016 Love Letter Premium edition jumps to 70 × 120 mm Tarot.",
+    "Coup and Coup: Reformation require 65 × 100 mm sleeves (67 × 102 mm exterior), matching Gamegenic Matte Brown Code 50-count packs.",
+    "Black-lined 120-micron Dragon Shield Dual Matte sleeves eliminate backlighting tells and edge-wear giveaways in 16- to 24-card hidden-role stacks.",
+    "Removing or flattening thin factory cardboard spacers is required to fit sleeved Coup and Avalon decks back into retail boxes."
+  ],
+  "comparisonTable": {
+    "caption": "Love Letter, Coup, and Avalon Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Game / Edition",
+      "Card Count",
+      "Card Size (mm / in)",
+      "Recommended Sleeve Spec",
+      "Packs Needed"
+    ],
+    "rows": [
+      [
+        "Love Letter (AEG 2012 Bag / Clamshell)",
+        "20 (16 Role, 4 Ref)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "Dragon Shield Dual Matte (66 × 91 mm, 120 µm)",
+        "1 box (80 spares)"
+      ],
+      [
+        "Love Letter (Z-Man 2019 Revised)",
+        "27 (21 Role, 6 Ref)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "Dragon Shield Dual Matte (66 × 91 mm, 120 µm)",
+        "1 box (73 spares)"
+      ],
+      [
+        "Love Letter: Premium (AEG 2016)",
+        "40 (32 Role, 8 Ref)",
+        "70 × 120 mm (2.75\" × 4.72\")",
+        "Tarot / Gamegenic Orange Code (72 × 122 mm)",
+        "1 pack (50 ct)"
+      ],
+      [
+        "Coup (Base Game)",
+        "21 (15 Court, 6 Ref)",
+        "65 × 100 mm (2.56\" × 3.94\")",
+        "Gamegenic Matte Brown Code (67 × 102 mm, 100 µm)",
+        "1 pack (29 spares)"
+      ],
+      [
+        "Coup + Reformation Expansion",
+        "50 (30 Court, 10 Allegiance, 10 Ref)",
+        "65 × 100 mm (2.56\" × 3.94\")",
+        "Gamegenic Matte Brown Code (67 × 102 mm, 100 µm)",
+        "1 pack (0 spares if sleeving Ref)"
+      ],
+      [
+        "The Resistance: Avalon (Retail)",
+        "24 (14 Role, 10 Quest)",
+        "63.5 × 88 mm (2.5\" × 3.5\")",
+        "Dragon Shield Dual Matte (66 × 91 mm, 120 µm)",
+        "1 box (or 2 colors to split decks)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "AEG Original (2012–2018): 16 character cards + 4 reference cards = 20 cards at 63.5 × 88 mm.",
+        "Z-Man Revised (2019+): 21 character cards (adds Spy and Chancellor) + 6 reference cards = 27 cards at 63.5 × 88 mm.",
+        "Themed Spin-Offs (Jabba's Palace, Infinity Gauntlet): 29–31 cards at 63.5 × 88 mm.",
+        "AEG Premium Edition (2016): 32 character cards + 8 reference cards = 40 oversized 70 × 120 mm Tarot cards."
+      ],
+      "heading": "Love Letter Card Sleeve Size Chart by Edition",
+      "id": "love-letter-card-sleeve-size-chart",
+      "paragraphs": [
+        "Checking the exact love letter card sleeve size before ordering prevents wasted packs, because one collector release breaks the standard mold. Nearly every retail printing—from the classic 2012 AEG red velvet pouch (20 cards) to the 2019 Z-Man Games edition adding the Spy and Chancellor (27 cards)—uses 63.5 × 88 mm (2.5\" × 3.5\") poker-sized cards. Popular themed spin-offs like Star Wars: Jabba's Palace and Infinity Gauntlet follow the same 63.5 × 88 mm cut.",
+        "The lone sizing outlier is AEG’s 2016 Love Letter: Premium Edition, which scaled the game up to 40 Tarot-sized cards measuring 70 × 120 mm (2.75\" × 4.72\"). While that boxed set shipped with branded art sleeves, replacements require 72 × 122 mm Tarot sleeves rather than standard TCG fits. For every other edition, this love letter card sleeve size guide recommends standard 66 × 91 mm exterior sleeves."
+      ]
+    },
+    {
+      "heading": "Coup and Avalon Dimensions & Pack Math",
+      "id": "coup-and-avalon-dimensions-pack-math",
+      "paragraphs": [
+        "Coup’s signature tall cards measure 65 × 100 mm (2.56\" × 3.94\"), commonly indexed by board game sleeve manufacturers as \"7 Wonders\" size. The base game includes 15 Court character cards and 6 summary cards (21 total), while the Coup: Reformation expansion adds 15 character cards, 10 Allegiance cards, and 4 summary cards. Combining both hits exactly 50 cards—matching a single 50-count pack of Gamegenic Matte Brown Code (67 × 102 mm). Leaving the 10 reference cards unsleeved nets you 10 spare sleeves for split replacements.",
+        "The Resistance: Avalon drops back down to standard 63.5 × 88 mm dimensions for its 14 Character role cards and 10 Quest cards (Success/Fail), while vote markers and the Lady of the Lake remain thick punchboard tokens. Because 24 cards barely uses a quarter of a 100-count Dragon Shield Dual Matte box, one box covers both Avalon and Love Letter. Even better, pairing two separate Dual Matte outer colors for Avalon keeps Role cards and Quest cards visually separated during fast post-round cleanup."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avoid hard riffle shuffling on 15- to 21-card stacks—bending tiny decks permanently bows thick 100- to 120-micron sleeves. Instead, split the micro deck into two small halves, perform three gentle corner-mash slides, and finish with four single-card cuts to randomize without trapping air pockets.",
+        "title": "Micro-Deck Shuffle & Handling Pro-Tip"
+      },
+      "heading": "Engineering Anti-Mark Micro Decks for Hidden-Role Play",
+      "id": "anti-mark-micro-decks-archival",
+      "paragraphs": [
+        "Social deduction breaks the moment a card becomes identifiable face-down. In a 16-card Love Letter deck or a 15-card Coup Court deck, there is only one Princess, one Countess, and three Dukes—meaning a single fingernail dent, moisture blister, or corner scuff leaks hidden information to every observant player at the table. Protecting anti-mark micro decks demands sleeves built for zero tell-through rather than cheap penny wrappers.",
+        "For board game sleeves archival reliability on 63.5 × 88 mm games, Dragon Shield Dual Matte stands out because its 120-micron polypropylene wraps a solid black inner layer behind colored matte backs. That inner barrier stops harsh overhead dining-room lights from backlighting card faces and hides minor print-run ink shifts between replacement cards. Because 65 × 100 mm sleeves like Gamegenic Matte Brown Code (100-micron, PVC-free, acid-free) use a clear matte finish on both sides, sleeve Coup straight out of shrink-wrap before a single edge nick appears."
+      ]
+    },
+    {
+      "heading": "Thickness Stack Math & Box-Insert Fit Realities",
+      "id": "thickness-stack-math-box-insert-fit",
+      "paragraphs": [
+        "Thick archival sleeves double the vertical footprint of small card games. Unsleeved 300 gsm card stock measures roughly 0.30 mm per card; sleeving in 120-micron Dragon Shield Dual Matte adds 0.24 mm of plastic per card plus natural air loft, growing a 27-card Z-Man Love Letter deck from ~8.5 mm to roughly 16 mm tall. The sleeved 66 × 91 mm stack fits easily inside the Z-Man drawstring pouch, whereas the rigid plastic tray in older AEG clamshells pinches corners unless discarded.",
+        "Coup and Avalon present tighter cardboard tray constraints. Coup’s compact retail box includes a folded cardboard spacer cut flush to raw 65 × 100 mm edges; 67 × 102 mm Gamegenic Matte Brown Code sleeves sit 2 mm wider and taller, so lifting out or flattening that cardboard divider lets the sleeved stack lie flat beside the credit tokens. Similarly, Avalon’s narrow inner cardboard insert needs trimming or removal once 24 cards gain 120-micron thickness."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Z-Man’s 2019 Love Letter contains 27 cards and The Resistance: Avalon contains 24 core cards, totaling 51 cards—leaving 49 spares from a single 100-sleeve box. However, using identical sleeve backs across both games means storing them in separate pouches, and within Avalon itself, putting Role cards and Quest cards in two distinct Dual Matte colors prevents accidental mixing between rounds.",
+      "question": "Can one 100-count box of Dragon Shield Dual Matte sleeve both Love Letter and Avalon?"
+    },
+    {
+      "answer": "Not with the factory cardboard spacer intact. Base Coup’s folded inner insert matches the exact 65 × 100 mm raw card dimensions, so 67 × 102 mm Gamegenic Matte Brown Code sleeves buckle at the corners if forced inside. Lifting out or flattening the thin cardboard divider opens plenty of horizontal clearance inside the outer box for 21 to 50 sleeved cards plus coins.",
+      "question": "Do sleeved Coup cards fit inside the original Coup retail box insert?"
+    },
+    {
+      "answer": "Nearly all standard retail editions—including the 2012 AEG velvet bag, 2019 Z-Man Games release, Jabba’s Palace, and Infinity Gauntlet—use 63.5 × 88 mm cards. The major exception is the 2016 Love Letter: Premium Edition (AEG), which upsized all 40 cards to 70 × 120 mm Tarot dimensions. Always verify box edition before ordering standard sleeves for collector releases.",
+      "question": "Are all Love Letter editions 63.5 × 88 mm, or do some versions use a different sleeve size?"
+    },
+    {
+      "answer": "In a 16- or 21-card micro deck, a tiny ink smudge, fingernail dent, or slight back-color shift across printings immediately exposes high-value cards like the Princess or Guard. Clear sleeves prevent future wear, but leave existing card-back flaws visible. Opaque black-lined sleeves like Dragon Shield Dual Matte conceal every back-side tell and block bright overhead lighting from showing card faces through thin stock.",
+      "question": "Why are opaque black-lined sleeves recommended over clear sleeves for Love Letter?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-standard-european-board-game-sleeves-59x92",
+    "wingspan-card-sleeve-size-and-expansion-count",
+    "wyrmspan-card-sleeve-size-guide",
+    "best-mini-european-board-game-sleeves-44x68",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "Gamegenic Matte Brown Code"
+  ]
+}

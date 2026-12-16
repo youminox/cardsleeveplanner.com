@@ -1,0 +1,170 @@
+{
+  "id": 146,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "marvel-champions-lcg-sleeve-size-guide",
+  "primaryKeyword": "marvel champions card sleeve size",
+  "secondaryKeywords": [
+    "marvel champions card sleeve size chart",
+    "marvel champions card sleeve size guide",
+    "63.5×88 mm · color-coded",
+    "board game sleeves archival"
+  ],
+  "title": "Marvel Champions LCG Sleeve Size & Color-Coding Guide",
+  "metaDescription": "Exact 63.5×88 mm counts for the Core Set (343), Campaign Boxes (+265), and Hero Packs (+60) with Blue/Orange/Clear deck coding.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "wordCount": 1411,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 mm · Color-Coded",
+  "directAnswer": "Every card in Marvel Champions: The Card Game measures 63.5 × 88 mm (2.5 × 3.46 inches), fitting standard 66 × 91 mm CCG sleeves. The Core Set contains 343 cards, Hero Packs include 60 cards, and Campaign Expansions hold 265–275 cards. For archival play, use 100-micron (4 mil) or 120-micron (4.7 mil) polypropylene sleeves, color-coded across Player, Encounter, and Clear double-sided pools.",
+  "keyTakeaways": [
+    "Uniform 63.5 × 88 mm sizing: Every Core Set, Hero Pack, Scenario, and Status card uses standard 63.5 × 88 mm (2.5 × 3.46 in) dimensions.",
+    "Three-zone color coding: Sleeve Player cards in one matte color, Encounter cards in a contrasting color, and double-sided cards in Clear to avoid re-sleeving.",
+    "Core Set pack math: All 343 Core Set cards fit inside two Gamegenic Matte Gray Value Pack 200ct boxes or four Dragon Shield Matte Standard 100ct boxes.",
+    "Insert fit reality: The stock Core tray holds under 300 sleeved cards in 100–120 micron sleeves; remove the insert for 900+ card capacity."
+  ],
+  "comparisonTable": {
+    "caption": "Marvel Champions Card Sleeve Size Chart & Pack Math (63.5 × 88 mm / 2.5 × 3.46 in)",
+    "headers": [
+      "Product Type",
+      "Card Count",
+      "Outer Sleeve Cut",
+      "Gamegenic 200ct Packs",
+      "Dragon Shield 100ct Boxes",
+      "Pool Breakdown"
+    ],
+    "rows": [
+      [
+        "Core Set (Base Game)",
+        "343 cards",
+        "66 × 91 mm (fits 63.5 × 88 mm)",
+        "2 packs (57 spares)",
+        "4 boxes (57 spares)",
+        "199 Player, 114 Encounter, 30 Status"
+      ],
+      [
+        "Single Hero Pack",
+        "60 cards",
+        "66 × 91 mm (fits 63.5 × 88 mm)",
+        "1 pack covers 3 heroes",
+        "1 box (40 spares)",
+        "15 Hero, 1 Identity, ~39 Aspect/Basic, 5–6 Nemesis/Obligation"
+      ],
+      [
+        "Scenario Pack",
+        "73–78 cards",
+        "66 × 91 mm (fits 63.5 × 88 mm)",
+        "1 pack covers 2 scenarios",
+        "1 box (22–27 spares)",
+        "Villains, Main Schemes, Modular Encounter Sets"
+      ],
+      [
+        "Campaign Expansion",
+        "265–275 cards",
+        "66 × 91 mm (fits 63.5 × 88 mm)",
+        "2 packs (125–135 spares)",
+        "3 boxes (25–35 spares)",
+        "2 Heroes, 5 Villains, Campaign & Modular Cards"
+      ],
+      [
+        "Core + 1 Campaign + 4 Hero Packs",
+        "848–858 cards",
+        "66 × 91 mm (fits 63.5 × 88 mm)",
+        "5 packs (142–152 spares)",
+        "9 boxes (42–52 spares)",
+        "Starter collection through one full wave"
+      ],
+      [
+        "Core Set Double-Sided Cards Only",
+        "21 cards",
+        "66 × 91 mm Clear Matte/Gloss",
+        "1 Clear 50ct/100ct pack",
+        "1 Clear Matte 100ct box",
+        "5 Identities, 9 Villain Stages, 3 Main Schemes, 4 Reference"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card size: 63.5 × 88 mm (2.5 × 3.46 in) across every Core Set, Hero Pack, Scenario Pack, and Campaign Expansion",
+        "Outer sleeve target: 66 × 91 mm (Gamegenic 'Gray' Standard Card Game code; Dragon Shield Standard size)",
+        "Avoid undersized cuts: Do not purchase 59 × 86 mm Japanese/Small sleeves or 41 × 63 mm Mini American sleeves"
+      ],
+      "heading": "Exact Card Dimensions and Sleeve Fit Tolerances",
+      "id": "exact-card-dimensions-and-sleeve-fit",
+      "paragraphs": [
+        "Understanding the exact Marvel Champions card sleeve size prevents mid-collection mismatches. Fantasy Flight Games standardized the entire Marvel Champions: The Card Game line around 63.5 × 88 mm (2.5 × 3.46 inches) cards. Unlike older LCGs that mix mini-sized cards into their boxes, Hero Identities, Aspect cards, Villains, Main Schemes, and Status cards share one uniform die cut, meaning you only ever need one sleeve dimension.",
+        "Target sleeves with 66 × 91 mm outer dimensions, matching Gamegenic's Gray Standard Card Game sizing or Dragon Shield Standard cuts. That 2.5 mm width and 3 mm height clearance accommodates thick 300–350 gsm card stock without bowing and protects top edges from nail dings during heavy Encounter shuffling. Tighter 64 × 89 mm inner sleeves leave the top edge exposed unless double-sleeved inside an outer 66 × 91 mm layer."
+      ]
+    },
+    {
+      "bullets": [
+        "Player Pool (Uniform Matte): Hero signature sets, Aspect cards, and Basic cards—zero re-sleeving between deck builds",
+        "Encounter Pool (Contrast Matte): Villain decks, Modular sets, Standard/Expert sets, Obligations, and Nemesis cards",
+        "Double-Sided & Status Pool (Clear): Alter-Ego/Hero Identities, Villain stages I–III, Main Schemes, and Status cards"
+      ],
+      "heading": "Color-Coding Systems That Prevent Deck Contamination",
+      "id": "color-coding-systems-for-marvel-champions",
+      "paragraphs": [
+        "This Marvel Champions card sleeve size guide recommends a 63.5×88 mm · color-coded split because the game places player hands, discard piles, Villain decks, Modular sets, and Obligations on the table simultaneously. Sleeving everything in one color invites teardown mistakes whenever a Hero's Obligation gets shuffled into the Villain discard pile. A deliberate three-zone color scheme eliminates sorting errors before they happen.",
+        "Skip aspect-matching sleeves (red, yellow, green, blue) for active play. Because Hero signature cards have blue Player backs and pair with any Aspect, aspect-colored sleeves force you to re-sleeve 15 cards whenever you rebuild a Hero. Instead, sleeve all Player cards in one matte color—such as Gamegenic Matte Gray Value Pack 200ct—put Encounter cards in a contrasting Dragon Shield Matte Standard color, and keep double-sided cards in Clear."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Ant-Man, Wasp, and Angel feature triple-panel Identity cards that unfold from 63.5 × 88 mm to 127 × 88 mm. Never force them into a sealed 66 × 91 mm sleeve; use a foldable hinge sleeve, two slit clear sleeves, or a rigid clear top-loader since Identity cards never enter a shuffled deck.",
+        "title": "Pro Tip: Folding Multi-Form Heroes"
+      },
+      "heading": "Pack Math and Box-Insert Fit Realities",
+      "id": "pack-math-and-box-insert-fit",
+      "paragraphs": [
+        "The Core Set includes 343 cards (199 Player, 114 Encounter, 30 Status). Uniform sleevers need two Gamegenic Matte Gray Value Pack 200ct boxes (400 sleeves, 57 spares). Split color-coders using Dragon Shield Matte Standard 100ct boxes need two Player boxes, two contrasting Encounter boxes, and one Clear box for the 21 double-sided cards and Status pool.",
+        "Each Hero Pack adds 60 cards (three packs fit in one 200ct box), Scenario Packs add 73–78 cards, and Campaign Expansions add 265–275 cards. Crucially, 100–120 micron sleeves double stack height—turning a 40-card deck from 14 mm to 24–28 mm. Because the stock Core tray holds under 300 sleeved cards, removing the insert lets the Core Box hold 900–1,050 sleeved cards, while empty Campaign boxes hold 700–850 sleeved cards."
+      ]
+    },
+    {
+      "heading": "Archival Specs: Gamegenic Matte Gray vs. Dragon Shield Matte",
+      "id": "archival-specs-gamegenic-vs-dragon-shield",
+      "paragraphs": [
+        "Serious board game sleeves archival storage demands 100% polypropylene sleeves that are strictly PVC-free and acid-free. Vinyl (PVC) sleeves leach plasticizers within three to five years, warping cards and fusing ink to the inside of the pocket. Both Gamegenic and Dragon Shield meet archival safety standards, so your choice comes down to anti-glare readability, shuffle durability, and bulk cost across a 1,000+ card collection.",
+        "The Gamegenic Matte Gray Value Pack 200ct (100 microns / 4 mil) drops per-card cost for large LCG collections and uses dual-sided matte surfaces to eliminate overhead glare on card text. Dragon Shield Matte Standard sleeves (120 microns / 4.7 mil) pair a crystal-clear glossy front with a textured matte back, delivering unmatched mash-shuffle durability and rich matte colors for Encounter deck separation."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, every standard playable card in Marvel Champions: The Card Game measures 63.5 × 88 mm (2.5 × 3.46 inches), including Hero signatures, Aspect cards, Villains, Main Schemes, Modular sets, and Tough/Stunned/Confused Status cards. The only exceptions are folding multi-form Identity cards for Ant-Man, Wasp, and Angel, which double to 127 × 88 mm when unfolded. You can sleeve your entire collection using a single 66 × 91 mm sleeve size.",
+      "question": "Are all Marvel Champions cards the same size, including Status and Villain cards?"
+    },
+    {
+      "answer": "The Marvel Champions Core Set contains 343 cards: 199 Player cards, 114 Encounter cards, and 30 Status cards. If you sleeve everything uniformly, two Gamegenic Matte Gray Value Pack 200ct boxes give you 400 sleeves with 57 spares. If you color-code with Dragon Shield Matte Standard 100ct boxes, buy two boxes for Player cards, two contrasting boxes for Encounter cards, and one Clear box for the 21 double-sided cards.",
+      "question": "How many sleeves do I need for the Marvel Champions Core Set?"
+    },
+    {
+      "answer": "Most experienced LCG collectors advise against aspect-matching sleeves during active play. Because Hero signature cards have blue Player backs and pair with any Aspect, sleeving your Aggression cards red forces you to re-sleeve a Hero's 15 signature cards every time you switch them to Justice or Leadership. Keeping all Player cards in one consistent matte color—while reserving a second color for Encounter cards and Clear for double-sided cards—makes deckbuilding instant.",
+      "question": "Should I sleeve Marvel Champions Aspect cards in matching Red, Yellow, Green, and Blue sleeves?"
+    },
+    {
+      "answer": "No, a sleeved Core Set will not fit cleanly in the stock plastic insert. The factory tray only accommodates roughly 280 to 300 cards in 100-micron or 120-micron sleeves, leaving 40 to 60 cards overflowing and preventing the box lid from closing flush. Removing the plastic insert and adding foam or cardstock column dividers increases the Core Box capacity to roughly 900 to 1,050 sleeved cards in vertical rows.",
+      "question": "Do sleeved Marvel Champions cards fit back into the Core Set plastic insert?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Matte Gray Value Pack 200ct",
+    "Dragon Shield Matte Standard"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 35,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "yugioh-card-sleeve-size-and-konami-rules",
+  "primaryKeyword": "yugioh card sleeve size",
+  "secondaryKeywords": [
+    "yugioh card sleeve size chart",
+    "yugioh card sleeve size guide",
+    "59×86 mm · konami rules",
+    "tcg card sleeves archival"
+  ],
+  "title": "Yu-Gi-Oh! Card Sleeve Size & Official Konami Rules",
+  "metaDescription": "Why Yu-Gi-Oh! requires 59×86 mm Japanese sleeves, plus Konami's official double-sleeving orientation and Extra Deck color regulations.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1215,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "59×86 mm · Konami Rules",
+  "directAnswer": "The official Yu-Gi-Oh! card sleeve size fits a 59 × 86 mm (2.32 × 3.39 in) Japanese-size card inside a 62 × 89 mm outer sleeve. Under Konami tournament rules, you may double-sleeve with at most two layers—one must be completely clear—and Main plus Side Decks require identical sleeves, while Extra Decks may use a second color.",
+  "keyTakeaways": [
+    "Match 59 × 86 mm cards strictly with 62 × 89 mm Japanese sleeves instead of loose 66 × 91 mm Standard sleeves.",
+    "Cap protection at two layers under Konami rules, with at least one sleeve clear and zero holographic face overlays.",
+    "Plan around 60-count boxes: Main Decks over 45 cards plus a 15-card Side Deck need two matching packs.",
+    "Choose PVC-free, acid-free polypropylene like Dragon Shield Japanese Matte 60ct or Ultimate Guard Katana Japanese for foil preservation."
+  ],
+  "comparisonTable": {
+    "caption": "Yu-Gi-Oh! Card Sleeve Size Chart & Tournament Pack Math",
+    "headers": [
+      "Layer / Model",
+      "Fits Card",
+      "Dimensions",
+      "Gauge & Material",
+      "70–90 Card Pack Math"
+    ],
+    "rows": [
+      [
+        "Raw Yu-Gi-Oh! Card",
+        "59 × 86 mm",
+        "2.32 × 3.39 in",
+        "~0.30 mm cardstock",
+        "40–60 Main, 15 Extra, 15 Side"
+      ],
+      [
+        "Japanese Inner Fit",
+        "59 × 86 mm",
+        "60 × 87 mm",
+        "50–60 μm clear PP",
+        "1 pack (100ct) covers full deck"
+      ],
+      [
+        "Dragon Shield Japanese Matte 60ct",
+        "59 × 86 mm",
+        "62 × 89 mm",
+        "120 μm PVC-free PP",
+        "2 packs (120ct) if Main+Side > 60"
+      ],
+      [
+        "Ultimate Guard Katana Japanese",
+        "59 × 86 mm",
+        "62 × 89 mm",
+        "~100 μm precision PP",
+        "1 pack Main/Side (≤60) + 1 Extra"
+      ],
+      [
+        "Japanese Oversleeve",
+        "62 × 89 mm",
+        "64 × 91 mm",
+        "80–100 μm clear guard",
+        "2 packs (60ct) for 70–90 cards"
+      ],
+      [
+        "Standard TCG Sleeve (Avoid)",
+        "63 × 88 mm",
+        "66 × 91 mm",
+        "4–5 mm side slack",
+        "Marked-card risk; uneven fit"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Raw card footprint: 59 × 86 mm (~0.30 mm thick).",
+        "Inner sleeve fit: 60 × 87 mm clear polypropylene.",
+        "Outer Japanese sleeve: 62 × 89 mm primary tournament shell."
+      ],
+      "heading": "Yu-Gi-Oh! Card Sleeve Size Specs vs. Standard Sleeves",
+      "id": "yugioh-card-sleeve-size-specs",
+      "paragraphs": [
+        "Every official Yu-Gi-Oh! card measures 59 × 86 mm (2.32 × 3.39 inches), commonly classified as Japanese or Small size. That makes it 4 mm narrower and 2 mm shorter than Standard 63 × 88 mm trading cards like Magic: The Gathering or Pokémon. Standard 66 × 91 mm sleeves leave nearly 7 mm of total horizontal slack, letting cards shift diagonally during mash shuffles and exposing corners to damage.",
+        "To lock cards in place, this yugioh card sleeve size guide recommends 62 × 89 mm Japanese outer sleeves. Both Dragon Shield Japanese Matte 60ct and Ultimate Guard Katana Japanese hold tight 1.5 mm margins around 59 × 86 mm cards—or 60 × 87 mm inner sleeves—delivering crisp shuffle alignment without overhang."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Avoid combining sleeves from older and newer production runs in your Main and Side Decks, even within identical SKUs. Slight dye-lot shifts or 0.3 mm cut variances can trigger marked-card penalties during deck checks, so always pack 10–15 spares from the same batch.",
+        "title": "Judge-Check Tip: Never Mix Manufacturing Batches"
+      },
+      "heading": "Official Konami Tournament Rules for Double-Sleeving & Uniformity",
+      "id": "official-konami-tournament-sleeve-rules",
+      "paragraphs": [
+        "Under KDE-US Official Yu-Gi-Oh! TCG Tournament Policy, competitors may use up to two sleeves per card. Triple-sleeving—layering an inner sleeve, art sleeve, and oversleeve—is banned at all sanctioned events because excessive stack height impedes fair randomization. Whenever you double-sleeve, at least one layer must be completely clear on both faces, with zero holographic patterns or tinted overlays obscuring card text.",
+        "Every sleeve across your Main Deck and Side Deck must be identical in color, height, finish, and corner wear. Your Extra Deck (up to 15 cards) may use a contrasting sleeve style or official Konami artwork, provided all Extra Deck cards match each other uniformly."
+      ]
+    },
+    {
+      "bullets": [
+        "40 Main + 15 Side (55 uniform cards): 1 pack covers both with 5 spares, plus 1 contrasting 60ct pack for your 15-card Extra Deck.",
+        "46–60 Main + 15 Side (61–75 uniform cards): Buy 2 identical packs (120 sleeves) for Main/Side plus 1 pack for Extra.",
+        "Inner sleeves (100ct packs): 1 pack covers the full 90-card maximum with 10 spares."
+      ],
+      "heading": "Pack Math: Calculating 60-Count Sleeve Boxes for Tournament Decks",
+      "id": "pack-math-60-count-japanese-boxes",
+      "paragraphs": [
+        "Unlike 100-count Standard TCG packs, Japanese-size sleeves such as Dragon Shield Japanese Matte 60ct and Ultimate Guard Katana Japanese ship in 60-count boxes. Because a complete competitive setup spans 40–60 Main Deck cards, up to 15 Extra Deck cards, and up to 15 Side Deck cards (70–90 cards total), single-box math breaks down quickly above 45 Main Deck cards.",
+        "Calculating exact pack counts upfront prevents dye-lot mismatches midway through deckbuilding and guarantees spares for split corners during multi-round tournaments."
+      ]
+    },
+    {
+      "bullets": [
+        "Single-sleeved 70 cards: Fits standard 80+ deck boxes with room for dividers.",
+        "Double-sleeved 90 cards: Requires 100+ capacity boxes due to 58–62 mm compressed stack.",
+        "Binder fit: 62 × 89 mm sleeves fit standard 68 × 93 mm binder pockets; add a 64 × 91 mm oversleeve to prevent sideways sliding."
+      ],
+      "heading": "Archival Preservation, Thickness Math & Deck Box Fit Realities",
+      "id": "archival-storage-and-box-insert-fit",
+      "paragraphs": [
+        "For long-term tcg card sleeves archival storage of Starlight, Quarter Century Secret, and Ultimate Rares, insist on 100% polypropylene that is acid-free and PVC-free. Legacy vinyl or PVC-blended sleeves leach plasticizers over time, softening against foil layers and permanently clouding card surfaces. Both Dragon Shield Japanese Matte 60ct (120 microns) and Ultimate Guard Katana Japanese (~100 microns) meet archival-safe polypropylene standards.",
+        "Gauge differences affect deck box and binder fit. A single-sleeved 70-card deck in 120-micron Dragon Shield sleeves measures 38–40 mm thick after pressing out trapped air, while 100-micron Katana sleeves compress near 35 mm. Double-sleeved 90-card decks swell to 58–62 mm, overflowing 80+ deck boxes and tight tin inserts—requiring 100+ capacity cases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "You should avoid using 66 × 91 mm Standard sleeves as primary sleeves for Yu-Gi-Oh! cards. Because a 59 × 86 mm card is 4 mm narrower than Magic or Pokémon cards, it slides sideways inside Standard sleeves, bending corners during shuffles and creating uneven margins that Konami judges can penalize as marked cards. Always choose 62 × 89 mm Japanese-size sleeves.",
+      "question": "Can you use standard 66 × 91 mm sleeves for Yu-Gi-Oh! cards?"
+    },
+    {
+      "answer": "Yes. Official Konami TCG Tournament Policy permits double-sleeving up to two layers per card at all sanctioned events. At least one layer must remain completely clear—such as pairing a 60 × 87 mm transparent inner sleeve inside a 62 × 89 mm opaque outer sleeve, or adding a 64 × 91 mm clear oversleeve over a Konami art sleeve. Triple-sleeving is illegal.",
+      "question": "Are double-sleeved decks legal under official Konami tournament rules?"
+    },
+    {
+      "answer": "Both offer archival-safe, PVC-free polypropylene construction sized at 62 × 89 mm for 59 × 86 mm Yu-Gi-Oh! cards. Dragon Shield Japanese Matte 60ct uses a thicker 120-micron film with a textured matte back for rugged corner durability. Ultimate Guard Katana Japanese measures roughly 100 microns with ultra-smooth edges, giving you a faster mash shuffle and a slightly slimmer deck stack inside tight boxes.",
+      "question": "How do Dragon Shield Japanese Matte 60ct and Ultimate Guard Katana Japanese compare?"
+    },
+    {
+      "answer": "Because Japanese-size sleeves come in 60-count packs, a 40-card Main Deck plus 15-card Side Deck (55 uniform sleeves) fits inside one pack, leaving 5 spares, plus one contrasting pack for your 15-card Extra Deck. If your Main Deck runs 46 to 60 cards with a 15-card Side Deck, buy two matching Main/Side packs (120 sleeves) from the same batch.",
+      "question": "How many sleeve packs do I need for a full Yu-Gi-Oh! deck?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "mtg-card-sleeve-size-and-deck-count-guide",
+    "pokemon-card-sleeve-size-and-jumbo-guide",
+    "best-mtg-card-sleeves",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Japanese Matte 60ct",
+    "Ultimate Guard Katana Japanese"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 76,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "standard-deck-box-internal-dimensions-chart-mm",
+  "primaryKeyword": "deck box internal dimensions chart",
+  "secondaryKeywords": [
+    "deck box internal dimensions chart chart",
+    "deck box internal dimensions chart guide",
+    "mm internal spec chart",
+    "deck boxes storage archival"
+  ],
+  "title": "Deck Box Internal Dimensions Chart (Boulder, Bastion, Sidewinder)",
+  "metaDescription": "Side-by-side internal width, depth, and height millimeter specs across 12 popular Amazon deck boxes so you never bend outer sleeve lips.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "wordCount": 1575,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "mm Internal Spec Chart",
+  "directAnswer": "On a standard deck box internal dimensions chart, Ultimate Guard Boulder 100+ measures 68.5 × 67.5 × 93 mm, Gamegenic Bastion 100+ XL measures 70 × 76 × 95 mm, and Ultimate Guard Sidewinder 100+ measures 69 × 78 × 95 mm. Standard 66 × 91 mm sleeves fit all three widths, but thick double-sleeved 100-card decks need 74+ mm depth.",
+  "keyTakeaways": [
+    "Internal stack depth determines 100-card Commander compatibility far more than outer shell size: 67.5 mm fits standard double-sleeving tightly, while 76–78 mm handles thick inner sleeves and tokens.",
+    "Standard 63 × 88 mm cards double-sleeved in 66 × 91 mm outers expand from 0.305 mm per bare card to 0.65–0.76 mm depending on inner sleeve wall gauge.",
+    "Gamegenic Bastion 100+ XL (70 × 76 × 95 mm) adds crucial lateral and vertical clearance over Boulder shells, while Ultimate Guard Sidewinder 100+ (69 × 78 × 95 mm) leads in raw stack depth.",
+    "Larger internal cavities inflate outer box footprints, so always verify multi-deck carrier row widths before mixing XL or Xenoskin cases into archival storage bins."
+  ],
+  "comparisonTable": {
+    "caption": "Deck Box Internal Dimensions Chart (mm, Inches, and Double-Sleeved Stack Capacity)",
+    "headers": [
+      "Deck Box Model",
+      "Internal Width (mm / in)",
+      "Internal Depth (mm / in)",
+      "Internal Height (mm / in)",
+      "100 Double-Sleeved Fit",
+      "Best Archival Use Case"
+    ],
+    "rows": [
+      [
+        "Ultimate Guard Boulder 80+",
+        "68.5 mm (2.70 in)",
+        "55.0 mm (2.17 in)",
+        "93.0 mm (3.66 in)",
+        "No (Max ~75 cards)",
+        "60-card Constructed + 15-card sideboard"
+      ],
+      [
+        "Ultimate Guard Boulder 100+",
+        "68.5 mm (2.70 in)",
+        "67.5 mm (2.66 in)",
+        "93.0 mm (3.66 in)",
+        "Tight (Standard inners only)",
+        "Compact 100-card Commander, zero token space"
+      ],
+      [
+        "Gamegenic Bastion 50+ XL",
+        "70.0 mm (2.76 in)",
+        "45.0 mm (1.77 in)",
+        "95.0 mm (3.74 in)",
+        "No (Max ~50–60 cards)",
+        "40-card Limited or single-sleeved 60-card"
+      ],
+      [
+        "Gamegenic Bastion 100+ XL",
+        "70.0 mm (2.76 in)",
+        "76.0 mm (2.99 in)",
+        "95.0 mm (3.74 in)",
+        "Yes (Thick inners + tokens)",
+        "100-card EDH in sealable or hard inner sleeves"
+      ],
+      [
+        "Ultimate Guard Sidewinder 80+",
+        "69.0 mm (2.72 in)",
+        "64.0 mm (2.52 in)",
+        "95.0 mm (3.74 in)",
+        "No (Max ~80 cards)",
+        "Double-sleeved 75-card deck + sleeved tokens"
+      ],
+      [
+        "Ultimate Guard Sidewinder 100+",
+        "69.0 mm (2.72 in)",
+        "78.0 mm (3.07 in)",
+        "95.0 mm (3.74 in)",
+        "Yes (Generous room)",
+        "Side-access 100-card EDH + thick inners or tokens"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Width (X-axis): Controls lateral sleeve clearance; 68.5 to 70 mm fits 66 mm standard outer sleeves with 2.5 to 4 mm of wiggle room.",
+        "Depth (Y-axis): Determines card count capacity; every extra millimeter holds roughly 1.3 to 1.5 double-sleeved cards.",
+        "Height (Z-axis): Sets vertical headroom above 91 mm sleeves; 93 mm is snug for tall dividers, while 95 mm clears most plastic tabs."
+      ],
+      "heading": "How to Read a Deck Box mm Internal Spec Chart",
+      "id": "mm-internal-spec-chart-breakdown",
+      "paragraphs": [
+        "Retail listings frequently highlight external footprints while burying cavity measurements, which leads collectors to buy boxes that crush sleeve corners. Reading a proper deck box internal dimensions chart separates outer shell armor from the usable space touching your cards. Thin-walled polycarbonate boxes like the Boulder sacrifice very little volume to shell thickness, whereas microfiber-lined Xenoskin boxes subtract several millimeters for rigid boards and plush interiors.",
+        "Standard Magic: The Gathering, Pokémon, One Piece, and Lorcana cards measure 63 × 88 mm (2.5 × 3.5 inches). Once wrapped in standard 66 × 91 mm outer sleeves, your minimum viable internal cavity jumps to 68 × 92 mm before factoring in stack depth. Using a dedicated mm internal spec chart prevents accidental compression along the welded seams where sleeves split most often."
+      ]
+    },
+    {
+      "bullets": [
+        "100 single-sleeved cards (0.55 mm each): 55 mm compressed depth; uses one 100-pack or two 60-packs of outer sleeves.",
+        "100 standard double-sleeved cards (0.65 mm each): 65 mm compressed depth; requires one 100-pack of 0.05 mm inner sleeves plus one 100-pack of outer sleeves.",
+        "100 thick double-sleeved cards (0.75 mm each): 75 mm compressed depth; typical when pairing Dragon Shield Sealable or KMC Perfect Hard inners with matte outers."
+      ],
+      "callout": {
+        "body": "Freshly double-sleeved 100-card stacks trap micro-pockets of air that inflate deck thickness to 72–76 mm right off the table. Compress the deck under two heavy hardcover books overnight before sliding it into a 67.5 mm Boulder 100+ cavity, or you will crease corner sleeves against the snap lip.",
+        "title": "Pro Tip: Purge Trapped Air Before Testing Box Depth"
+      },
+      "heading": "Sleeve Pack Math and Stack Thickness Reality",
+      "id": "sleeve-pack-math-and-stack-thickness",
+      "paragraphs": [
+        "Accurate capacity planning starts with 12-point card stock math. A bare modern trading card measures approximately 0.305 mm thick, so 100 unsleeved cards sit at just 30.5 mm. Adding standard 0.12 mm polypropylene outer sleeves adds 0.24 mm per card, doubling stack thickness to 54.5 mm. Slipping cards into 0.05 mm standard inner sleeves adds another 0.10 mm per card, pushing a compressed 100-card Commander stack to 64.5–66 mm.",
+        "That math changes sharply when collectors upgrade inner protection for high-value foils or archival stability. Thick 0.10 mm rigid inner sleeves and sealable fold-over sleeves double the inner barrier to 0.20 mm per card, lifting total per-card gauge to 0.74–0.76 mm. Across 100 cards, that 0.10 mm difference multiplies into an extra 10 mm of stack depth—instantly disqualifying compact 67.5 mm boxes."
+      ]
+    },
+    {
+      "bullets": [
+        "Boulder 100+ (68.5 × 67.5 × 93 mm): Optimal for space-efficient storage of standard double-sleeved decks with zero sideboard or token overflow.",
+        "Gamegenic Bastion 100+ XL (70 × 76 × 95 mm): Built specifically for thick inner sleeves, subtle foil warp, and 8 to 10 sleeved tokens.",
+        "Dividers and top clearance: Bastion's 95 mm height protects standard 93–94 mm deck dividers better than Boulder's tighter 93 mm ceiling."
+      ],
+      "heading": "Boulder 100+ vs. Gamegenic Bastion 100+ XL Tolerances",
+      "id": "boulder-vs-bastion-100-xl-tolerances",
+      "paragraphs": [
+        "In rigid polycarbonate construction, Ultimate Guard's Boulder 100+ and the Gamegenic Bastion 100+ XL represent two distinct philosophies. The Boulder 100+ minimizes outer bulk at 76 × 75 × 98.5 mm, yielding a tight 68.5 × 67.5 × 93 mm interior. That 67.5 mm depth leaves under 2 mm of breathing room for standard double-sleeved Commander decks, meaning unpurged air or a single extra token makes the friction-fit halves resist closing.",
+        "Gamegenic designed the Bastion 100+ XL to eliminate that compression bottleneck in deck boxes storage archival setups. Expanding the internal cavity to 70 × 76 × 95 mm yields 8.5 mm of extra depth and 1.5 mm of extra width. You can drop in a 100-card deck double-sleeved in KMC Perfect Hard inners, add a rigid Commander top-loader-free divider plus sleeved tokens, and still pull the deck out cleanly with two fingers."
+      ]
+    },
+    {
+      "bullets": [
+        "Sidewinder 100+ internal vs. external footprint: 69 × 78 × 95 mm inside; 104 × 88 × 78 mm outside.",
+        "Bastion 100+ XL external footprint: 83 × 92 × 103 mm—roughly 7 mm wider than a Boulder 100+ (76 × 75 × 98.5 mm).",
+        "Archival tray fit check: Boulder 100+ fits side-by-side in standard 77 mm modular bays, whereas Bastion 100+ XL and Sidewinder 100+ require XL or wide-row carriers."
+      ],
+      "callout": {
+        "body": "Never assume XL deck boxes drop into standard multi-deck storage inserts. While five Boulder 100+ boxes pack tightly into an Ultimate Guard Arkhive 400+ or 800+ row, the 83 mm width of a Gamegenic Bastion 100+ XL and the 88 mm depth of an Ultimate Guard Sidewinder 100+ require wider-channel cases like the Gamegenic Dungeon 1100+ or dedicated XL trays.",
+        "title": "Box-Insert Fit Reality: Check Outer Widths Before Buying Cases"
+      },
+      "heading": "Ultimate Guard Sidewinder 100+ and Archival Case Inserts",
+      "id": "sidewinder-100-and-archival-case-inserts",
+      "paragraphs": [
+        "When you need maximum stack depth with fast tabletop access, the Ultimate Guard Sidewinder 100+ leads this comparison at 69 × 78 × 95 mm internally. Its 78 mm depth swallows 100 cards in the thickest matte-plus-sealable sleeve combinations while leaving space for a plastic divider and token pack. Because the side-opening magnetic flap exposes the entire 95 mm profile, your fingers never scrape against top sleeve seams while lifting the deck.",
+        "For long-term collection organization, consult both internal and external specs in a deck box internal dimensions chart guide before standardizing on one shell. Sidewinder 100+ boxes orient sideways inside larger storage bins, and Bastion 100+ XL shells run noticeably wider and deeper than classic Boulders. Matching your exact sleeve stack thickness to the smallest comfortable internal cavity keeps cards flat, free of curl-inducing gaps, and cleanly indexed inside archival carrier trays."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, provided you use standard 0.05 mm inner sleeves like KMC Perfect Fit and press all trapped air out before boxing. A compressed 100-card deck in Dragon Shield Matte outers and standard inners measures roughly 65 to 66 mm, leaving only 1.5 to 2.5 mm of margin inside the Boulder's 67.5 mm depth. Thicker sealable or hard inner sleeves push the stack past 72 mm and risk lip damage.",
+      "question": "Will 100 double-sleeved cards fit inside an Ultimate Guard Boulder 100+?"
+    },
+    {
+      "answer": "The Gamegenic Bastion 100+ XL expands every internal axis to 70 mm wide, 76 mm deep, and 95 mm tall. Compared to the Boulder 100+ cavity at 68.5 × 67.5 × 93 mm, those extra 8.5 mm of depth absorb thick sealable inner sleeves, minor foil curl, and up to ten sleeved tokens without forcing the shell. Its 70 mm width also prevents edge pinching on slightly wider matte sleeves.",
+      "question": "Why does the Gamegenic Bastion 100+ XL hold thicker sleeves than a Boulder 100+?"
+    },
+    {
+      "answer": "The Ultimate Guard Sidewinder 100+ provides 78 mm of stack depth and 95 mm of height, but its 69 mm internal width leaves zero side margin for character guard oversleeves. Because most outer oversleeves measure 69 × 94 mm, sliding them between the 69 mm microfiber-lined walls often causes subtle edge waviness. For standard 66 × 91 mm double-sleeved decks, however, that 69 mm width holds stacks straight without lateral rattle.",
+      "question": "How does the Ultimate Guard Sidewinder 100+ handle character guard oversleeves?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-mtg-commander-deck-boxes",
+    "best-multi-deck-cube-storage-cases",
+    "best-bulk-trading-card-storage-boxes",
+    "best-deck-boxes-with-dice-and-token-tray",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Bastion 100+ XL",
+    "Ultimate Guard Sidewinder 100+"
+  ]
+}

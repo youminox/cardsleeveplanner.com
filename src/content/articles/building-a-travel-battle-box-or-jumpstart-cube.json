@@ -1,0 +1,174 @@
+{
+  "id": 172,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "building-a-travel-battle-box-or-jumpstart-cube",
+  "primaryKeyword": "how to store mtg jumpstart packs",
+  "secondaryKeywords": [
+    "how to store mtg jumpstart packs chart",
+    "how to store mtg jumpstart packs guide",
+    "jumpstart storage plan",
+    "deck boxes storage archival"
+  ],
+  "title": "How to Sleeve & Store an MTG Jumpstart Cube or Battle Box",
+  "metaDescription": "Using 20-card reusable snap shells, uniform matte sleeves, and 800–1,100 count vaults for instant grab-and-play drafts.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "wordCount": 1308,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Jumpstart Storage Plan",
+  "directAnswer": "To store MTG Jumpstart packs cleanly, sleeve every 20-card half-deck in uniform 66 × 91 mm (100–120 micron) matte sleeves—measuring 12–13 mm thick bare or 15–17 mm inside mini pack shells—and house full cubes in a Gamegenic Dungeon 1100+ (~790 mm total lane length). For compact travel pods or 200-card Battle Boxes, use rigid Ultimate Guard Boulder 100+ boxes.",
+  "keyTakeaways": [
+    "Use one 66 × 91 mm (100–120 micron) matte sleeve batch across every pack so shuffled 40-card decks stay visually uniform.",
+    "Budget 12–13 mm of lane depth per bare single-sleeved 20-card pack, or 15–17 mm when stored inside mini cube shells.",
+    "The Gamegenic Dungeon 1100+ offers ~790 mm across two ~395 mm lanes, fitting 46 bare packs (~580 mm) or slim 22S shells (~715 mm).",
+    "One Ultimate Guard Boulder 100+ fits 5 bare single-sleeved Jumpstart packs (100 cards), while three boxes hold a 200-card Battle Box plus lands."
+  ],
+  "comparisonTable": {
+    "caption": "Jumpstart Storage Plan & Battle Box Capacity Chart (66 × 91 mm Single-Sleeved Standard)",
+    "headers": [
+      "Configuration",
+      "Cards & Packs",
+      "Stack Depth",
+      "Recommended Box",
+      "Fit Notes"
+    ],
+    "rows": [
+      [
+        "5-Pack Travel Pod",
+        "100 cards (5 packs)",
+        "60–65 mm bare",
+        "1× Ultimate Guard Boulder 100+",
+        "Clean fit; 6 packs (120 cards) fit tightly without theme cards"
+      ],
+      [
+        "12-Pack Compact Pod",
+        "240 cards (12 packs)",
+        "145–158 mm bare",
+        "2–3× Ultimate Guard Boulder 100+",
+        "Mini pack shells (180–204 mm) require a full-lane box"
+      ],
+      [
+        "24-Pack Booster Pod",
+        "480 cards (24 packs)",
+        "290–315 mm bare",
+        "Gamegenic Dungeon 1100+ (1 row)",
+        "Fits one ~395 mm lane bare; splits across two lanes if shelled"
+      ],
+      [
+        "46-Pack Full Cube",
+        "920–966 cards (46 packs)",
+        "555–600 mm bare",
+        "Gamegenic Dungeon 1100+ (2 rows)",
+        "Leaves ~190 mm for dice; slim 22S shells (~715 mm) barely clear"
+      ],
+      [
+        "200-Card Battle Box",
+        "200 deck + 40 lands",
+        "120–130 mm + 25 mm",
+        "3× Ultimate Guard Boulder 100+",
+        "Two boxes split the deck; third holds 40–60 lands and tokens"
+      ],
+      [
+        "Double-Sleeved 24-Pack",
+        "480 cards (64×89 + 66×91)",
+        "345–375 mm bare",
+        "Gamegenic Dungeon 1100+ (2 rows)",
+        "Double-sleeving (~0.75 mm/card) cuts lane pack capacity by ~20%"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Single-sleeved 20-card pack: ~12 mm bare, or ~12.8–13.2 mm with a 0.5 mm polypropylene divider.",
+        "Double-sleeved 20-card pack (64 × 89 mm inner + 66 × 91 mm outer): ~14.5–15.5 mm bare, increasing box volume by ~20–25%.",
+        "Full 46-theme set cube: 920 playable cards plus 46 theme cards, totaling 555–600 mm of bare linear storage depth."
+      ],
+      "heading": "Jumpstart Pack Math and Uniform Sleeve Sizing",
+      "id": "jumpstart-pack-math-and-sleeve-gauge",
+      "paragraphs": [
+        "Planning how to store MTG Jumpstart packs starts with stack thickness math. An unsleeved Magic card measures 63 × 88 mm at roughly 0.305 mm (12 pt). Inside a standard 66 × 91 mm matte outer sleeve rated at 100–120 microns per side, each card expands to 0.58–0.62 mm when lightly compressed.",
+        "Each Jumpstart half-deck holds 20 playable cards plus one optional front-facing theme card, creating a 12–13 mm stack. Buying sleeves from a single manufacturing batch keeps subtle tone or cut variances from telegraphing which half-deck a card belongs to once two packs are shuffled together."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Never sleeve different Jumpstart themes in different colors, which ruins hidden information during gameplay. Instead, place a 4 mm color-coded dot sticker on an inner perfect-fit sleeve corner, or save a reference photo of each 20-card list for 90-second post-game sorting.",
+        "title": "Pro Tip: Fast Teardown Without Mismatched Sleeves"
+      },
+      "heading": "Mini Pack Shells vs. Thin Dividers in Storage Lanes",
+      "id": "mini-pack-shells-vs-dividers",
+      "paragraphs": [
+        "Building a reliable Jumpstart storage plan means choosing between rigid mini pack shells (like Burger Tokens 22S or Cubeamajigs) and flat 0.5 mm plastic dividers. Mini shells let players draft visually like sealed boosters, yet plastic walls add 2.5–4.5 mm per pack—pushing a 20-card stack from 12.5 mm to 15–17 mm.",
+        "Shell width also dictates which boxes work. Most mini cube shells measure 69–72 mm wide by 94–97 mm tall, exceeding the 68.5 × 67.5 mm internal footprint of compact deck boxes. For ultra-portable kits, skip shells and separate bare-sleeved packs with thin tabbed dividers."
+      ]
+    },
+    {
+      "bullets": [
+        "80 mm lane width clears sleeved cards horizontally with finger space and fits upright 76 mm-wide Ultimate Guard Boulder 100+ boxes.",
+        "104 mm vertical lane height accommodates 91 mm sleeves plus 96–98 mm top-tabbed dividers without bending tabs."
+      ],
+      "heading": "Full-Cube Capacity in the Gamegenic Dungeon 1100+",
+      "id": "full-cube-layout-gamegenic-dungeon",
+      "paragraphs": [
+        "For a 24-pack or 46-pack home cube, the Gamegenic Dungeon 1100+ (414 × 199 × 119 mm exterior) delivers one of the cleanest deck boxes and archival storage layouts on the market. Its magnetic lid opens onto two parallel ~395 × 80 × 104 mm lanes, offering ~790 mm of combined linear capacity.",
+        "Across both lanes, 46 bare single-sleeved Jumpstart packs with thin dividers use 575–600 mm, leaving ~200 mm for dice, dry-erase tokens, and spare sleeves. Slim ~15.5 mm 22S shells push 46 packs to ~713 mm and still fit, whereas bulky 18 mm snap cases (~828 mm) overflow."
+      ]
+    },
+    {
+      "bullets": [
+        "Sleeve Battle Box land stations in a contrasting outer color so lands never accidentally mix into the shared library.",
+        "Two Boulder 100+ boxes fit side-by-side in a sling bag or inside one Gamegenic Dungeon 1100+ lane."
+      ],
+      "heading": "Travel Pods and Battle Boxes in the Ultimate Guard Boulder 100+",
+      "id": "travel-pods-and-battle-boxes-boulder-100",
+      "paragraphs": [
+        "When traveling light, hauling a 1,100-card case is overkill. The polycarbonate Ultimate Guard Boulder 100+ measures ~76 × 75 × 98.5 mm outside with a 68.5 × 67.5 × 93 mm interior cavity, making it ideal for modular Jumpstart travel pods and 200-card Battle Boxes.",
+        "One Boulder 100+ holds five bare single-sleeved Jumpstart packs (100 cards) with 3–5 mm of thumb clearance, or six tight packs (120 cards) without theme cards. For a 200-card Battle Box, split the shared deck across two Boulder 100+ boxes and put 40–60 land-station cards in a third."
+      ]
+    },
+    {
+      "heading": "Archival Protection, Foils, and Box-Insert Clearances",
+      "id": "archival-clearance-and-moisture-control",
+      "paragraphs": [
+        "Long-term archival safety comes down to plastics and moisture control. Verify that every sleeve, divider, and mini shell is acid- and PVC-free polypropylene rather than soft vinyl, which leaches plasticizers onto card ink. Slip a small silica desiccant packet into larger multi-row cases to reduce foil curling.",
+        "Always check vertical lid clearance before snapping a rigid box closed. The Ultimate Guard Boulder 100+ tops out near 93 mm internally—fitting standard 91 mm sleeves cleanly, while crushing tall 98 mm dividers. Trim Boulder dividers to 92 mm, or save taller tabs for 104 mm Dungeon lanes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "An Ultimate Guard Boulder 100+ comfortably holds five single-sleeved 20-card Jumpstart packs (100 cards total, roughly 60–63 mm thick) separated by thin 0.5 mm dividers or flipped theme cards. You can squeeze six bare packs (120 cards, ~72 mm) inside by omitting theme cards, though rigid mini cube shells (69–72 mm wide) exceed the Boulder's 68.5 mm interior width.",
+      "question": "How many single-sleeved MTG Jumpstart packs fit in an Ultimate Guard Boulder 100+?"
+    },
+    {
+      "answer": "Yes, if you use slim 22S-style shells measuring 15–15.5 mm deep. Across its two ~395 mm interior lanes (~790 mm combined capacity), 46 slim shells require roughly 690–713 mm, leaving room for a compact dice or token tray. Bulky rigid snap cases at 17.5–18.5 mm thick reach 805–850 mm and will overflow the Dungeon 1100+ rows.",
+      "question": "Can the Gamegenic Dungeon 1100+ hold a full 46-pack Jumpstart cube in mini pack shells?"
+    },
+    {
+      "answer": "Single-sleeving with 100–120 micron matte outer sleeves is usually smarter for Jumpstart cubes, which contain 35–40% basic lands and affordable reprints. Double-sleeving inflates stack depth by ~20–25% and makes 40-card mashups bulky to shuffle. Save double-sleeving (64 × 89 mm inner plus 66 × 91 mm outer) for Battle Boxes loaded with rare dual lands or foils.",
+      "question": "Should I single-sleeve or double-sleeve a Jumpstart cube or Battle Box?"
+    },
+    {
+      "answer": "Keep all packs in matching 66 × 91 mm matte sleeves so players cannot spot drawn cards by color. To speed up teardown, place tiny 4 mm color-coded dot stickers on the lower corner of inner sleeves, photograph each 20-card pack list on your phone, or print half-card checklist inserts that double as 92 mm pack dividers.",
+      "question": "How do you separate two shuffled Jumpstart packs quickly without mismatched sleeves?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+    "best-hard-shell-graded-slab-carrying-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Dungeon 1100+",
+    "Ultimate Guard Boulder 100+"
+  ]
+}

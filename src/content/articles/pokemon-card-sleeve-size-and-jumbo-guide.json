@@ -1,0 +1,167 @@
+{
+  "id": 34,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "pokemon-card-sleeve-size-and-jumbo-guide",
+  "primaryKeyword": "pokemon card sleeve size",
+  "secondaryKeywords": [
+    "pokemon card sleeve size chart",
+    "pokemon card sleeve size guide",
+    "63×88 mm + jumbo sizes",
+    "tcg card sleeves archival"
+  ],
+  "title": "Pokémon Card Sleeve Size Guide (Standard & Jumbo Promos)",
+  "metaDescription": "Exact 63×88 mm standard Pokémon dimensions plus how to measure modern SWSH/SV vs. vintage XY/SM oversized Jumbo promo cards.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1178,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm + Jumbo Sizes",
+  "directAnswer": "Standard Pokémon cards measure 63×88 mm (2.48×3.46 inches), fitting Standard TCG sleeves (66×91 mm) like Dragon Shield Matte Standard or 2-5/8×3-5/8 inch Ultra PRO Soft Penny Sleeves. Jumbo promos span two eras: post-2020 cards measure 133×187 mm (5.25×7.375 inches), while pre-2020 XY and Sun & Moon jumbos measure 146×203 mm (5.75×8 inches). Always choose PVC-free, acid-free polypropylene.",
+  "keyTakeaways": [
+    "Standard Pokémon cards are 63×88 mm (12pt cardstock); skip 59×86 mm Japanese/Yu-Gi-Oh! sleeves.",
+    "Use Dragon Shield Matte Standard (66×91 mm, 120 microns) for deck play and Ultra PRO Soft Penny Sleeves for binders and toploader prep.",
+    "Double-sleeving with 64×89 mm inner sleeves pushes a 60-card deck from 18 mm to ~40 mm tall.",
+    "Modern jumbos (2020+) are 133×187 mm; pre-2020 promos are 146×203 mm."
+  ],
+  "comparisonTable": {
+    "caption": "Pokémon Card Sleeve Size Chart (Standard, Double-Sleeve & Jumbo Eras)",
+    "headers": [
+      "Protection Tier",
+      "Card Size",
+      "Sleeve Size",
+      "Gauge",
+      "Pack Math & Storage Fit"
+    ],
+    "rows": [
+      [
+        "Standard Penny Sleeve",
+        "63×88 mm (2.48×3.46 in)",
+        "66.7×92.1 mm (Ultra PRO Soft Penny Sleeves)",
+        "38–50 µm (1.5–2 mil)",
+        "100/pack; 4 packs cover one 36-pack Booster Box"
+      ],
+      [
+        "Standard Matte Play",
+        "63×88 mm (2.48×3.46 in)",
+        "66×91 mm (Dragon Shield Matte Standard)",
+        "120 µm (4.7 mil)",
+        "100/box; 1 deck + 40 spares; ~220 fit in an ETB"
+      ],
+      [
+        "Inner Perfect-Fit",
+        "63×88 mm (2.48×3.46 in)",
+        "64×89 mm inner sleeve",
+        "40–50 µm (1.6–2 mil)",
+        "100/pack; nested inside 66×91 mm; 60-card stack ~40 mm"
+      ],
+      [
+        "35pt Toploader / Semi-Rigid",
+        "63×88 mm (sleeved first)",
+        "3×4 in toploader / 3-5/16×4-7/8 in holder",
+        "12 mil–35pt PVC",
+        "25 or 50/pack; always insert card into penny sleeve first"
+      ],
+      [
+        "Modern Jumbo (2020+ SWSH/SV)",
+        "133×187 mm (5.25×7.375 in)",
+        "137×191 mm (5.4×7.5 in) archival sleeve",
+        "50–100 µm (2–4 mil)",
+        "Fits First Partner Collector's Binder pockets snugly"
+      ],
+      [
+        "Legacy Jumbo (Pre-2020 XY/SM)",
+        "146×203 mm (5.75×8.0 in)",
+        "152×208 mm (6×8 in) archival sleeve",
+        "50–100 µm (2–4 mil)",
+        "Requires 6×8 in toploaders or 6×8 in binder pages"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card footprint: 63×88 mm (2.48×3.46 in), ~12pt thickness.",
+        "Play sleeve target: 66×91 mm (never buy 59×86 mm Small/Japanese packs).",
+        "Archival baseline: 100% acid-free, PVC-free polypropylene."
+      ],
+      "heading": "Standard Pokémon Card Dimensions and Archival Sleeve Fit",
+      "id": "standard-pokemon-card-dimensions-and-sleeve-fit",
+      "paragraphs": [
+        "Every regulation Pokémon TCG card—English and Japanese alike—uses the Standard footprint of 63×88 mm (2.48×3.46 inches, rounded to 2.5×3.5 inches) on 0.30 mm (12pt) blue-core cardstock. Buyers often confuse Standard sleeves with Japanese/Small sleeves (59×86 mm for Yu-Gi-Oh!). Forcing a 63 mm Pokémon card into a narrower sleeve stresses borders and splits seams.",
+        "Proper sleeves leave 1.5 to 2 mm of side clearance so foil corners drop cleanly. Ultra PRO Soft Penny Sleeves measure 2-5/8×3-5/8 inches (66.7×92.1 mm) for effortless pack-fresh sleeving. For deck play, Dragon Shield Matte Standard sleeves measure 66×91 mm with a textured back that keeps tall stacks stable."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When double-sleeving chase cards, slide a 64×89 mm top-loading inner sleeve downward from the top edge, then insert the card upside-down into a 66×91 mm outer sleeve. This seals all four sides against moisture and dust far better than side-loading inners.",
+        "title": "Pro Tip: Invert Top-Loading Inner Sleeves"
+      },
+      "heading": "Penny Sleeves vs. Matte Sleeves and Double-Sleeving",
+      "id": "penny-sleeves-vs-matte-sleeves-and-double-sleeving",
+      "paragraphs": [
+        "Sleeve gauge governs both shuffle durability and stack height. Ultra PRO Soft Penny Sleeves use 1.5 to 2 mil (38–50 micron) polypropylene, adding minimal bulk inside toploaders or binder sheets. Dragon Shield Matte Standard sleeves jump to 120 microns (4.7 mil)—nearly triple the wall thickness—to endure aggressive mash shuffling without corner splitting.",
+        "Adding a 64×89 mm inner sleeve doubles stack height fast. An unsleeved 60-card deck stands ~18 mm tall; single-sleeved in 120-micron mattes, it reaches ~33 mm. Double-sleeved decks compress to 38–42 mm (over 45 mm before pressing out air), requiring an 80+ or 100+ card deck box."
+      ]
+    },
+    {
+      "heading": "Booster Box Pack Math and ETB Storage Limits",
+      "id": "booster-box-pack-math-and-etb-storage-limits",
+      "paragraphs": [
+        "Estimating sleeve counts before ripping sealed product prevents mid-opening shortages. A 36-pack Scarlet & Violet Booster Box yields 360 set cards plus 36 Basic Energies (396 total). Sleeving only hits—typically 3 to 4 holos, reverse holos, and ultra-rares per pack (108–144 cards)—takes two 100-count packs of Ultra PRO Soft Penny Sleeves; sleeving every card requires four packs (400 sleeves).",
+        "One 100-count box of Dragon Shield Matte Standard covers a 60-card deck with 40 spares for split sleeves or tech swaps. Inside an Elite Trainer Box (~72 mm wide), you can fit roughly 500+ unsleeved cards, 330 penny-sleeved cards, or just 220 cards in 120-micron matte sleeves."
+      ]
+    },
+    {
+      "bullets": [
+        "Legacy Jumbos (pre-2020): 146×203 mm (5.75×8 in) — use 6×8 in sleeves.",
+        "Modern Jumbos (2020+ SWSH/SV): 133×187 mm (5.25×7.375 in) — use 5.4×7.5 in or 5.5×7.5 in sleeves.",
+        "Early WotC Box Toppers (2002–2003): ~100×140 mm (4×5.5 in) — fit 4×6 in photo sleeves."
+      ],
+      "heading": "Jumbo Pokémon Promo Sizes: Modern vs. Legacy Eras",
+      "id": "jumbo-pokemon-promo-sizes-modern-vs-legacy",
+      "paragraphs": [
+        "Oversized Pokémon promos shrank in 2020, tripping up collectors buying single-size packs. Pre-2020 jumbo cards from Black & White, XY, and Sun & Moon boxes measure 146×203 mm (5.75×8 inches). Starting with Sword & Shield First Partner packs in 2020 and continuing into Scarlet & Violet, modern jumbos measure 133×187 mm (5.25×7.375 inches).",
+        "Because modern promos are 13 mm narrower and 16 mm shorter, 6×8 inch sleeves leave excessive slack. Pair 2020-and-newer jumbos with 5.4×7.5 inch (137×191 mm) or 5.5×7.5 inch archival sleeves, which fit official First Partner Collector's Binder pockets cleanly. Reserve 6×8 inch sleeves and toploaders for pre-2020 jumbos."
+      ]
+    },
+    {
+      "heading": "Archival Storage: Binders, Toploaders, and Grading Prep",
+      "id": "archival-storage-binders-toploaders-and-grading-prep",
+      "paragraphs": [
+        "Long-term preservation means keeping PVC and hard plastics away from holofoil ink. Replace 3-ring binders—which can dent inner card columns—with zippered side-loading binders built for 66×91 mm sleeves. Heavy 120-micron Dragon Shield Matte Standard sleeves can bow thin 9-pocket sheets, whereas penny sleeves sit flat.",
+        "Never insert a raw card directly into a 3×4 inch rigid 35pt toploader or semi-rigid holder, as rigid PVC scratches foil on contact. Always wrap the card in an Ultra PRO Soft Penny Sleeve first. For PSA or CGC grading, pair that penny sleeve with a 3-5/16×4-7/8 inch semi-rigid holder."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Pokémon cards measure 63×88 mm (Standard size), whereas Yu-Gi-Oh! and Cardfight!! Vanguard use Japanese/Small cards measuring 59×86 mm. Small-size sleeves typically measure 62×89 mm externally, leaving less than 59–60 mm of usable interior width. Forcing a 63 mm Pokémon card inside bends the side edges, damages foil layers, and splits sleeve seams. Always confirm packaging reads Standard Size (66×91 mm) before buying.",
+      "question": "Do standard Pokémon cards fit in Yu-Gi-Oh! or Japanese-size sleeves?"
+    },
+    {
+      "answer": "Double-sleeving is essential for competitive decks and high-value cards stored in open environments, but unnecessary for zippered side-loading binders. A 64×89 mm inner sleeve paired with a 66×91 mm Dragon Shield Matte Standard outer sleeve adds substantial thickness—pushing a 60-card deck to ~40 mm—which can stretch binder pocket welds over time. For zippered binders, a single Ultra PRO Soft Penny Sleeve or standard play sleeve provides ample protection.",
+      "question": "Should I double-sleeve Pokémon cards for binder storage or only deck play?"
+    },
+    {
+      "answer": "Check the card's release year first. Modern jumbo promos from Sword & Shield and Scarlet & Violet (2020 onward) measure 133×187 mm (5.25×7.375 inches) and fit 5.4×7.5 inch or 5.5×7.5 inch archival sleeves cleanly. Older XY, Sun & Moon, and Black & White jumbo promos measure 146×203 mm (5.75×8 inches) and require 6×8 inch sleeves alongside 6×8 inch rigid toploaders.",
+      "question": "What sleeve and toploader size fits modern vs. older jumbo Pokémon cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Matte Standard",
+    "Ultra PRO Soft Penny Sleeves"
+  ]
+}

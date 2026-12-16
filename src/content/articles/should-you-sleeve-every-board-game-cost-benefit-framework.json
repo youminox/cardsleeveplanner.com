@@ -1,0 +1,170 @@
+{
+  "id": 40,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "should-you-sleeve-every-board-game-cost-benefit-framework",
+  "primaryKeyword": "should i sleeve my board games",
+  "secondaryKeywords": [
+    "should i sleeve my board games chart",
+    "should i sleeve my board games guide",
+    "sleeving roi matrix",
+    "board game sleeves archival"
+  ],
+  "title": "Should You Sleeve Board Games? Cost-Benefit Framework",
+  "metaDescription": "Decision matrix based on shuffle frequency, hidden-role marking risk, out-of-print replacement cost, and 60μm vs. 100μm budgets.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1211,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Sleeving ROI Matrix",
+  "directAnswer": "Sleeve a board game only when total sleeve cost stays under 25% of replacement value, the title is out of print, or shuffle wear would mark hidden cards. Choose 60-micron (2.4-mil) polypropylene for 300+ card boxes and 80-micron non-glare sleeves for heavy-shuffle 63.5×88 mm or 59×92 mm decks; leave inexpensive party games unsleeved.",
+  "keyTakeaways": [
+    "Keep total sleeve spend below 25% of a game's replacement value unless it is out of print or bluff-critical.",
+    "60-micron sleeves add just 0.12 mm per card (+12 mm per 100 cards), fitting far more trays than 100-micron plastic.",
+    "Buy Sleeve Kings 60-Micron 110ct packs to cover 110-card decks without paying for an extra leftover pack.",
+    "Reserve 80-micron Arcane Tinmen Non-Glare sleeves for dark-bordered, heavy-shuffle decks played under bright lighting."
+  ],
+  "comparisonTable": {
+    "caption": "Sleeving ROI Matrix: Board Game Sleeves Chart by Card Count, Wear Risk, and Gauge",
+    "headers": [
+      "Game Category",
+      "Card Count",
+      "Wear Risk",
+      "Recommended Sleeve",
+      "Pack Math & Cost",
+      "Stack Growth / 100 Cards"
+    ],
+    "rows": [
+      [
+        "Mass-Market Party ($15–$25)",
+        "100–400 cards",
+        "Low (rarely shuffled)",
+        "Leave Unsleeved",
+        "$0 (replace box if worn)",
+        "+0 mm (+0 in)"
+      ],
+      [
+        "Hidden-Role / Bluffing ($20–$40)",
+        "15–60 cards",
+        "Critical (nick marks role)",
+        "80-Micron Arcane Tinmen Non-Glare",
+        "1–2 boxes (50ct); ~$3.50–$7",
+        "+16 mm (+0.63 in)"
+      ],
+      [
+        "Deckbuilder (300–550 cards)",
+        "300–550 cards",
+        "High (constant mash shuffle)",
+        "Sleeve Kings 60-Micron 110ct",
+        "3–5 packs (110ct); ~$9–$15",
+        "+12 mm (+0.47 in)"
+      ],
+      [
+        "Euro Engine ($50–$90)",
+        "150–300 cards",
+        "Moderate (hand & market)",
+        "60-Micron Selective Sleeving",
+        "2–3 packs (110ct); ~$6–$9",
+        "+12 mm (+0.47 in)"
+      ],
+      [
+        "Out-of-Print / Collector ($100+)",
+        "100–400+ cards",
+        "Irreplaceable cardstock",
+        "80–100 Micron Archival Matte",
+        "3–8 packs; ~$14–$32",
+        "+16 to +20 mm (+0.63–0.79 in)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Always sleeve: Out-of-print editions, Kickstarter exclusives, and hidden-role decks under 80 cards.",
+        "Selectively sleeve: Deckbuilders and engines where 100 core cards absorb 90% of the shuffling.",
+        "Leave bare: Sub-$25 evergreen party games and one-shot legacy campaigns."
+      ],
+      "heading": "The Sleeving ROI Matrix: Cost vs. Replacement Value",
+      "id": "the-sleeving-roi-matrix-cost-vs-replacement",
+      "paragraphs": [
+        "Asking \"should I sleeve my board games?\" starts with simple math, not collector paranoia. Evergreen retail games average $25 to $45, while sleeves run $0.025 to $0.08 per card. Spending $28 on heavy sleeves for a $35 game wastes 80% of replacement value. Under a practical Sleeving ROI Matrix, protection only pays off when sleeve cost stays under 25% of MSRP or the title sits out of print.",
+        "Mechanical vulnerability overrides MSRP on small bluffing games. A $15 hidden-role box like Coup breaks completely if one fingernail nick marks the Assassin; spending $3.50 to sleeve 20 cards preserves fair play for years. Conversely, 400-card trivia or party boxes rarely face enough shuffling to justify $15 in plastic."
+      ]
+    },
+    {
+      "heading": "Shuffle Frequency and Cardstock Wear Mechanics",
+      "id": "shuffle-frequency-and-cardstock-wear-mechanics",
+      "paragraphs": [
+        "Shuffle velocity drives physical wear faster than total play count. In a Euro game where one 120-card deck shuffles once per session, 310 gsm linen-finish black-core cardstock survives dozens of plays cleanly. In deckbuilders like Dominion or Clank!, a 10-card hand shuffles six to ten times per match, fraying raw corners with skin oil and grit within fifteen plays.",
+        "Full-bleed dark borders accelerate visible damage. Black, navy, or crimson card edges chip along the cut line far quicker than white borders, exposing pale paper core underneath and creating obvious tells atop draw piles."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Even a 20-micron step between 60-micron and 80-micron sleeves creates a tactile lip you can feel while drawing. Buy one spare pack from the same run for expansions, and press fresh stacks under a heavy book overnight to push out trapped air.",
+        "title": "Pro Tip: Never Mix Micron Gauges Inside One Shuffled Deck"
+      },
+      "heading": "Micron Thickness, Stack Height, and Real Pack Math",
+      "id": "micron-thickness-stack-height-and-pack-math",
+      "paragraphs": [
+        "Sleeve gauge is measured in microns (0.001 mm) or mils (0.001 in). Flimsy 40-micron (1.6-mil) penny sleeves split during mash shuffles and slide off tall stacks. Sixty-micron (2.4-mil) sleeves hit the board-game sweet spot: each sleeve adds 0.12 mm of film per card (+12 mm or 0.47 in per 100 cards before air compression), keeping 300-card boxes manageable.",
+        "Pack counts matter just as much as thickness. Because games routinely include 110 or 220 cards, 100-count packs leave you ten sleeves short. Sleeve Kings 60-Micron 110ct packs eliminate that extra-pack tax—three packs cover 330 cards cleanly. Under bright dining-room LEDs, 80-micron (3.15-mil) Arcane Tinmen Non-Glare sleeves (50 per tuckbox, +0.16 mm per card) kill overhead glare and add welcome shuffle grip."
+      ]
+    },
+    {
+      "bullets": [
+        "Check pocket width: 63.5×88 mm sleeves measure ~66×91 mm outside and need 68×93 mm tray wells.",
+        "Budget 55%–75% extra depth: Plan for split wells or sideways storage past 150 cards.",
+        "Reuse 50ct tuckboxes: Arcane Tinmen Non-Glare boxes double as sturdy deck holders when trays fail."
+      ],
+      "heading": "Box Insert Fit and Storage Realities",
+      "id": "box-insert-fit-and-storage-realities",
+      "paragraphs": [
+        "Measure box wells before ordering sleeves. Retail vacuum-formed plastic trays are cut to bare card footprints—such as 63.5×88 mm (2.5×3.5 in) Standard or 59×92 mm Standard European—leaving only 1 to 2 mm of side slack. Sleeves add 2.5 to 3.5 mm in width and height, bending corners inside tight trays.",
+        "Vertical stack growth is equally dramatic. One hundred raw 0.31 mm cards stand roughly 31 mm (1.22 in) tall; wrapped in 80-micron polypropylene, that compressed stack expands to 48–52 mm (1.89–2.05 in), causing lid lift or forcing insert removal."
+      ]
+    },
+    {
+      "heading": "Selective Sleeving and Archival Polypropylene Standards",
+      "id": "selective-sleeving-and-archival-materials",
+      "paragraphs": [
+        "You rarely need to sleeve every card in a box. In Terraforming Mars or Ark Nova, sleeve the 200+ shuffled project or zoo cards in 60-micron polypropylene while leaving player aids, corporation boards, and solo setup cards bare—cutting sleeve cost by 20% to 35% and often saving the stock tray.",
+        "For long-term board game sleeves archival protection, verify 100% acid-free, PVC-free polypropylene on the label. Cheap PVC vinyl sleeves leach liquid plasticizers over time, turning sticky and lifting ink off dark card backs."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Usually no, unless the title is out of print, expensive to replace, or relies on hidden-role cards where one fingernail nick compromises fairness. Cardboard played twice annually experiences minimal mechanical edge wear, so spending $12 to $25 on polypropylene sleeves yields poor ROI. Store bare decks flat inside a dry closet, wash hands before setup, and put that budget toward weekly deckbuilders.",
+      "question": "Should I sleeve my board games if I only play them once or twice a year?"
+    },
+    {
+      "answer": "Sixty-micron (2.4-mil) archival sleeves offer the strongest balance of shuffle durability and compact stack height for board games. Each 60-micron sleeve adds 0.12 mm per card—12 mm (0.47 inches) per 100 cards before initial air settling—roughly 40% less bulk than 100-micron premium sleeves. Packs like Sleeve Kings 60-Micron 110ct resist corner splitting during mash shuffles while fitting far more retail inserts.",
+      "question": "What micron thickness is best for board game sleeves without ruining box fit?"
+    },
+    {
+      "answer": "Non-glare sleeves slightly mute ultra-glossy finishes and reduce deep black contrast by a small margin, because their micro-textured surface scatters overhead light. Under bright dining-room LEDs, however, that diffused finish makes small card text noticeably easier to read from across the table. Eighty-micron Arcane Tinmen Non-Glare sleeves also provide extra tactile friction, stopping tall sleeved draw piles from toppling mid-turn.",
+      "question": "Do non-glare or matte sleeves dull artwork on board game cards?"
+    },
+    {
+      "answer": "No—avoid PVC sleeves for any game you plan to keep for years. Cheap soft vinyl sleeves contain liquid plasticizers that migrate over time, making the plastic sticky, foggy, and brittle while risking permanent ink transfer off dark-bordered card backs. Always verify that your board game sleeves are 100% cast polypropylene, acid-free, and PVC-free, which remains chemically inert during multi-decade shelf storage.",
+      "question": "Are cheap PVC penny sleeves safe for long-term board game storage?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-standard-card-game-sleeves-635x88",
+    "gamegenic-and-fantasy-flight-sleeve-color-codes-chart",
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings 60-Micron 110ct",
+    "Arcane Tinmen Non-Glare"
+  ]
+}

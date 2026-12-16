@@ -1,0 +1,169 @@
+{
+  "id": 100,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "modular-nesting-guide-boulder-arkhive-bastion-dungeon",
+  "primaryKeyword": "which deck boxes fit in gamegenic dungeon and arkhive",
+  "secondaryKeywords": [
+    "which deck boxes fit in gamegenic dungeon and arkhive chart",
+    "which deck boxes fit in gamegenic dungeon and arkhive guide",
+    "modular matrix chart",
+    "deck boxes storage archival"
+  ],
+  "title": "Modular Deck Box Nesting Guide: Arkhive, Omnihive & Dungeon",
+  "metaDescription": "Exact count of Boulder 80+/100+, Bastion 100+ XL, Sidewinder 100+, and Satin Cubes that nest cleanly inside multi-deck cases.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "wordCount": 1224,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Modular Matrix Chart",
+  "directAnswer": "Determining which deck boxes fit in Gamegenic Dungeon and Arkhive carriers depends on lane width and lid clearance. The Ultimate Guard Arkhive 800+ (302 × 76.5 × 99 mm rows) fits 8× Boulder 100+ or 6× Bastion 100+ XL boxes. The Gamegenic Dungeon 1100+ (405 × 82.5 × 106 mm rows) fits 10× Boulder 100+, 8× Bastion 100+ XL, or 8× Sidewinder 100+ boxes.",
+  "keyTakeaways": [
+    "Row width is the primary gatekeeper: Arkhive 800+ lanes measure 76.5 mm wide, whereas Dungeon 1100+ lanes expand to 82.5 mm for XL boxes.",
+    "Lid height caps upright stacks: the Arkhive 800+ closes at 99 mm, while the Dungeon 1100+ clears 106 mm for tall flip-style boxes.",
+    "Bastion 100+ XL (76 × 92 × 99 mm) nests in both: 6 per Arkhive 800+ or 8 per Dungeon 1100+.",
+    "Ultra Pro Satin Cubes (89 mm wide) exceed the lane width of Arkhive, Omnihive, and Dungeon carriers."
+  ],
+  "comparisonTable": {
+    "caption": "Modular Matrix Chart: Inner Box Fit Across Arkhive 800+, Omnihive 1000+, and Dungeon 1100+",
+    "headers": [
+      "Inner Box (Outer mm)",
+      "Arkhive 800+ (302×76.5×99)",
+      "Omnihive 1000+ (~390×100×80)",
+      "Dungeon 1100+ (405×82.5×106)",
+      "Compatibility Verdict"
+    ],
+    "rows": [
+      [
+        "Boulder 100+ (76×75×98.5)",
+        "8 boxes (2 mm spare/row)",
+        "10 boxes (laid flat)",
+        "10 boxes (30 mm spare/row)",
+        "Universal fit; slight side play in Dungeon"
+      ],
+      [
+        "Boulder 80+ (76×60×98.5)",
+        "10 boxes (2 mm spare/row)",
+        "12 boxes (laid flat)",
+        "12 boxes (45 mm spare/row)",
+        "Ideal for 60-card formats"
+      ],
+      [
+        "Bastion 100+ XL (76×92×99)",
+        "6 boxes (26 mm spare/row)",
+        "8 boxes (laid flat)",
+        "8 boxes (37 mm spare/row)",
+        "Fits all three; exact 99 mm height in Arkhive"
+      ],
+      [
+        "Sidekick / Squire 100+ XL (78×96×104)",
+        "Does not fit (too wide/tall)",
+        "8 boxes (snug flat fit)",
+        "8 boxes (21 mm spare/row)",
+        "Requires Dungeon or Omnihive"
+      ],
+      [
+        "Sidewinder 100+ (78×88×104)",
+        "Does not fit (104 mm tall)",
+        "8 boxes (laid flat)",
+        "8 boxes (53 mm spare/row)",
+        "Dungeon clears height easily"
+      ],
+      [
+        "Ultra Pro Satin Cube (89×89×89)",
+        "Does not fit (89 mm wide)",
+        "Does not fit (89 mm tall)",
+        "Does not fit (89 mm wide)",
+        "Incompatible with twin-row carriers"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Standard lanes (~76.5 mm): Built for slim Ultimate Guard Boulder shells.",
+        "XL lanes (~82.5 mm): Built for Sidekick 100+ XL and Sidewinder 100+."
+      ],
+      "heading": "Decoding the Modular Matrix Chart: Two Millimeter Bottlenecks",
+      "id": "modular-matrix-chart-millimeter-bottlenecks",
+      "paragraphs": [
+        "Twin-row bulk carriers force inner deck boxes through two rigid gates: internal lane width and vertical lid clearance. Manufacturers market capacities like 800+ or 1100+ around loose cards, not thick plastic shells. Mapping outer millimeter tolerances prevents buying boxes that warp walls or block magnetic flaps.",
+        "A 5 to 7 mm difference separates a flush modular grid from a lid that pops open in transit. Standard 76.5 mm lanes lock you into slim shells, whereas 82.5 mm XL lanes welcome wrapped flip-style boxes."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Thick 120-micron outer sleeves plus inner sleeves can bow a Boulder 100+ seam outward by 1 mm. Across four boxes in a 302 mm Arkhive lane, that bulge wedges the fourth box tight. Press air from fresh decks before packing.",
+        "title": "Pro Tip: Prevent Double-Sleeved Boulder Bulge"
+      },
+      "heading": "Ultimate Guard Arkhive 800+: Tight Tolerances and Boulder Math",
+      "id": "ultimate-guard-arkhive-800-pack-math",
+      "paragraphs": [
+        "The Ultimate Guard Arkhive 800+ (310 × 179 × 113 mm exterior) splits into two 302 × 76.5 × 99 mm lanes. Four Boulder 100+ boxes (76 × 75 × 98.5 mm) span 300 mm per lane, yielding eight Commander decks total with 2 mm to spare.",
+        "Gamegenic Bastion 100+ XL boxes (76 × 92 × 99 mm) also fit, but only three per lane (six total), leaving 26 mm per row for dice. Taller 104 mm flip boxes—like Sidewinders or Gamegenic Squires—exceed the 99 mm ceiling and block lid closure."
+      ]
+    },
+    {
+      "heading": "Gamegenic Dungeon 1100+: XL Clearance and Hybrid Layouts",
+      "id": "gamegenic-dungeon-1100-xl-clearance",
+      "paragraphs": [
+        "The Gamegenic Dungeon 1100+ (414 × 199 × 119 mm exterior) solves Arkhive bottlenecks using two 405 × 82.5 × 106 mm lanes. That extra 6 mm width and 7 mm headroom accommodates eight Bastion 100+ XL boxes (37 mm spare per lane) or eight Sidekick/Squire 100+ XL boxes without lid pinch.",
+        "Long 405 mm lanes also unlock hybrid storage. Five Boulder 100+ boxes fit per lane (ten total) with 30 mm spare for sleeve packs, though 6 mm lateral play creates slight rattle. Alternatively, one lane holds a 355 mm playmat tube while the other secures four Commander decks."
+      ]
+    },
+    {
+      "heading": "Ultimate Guard Omnihive 1000+: Horizontal Nesting Trade-Offs",
+      "id": "omnihive-1000-horizontal-nesting-geometry",
+      "paragraphs": [
+        "The Ultimate Guard Omnihive 1000+ flips upright geometry into a low 238 × 407 × 92 mm shell. Because interior depth sits near 80 mm, deck boxes lie horizontally in two ~100 mm-wide lanes. Laid flat, ten Boulder 100+ or eight Bastion 100+ XL boxes fit alongside two magnetic accessory trays.",
+        "Horizontal nesting gives instant top-down label visibility and lowers the center of gravity inside messenger bags. For deck boxes storage archival setups, however, loose unshelled cards will slide under the magnetic trays unless braced with rigid dividers."
+      ]
+    },
+    {
+      "bullets": [
+        "Boulder 100+ (~69 mm internal): Tight on thick double-sleeved foil decks.",
+        "Bastion 100+ XL (~76 mm internal): Fits 100 double-sleeved cards plus tokens."
+      ],
+      "heading": "Archival Sleeve Stack Math and Eliminating Rattle",
+      "id": "archival-sleeve-stack-math-and-spacers",
+      "paragraphs": [
+        "Determining which deck boxes fit in Gamegenic Dungeon and Arkhive carriers starts inside the shell. A single-sleeved 100-card deck measures 55–58 mm thick, whereas 50-micron inner sleeves plus 120-micron outer sleeves push stacks to 68–72 mm—maxing out a Boulder 100+ (~69 mm capacity) while fitting cleanly inside a Bastion 100+ XL (~76 mm capacity).",
+        "Always fill leftover lane voids before travel. Unbraced 26 mm gaps in an Arkhive or 37 mm gaps in a Dungeon let boxes collide, scuffing matte finishes. Cut 10 mm EVA foam blocks to lock every lane under neutral compression."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, the Gamegenic Bastion 100+ XL (76 × 92 × 99 mm) fits inside the Ultimate Guard Arkhive 800+, though capacity drops compared to Boulders. Because each Bastion is 92 mm deep, only three fit per 302 mm lane—six boxes total—leaving 26 mm per row for dice or a foam spacer. At 99 mm tall, the Bastion meets the exact interior lid clearance, so keep sleeves pressed flat.",
+      "question": "Does the Gamegenic Bastion 100+ XL fit inside the Ultimate Guard Arkhive 800+?"
+    },
+    {
+      "answer": "No. An Ultra Pro Satin Cube measures roughly 89 × 89 × 89 mm, and the Satin Tower adds an attached dice base reaching ~130 mm tall. Both exceed the 76.5 mm Arkhive 800+ lane width and the 82.5 mm Gamegenic Dungeon 1100+ lane width. Neither box will fit upright or sideways without forcing the walls, so store Satin boxes in open-cavity totes instead.",
+      "question": "Do Ultra Pro Satin Cubes or Satin Towers fit in the Dungeon 1100+ or Arkhive 800+?"
+    },
+    {
+      "answer": "Using slim Boulder 100+ boxes, the Ultimate Guard Arkhive 800+ holds eight double-sleeved Commander decks (four per row), while the Gamegenic Dungeon 1100+ holds ten (five per row). If your double-sleeved stacks use thick 120-micron outer sleeves that require Bastion 100+ XL or Sidewinder 100+ boxes, the Arkhive drops to six Bastions (and zero Sidewinders), while the Dungeon holds eight of either.",
+      "question": "How many double-sleeved Commander decks fit in a Dungeon 1100+ vs. an Arkhive 800+?"
+    },
+    {
+      "answer": "For maximum cross-compatibility, the Ultimate Guard Boulder 100+ (76 × 75 × 98.5 mm) and Gamegenic Bastion 100+ XL (76 × 92 × 99 mm) are the most reliable options. Both clear the Arkhive's tight 76.5 mm lane width and 99 mm lid ceiling while still sliding cleanly into the Dungeon 1100+. Choose Boulders for maximum deck density (8 or 10) and Bastions for extra double-sleeved token room.",
+      "question": "Which inner deck box works best across both the Arkhive 800+ and Dungeon 1100+?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "standard-deck-box-internal-dimensions-chart-mm",
+    "best-commander-deck-boxes-with-display-window",
+    "can-triple-sleeved-commander-decks-fit-in-standard-boxes",
+    "best-hard-shell-graded-slab-carrying-cases",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Dungeon 1100+",
+    "Ultimate Guard Arkhive 800+"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": 73,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "one-piece-tcg-card-sleeve-thickness-guide",
+  "primaryKeyword": "one piece tcg card sleeve size",
+  "secondaryKeywords": [
+    "one piece tcg card sleeve size chart",
+    "one piece tcg card sleeve size guide",
+    "63×88 mm · thick stock",
+    "tcg card sleeves archival"
+  ],
+  "title": "One Piece Card Game Sleeve Size & Thick Cardstock Fit",
+  "metaDescription": "Why One Piece TCG cards feel tighter inside standard inner sleeves than MTG cards—and how to double-sleeve DON!! and Leader cards safely.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "wordCount": 1204,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm · Thick Stock",
+  "directAnswer": "The One Piece Card Game uses standard 63×88 mm (2.5×3.5 in) cards, fitting 66×91 mm outer sleeves like Dragon Shield Matte Standard and 64×89 mm inner sleeves like KMC Perfect Size Inner. Because Bandai prints on thick ~0.36 mm (14 pt) stock, a double-sleeved 61-card deck requires an 80+ card deck box rather than a 60-card box.",
+  "keyTakeaways": [
+    "Standard Size, Thick Stock: Cards measure 63×88 mm on ~0.36 mm Bandai stock—15% thicker than MTG or Pokémon.",
+    "Optimal Double-Sleeve Fit: Pair 64×89 mm KMC Perfect Size Inner with 66×91 mm Dragon Shield Matte Standard outers.",
+    "Split Deck Colors: Tournament rules mandate distinct sleeve backs for Main Deck, DON!!, and Leader cards.",
+    "Upsized Box Fit: Double-sleeved 61-card decks compress to 44–48 mm, requiring an 80+ or 100+ capacity box."
+  ],
+  "comparisonTable": {
+    "caption": "One Piece TCG Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Configuration",
+      "Dimensions (mm / μm)",
+      "Cards",
+      "Stack Depth",
+      "100ct Packs Needed"
+    ],
+    "rows": [
+      [
+        "Raw Unsleeved Card",
+        "63×88 mm (0.36–0.39 mm)",
+        "50 Main / 61 Deck",
+        "18–22 mm",
+        "None"
+      ],
+      [
+        "Dragon Shield Matte Standard",
+        "66×91 mm (120 μm outer)",
+        "50 Main Deck",
+        "31–33 mm",
+        "1 Box (50 spares)"
+      ],
+      [
+        "KMC Perfect Size Inner",
+        "64×89 mm (50 μm inner)",
+        "61 Full Deck",
+        "27–29 mm",
+        "1 Pack (39 spares)"
+      ],
+      [
+        "Double-Sleeved Deck",
+        "64×89 + 66×91 mm",
+        "60 (50 + 10)",
+        "42–45 mm",
+        "1 Inner + 2 Outer Colors"
+      ],
+      [
+        "Art + Oversleeve",
+        "67×92 + 69×94 mm",
+        "50 Main / 10 DON!!",
+        "46–50 mm",
+        "1 Art + 1 Oversleeve"
+      ],
+      [
+        "Booster Master Set (OP Series)",
+        "64×89 or 66×91 mm",
+        "155–175 Cards",
+        "Binder / 200+ Box",
+        "2 Packs (200 sleeves)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card Dimensions: 63×88 mm (2.5×3.5 in) across Starter Decks, Booster Sets, and promos.",
+        "Outer Sleeve Spec: 66×91 mm with 1.5 mm side margin and 3 mm top clearance.",
+        "Inner Sleeve Spec: 64×89 mm built to clear thicker 14 pt card edges."
+      ],
+      "heading": "One Piece TCG Card Sleeve Size & Thick Bandai Cardstock",
+      "id": "one-piece-tcg-card-sleeve-size-and-bandai-cardstock",
+      "paragraphs": [
+        "The exact one piece tcg card sleeve size follows standard trading card proportions at 63×88 mm (2.48×3.46 in), not the smaller 59×86 mm Japanese-mini format used by Yu-Gi-Oh!. Every Leader, Character, Event, Stage, and DON!! card fits standard 66×91 mm outer sleeves alongside Magic: The Gathering and Pokémon.",
+        "Bandai prints on snappy ~0.35–0.38 mm (14–15 pt) cardstock compared to ~0.305 mm (12 pt) stock in older Western TCGs. Embossed foil layers on Alternate Arts and Manga Rares approach 0.39 mm, creating noticeably stiffer, taller stacks."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When inserting a thick foil Leader into a KMC Perfect Size Inner, guide the sleeved card into a Dragon Shield Matte Standard outer alongside a spare bulk card, then withdraw the guide. Stack the sleeved 50-card deck under a heavy book for two hours to flatten air cushions.",
+        "title": "Pro Tip: Preventing Corner Bowing & Trapped Air"
+      },
+      "heading": "Double-Sleeving Fit: KMC Perfect Size Inner & Dragon Shield Matte Standard",
+      "id": "double-sleeving-fit-and-inner-sleeve-tolerances",
+      "paragraphs": [
+        "In any one piece tcg card sleeve size guide, inner-sleeve tolerance matters most. Side-loading inners and ultra-tight batch cuts often catch the stiff bottom corners of fresh Bandai foils, causing vertical edge bowing. Top-loading KMC Perfect Size Inner sleeves (64×89 mm, 50-micron polypropylene) offer consistent lateral clearance that seats cleanly onto thick Alternate Arts.",
+        "Paired with Dragon Shield Matte Standard outers (66×91 mm, 120-micron polypropylene), the dual-layer seal protects Bandai's dark-bordered backs from edge chipping. The textured matte rear eliminates shuffle cling, while stiff 120-micron walls stop inner sleeves from creeping upward."
+      ]
+    },
+    {
+      "bullets": [
+        "1 Tournament Deck (61 Cards): 1 pack KMC Perfect Size Inner (100ct) + 1 box Dragon Shield Matte Standard (Main) + 1 contrasting outer pack (DON!!).",
+        "Booster Master Set (OP Series): Base sets span 121–126 numbers (155–175 with Parallels), requiring two 100ct packs (200 sleeves)."
+      ],
+      "heading": "Deck Pack Math & Tournament Sleeve Separation Rules",
+      "id": "deck-pack-math-and-tournament-sleeve-rules",
+      "paragraphs": [
+        "Effective pack math starts with One Piece's asymmetric 61-card deck structure: 50 Main Deck cards, 10 DON!! cards, and 1 Leader. Official tournament rules require visually distinct sleeve backs between your Main Deck and DON!! deck so cards never mix between matches.",
+        "One 100-count box of Dragon Shield Matte Standard sleeves a 50-card Main Deck with 50 spares, while one 100-count KMC Perfect Size Inner pack covers all 61 cards with 39 spares. Budget a second outer color for DON!! and a rigid mini-snap for your Leader."
+      ]
+    },
+    {
+      "heading": "Deck Box Capacity & Binder Insert Fit Realities",
+      "id": "deck-box-and-binder-insert-fit-realities",
+      "paragraphs": [
+        "Standard 60-card slim deck boxes routinely fail double-sleeved One Piece builds. Single-sleeved in 120-micron Dragon Shields, 50 Main Deck cards measure 31–33 mm thick. Double-sleeved across 60 Main and DON!! cards plus a Leader snap case and dividers, stack depth reaches 45–50 mm—jamming tight 60-card cases.",
+        "Select an 80+ or 100+ capacity deck box with 55–65 mm internal depth so card lips stay flat. For binder storage, side-loading zippered portfolios with 68×92 mm pockets fit 66×91 mm sleeves cleanly; avoid three-ring binders that dent 14 pt cardstock."
+      ]
+    },
+    {
+      "bullets": [
+        "Material Check: Confirm PVC-free, acid-free polypropylene for any card stored over 6 months.",
+        "Oversleeve Protection: Wrap Bandai 67×92 mm art sleeves in 69×94 mm matte character guards."
+      ],
+      "heading": "Archival TCG Card Sleeves for Textured & UV-Coated Foils",
+      "id": "archival-polypropylene-standards-for-high-end-foils",
+      "paragraphs": [
+        "High-value Manga Rares and SP cards require tcg card sleeves archival materials certified 100% acid-free and PVC-free. Soft PVC vinyl sleeves release plasticizer oils over time, permanently hazing Bandai's glossy UV spot coatings and sticking to textured foil reliefs.",
+        "Cast polypropylene sleeves like KMC Perfect Size Inner and Dragon Shield Matte Standard stay chemically inert for decades. When using official Bandai 67×92 mm art sleeves, add 69×94 mm clear matte oversleeves to prevent corner peeling."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Every One Piece Card Game card measures 63×88 mm (2.5×3.5 inches), matching standard MTG and Pokémon outer sleeves at 66×91 mm. Never buy 59×86 mm Japanese-mini sleeves made for Yu-Gi-Oh!, which are too narrow for One Piece cards. Because Bandai prints on thicker ~0.36 mm cardstock than MTG or Pokémon, expect a single-sleeved 50-card One Piece deck to stand roughly 4–5 mm taller inside deck boxes.",
+      "question": "Do One Piece TCG cards fit in standard MTG or Pokémon sleeves?"
+    },
+    {
+      "answer": "Yes, provided you use top-loading 64×89 mm inner sleeves with consistent width tolerances, such as KMC Perfect Size Inner, paired with 66×91 mm Dragon Shield Matte Standard outers. Avoid narrow sideloading inner sleeves on rigid 14 pt Bandai foils, as tight lateral tension can bow vertical edges or snag bottom corners during insertion. Using an unsleeved bulk card as an insertion guide eliminates sleeve bunching.",
+      "question": "Can you double-sleeve One Piece cards without damaging thick foil edges?"
+    },
+    {
+      "answer": "A tournament-legal One Piece deck holds 61 cards: 50 Main Deck cards, 10 DON!! cards, and 1 Leader. Because Bandai rules require distinct sleeve backs between your Main Deck and DON!! deck, you need two separate outer sleeve colors—one 100-count Dragon Shield Matte Standard box for the Main Deck (leaving 50 spares), a second outer pack for DON!!, plus one 100-count KMC Perfect Size Inner pack.",
+      "question": "How many sleeves do you need for a complete One Piece TCG deck?"
+    },
+    {
+      "answer": "No. While a single-sleeved 50-card deck fits most 60-card boxes, double-sleeving all 60 Main and DON!! cards in KMC Perfect Size Inners and Dragon Shield Matte Standard outers pushes compressed stack thickness to 42–45 mm, or 48–50 mm with a rigid Leader case and dividers. Step up to an 80+ or 100+ capacity deck box with at least 55 mm of internal clearance.",
+      "question": "Will a double-sleeved One Piece deck fit in a standard 60-card deck box?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Matte Standard",
+    "KMC Perfect Size Inner"
+  ]
+}

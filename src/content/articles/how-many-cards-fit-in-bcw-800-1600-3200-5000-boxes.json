@@ -1,0 +1,180 @@
+{
+  "id": 46,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "how-many-cards-fit-in-bcw-800-1600-3200-5000-boxes",
+  "primaryKeyword": "how many cards fit in bcw storage boxes",
+  "secondaryKeywords": [
+    "how many cards fit in bcw storage boxes chart",
+    "how many cards fit in bcw storage boxes guide",
+    "real capacity table",
+    "deck boxes storage archival"
+  ],
+  "title": "How Many Cards Fit in BCW 800, 1600, 3200 & 5000 Boxes?",
+  "metaDescription": "Verified capacity table comparing unsleeved, penny-sleeved, 120μm matte-sleeved, and 35pt toploader counts across every BCW box size.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1201,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Real Capacity Table",
+  "directAnswer": "Knowing how many cards fit in BCW storage boxes depends on card thickness and sleeves. Standard BCW 800, 1600, 3200, and 5000 boxes hold approximately 700, 1,400, 2,800, and 4,400 modern 20-point (0.51 mm) sports cards, or 1,140, 2,280, 4,500, and 7,150 unsleeved 12-point (0.31 mm) TCG cards. Single-sleeving in matte sleeves reduces capacity by roughly 40%.",
+  "keyTakeaways": [
+    "BCW box names (800 to 5000) reflect thin ~17.5-point vintage stock; modern 20-point sports cards fit 12% fewer cards per row.",
+    "Unsleeved 12-point Magic and Pokémon cards (0.31 mm) exceed printed BCW ratings by roughly 40% due to thinner card stock.",
+    "Single-sleeving TCG cards adds ~0.24 mm per card, cutting a BCW 3200 box from 4,500 unsleeved cards down to ~2,550.",
+    "Only the BCW 1600 Shoe Box and plastic BCW 3200 Collectible Card Bin clear 3x4-inch (76.2 x 101.6 mm) toploaders upright."
+  ],
+  "comparisonTable": {
+    "caption": "Real Capacity Table: BCW Storage Box Dimensions & Card Counts by Thickness",
+    "headers": [
+      "BCW Box Model",
+      "Usable Row Track",
+      "20pt Sports (0.51 mm)",
+      "Unsleeved TCG (0.31 mm)",
+      "Single-Sleeved TCG (0.55 mm)",
+      "Double-Sleeved TCG (0.68 mm)"
+    ],
+    "rows": [
+      [
+        "BCW 800-Count Box (1-Row)",
+        "359 mm (14.13\")",
+        "~700",
+        "~1,140",
+        "~640",
+        "~520"
+      ],
+      [
+        "BCW 1600 Shoe Box (2-Row)",
+        "712 mm (28.00\")",
+        "~1,400",
+        "~2,280",
+        "~1,280",
+        "~1,020"
+      ],
+      [
+        "BCW 3200 Monster Box (4-Row)",
+        "1,424 mm (56.00\")",
+        "~2,800",
+        "~4,500",
+        "~2,550",
+        "~2,050"
+      ],
+      [
+        "BCW 3200 Collectible Card Bin",
+        "1,472 mm (58.00\")",
+        "~2,880",
+        "~4,700",
+        "~2,650",
+        "~2,130"
+      ],
+      [
+        "BCW Super Monster Box 5000",
+        "2,240 mm (88.13\")",
+        "~4,400",
+        "~7,150",
+        "~4,000",
+        "~3,250"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Why BCW Box Numbers Differ from Real Capacity",
+      "id": "why-bcw-box-numbers-differ-from-real-capacity",
+      "paragraphs": [
+        "The number printed on a BCW box is an estimate, not a hard capacity limit. BCW calculates its classic 800, 1600, 3200, and 5000 labels using legacy ~17.5-point stock around 0.44 mm thick. Modern Topps and Panini base sports cards use stiffer 20-point (0.51 mm) cardstock, which expands stack length and cuts real capacity by 12% to 14% per row.",
+        "Trading card games reverse that gap. Unsleeved Magic: The Gathering and Pokémon cards measure roughly 12-point to 13-point stock (0.31 mm), occupying 38% less linear space than 20-point sports cards. That is why this guide's real capacity table shows a 3,200-count box easily fitting 4,500 unsleeved TCG cards."
+      ]
+    },
+    {
+      "bullets": [
+        "Unsleeved TCG (0.31 mm / 12pt): 31 mm (1.22\") per 100 cards.",
+        "Modern 20-point sports (0.51 mm): 51 mm (2.01\") per 100 cards.",
+        "Penny-sleeved 20-point sports (0.59 mm): 59 mm (2.32\") per 100 cards.",
+        "Single-sleeved TCG in 100-micron matte sleeves (0.55 mm): 55 mm (2.17\") per 100 cards.",
+        "Double-sleeved TCG with inner perfect-fits (0.68 mm): 68 mm (2.68\") per 100 cards.",
+        "Thick 35-point chrome or foil stock (0.89 mm): 89 mm (3.50\") per 100 cards."
+      ],
+      "heading": "Card Thickness and Sleeve Stack Math",
+      "id": "card-thickness-and-sleeve-stack-math",
+      "paragraphs": [
+        "Exact capacity planning comes down to linear division: divide a box's usable interior track in millimeters by the thickness of a single card and sleeve. Small gauge differences compound rapidly across a 14-inch (356 mm) or 17.6-inch (448 mm) row.",
+        "Use these 100-card stack measurements when mapping out any BCW storage boxes chart:"
+      ]
+    },
+    {
+      "bullets": [
+        "BCW 800-Count Box: Holds two unsleeved Magic booster boxes or six single-sleeved Commander decks.",
+        "BCW 1600 Shoe Box: Holds four unsleeved Magic booster boxes or 12 single-sleeved Commander decks.",
+        "BCW 3200 Monster Box: Absorbs eight to nine unsleeved booster boxes or 24 single-sleeved Commander decks.",
+        "BCW Super Monster Box 5000: Stores 14 unsleeved booster boxes or 40 single-sleeved 100-card decks across five 17.6-inch rows."
+      ],
+      "callout": {
+        "body": "Subtract 15 mm (0.60\") per row for fingertip pull clearance plus 0.8 mm for each polypropylene divider. Packing rows tight damages end-card corners and bows corrugated side walls.",
+        "title": "Archival Pro Tip: Reserve 15 mm per Row"
+      },
+      "heading": "Pack and Set Math Across 800 to 5000 Boxes",
+      "id": "pack-and-set-math-across-800-to-5000-boxes",
+      "paragraphs": [
+        "Converting millimeters into booster boxes prevents mid-sort overflow. A 36-pack Magic Play Booster box contains 504 cards (156 mm unsleeved), while a 36-pack Pokémon booster box averages 396 cards including energy (123 mm unsleeved). Single-sleeved 100-card Commander decks average 55 mm thick.",
+        "If you store mixed sets or bulk alongside active Commander builds, leaving small buffers between blocks keeps cards from warping when pulled."
+      ]
+    },
+    {
+      "heading": "Corrugated Boxes vs. the BCW 3200 Collectible Card Bin",
+      "id": "corrugated-boxes-vs-bcw-3200-collectible-card-bin",
+      "paragraphs": [
+        "Choosing between corrugated cardboard and rigid plastic comes down to weight and humidity. Standard BCW boxes use 200-pound-test cardboard, which holds up well on dry shelves. However, a full BCW Super Monster Box 5000 weighs 16 to 19 pounds; lifting it from one end risks tearing side tabs.",
+        "For valuable staples or damp basements, the plastic BCW 3200 Collectible Card Bin solves cardboard's weak points. Molded from acid-free polypropylene, it adds hinged snap latches, stackable feet, and movable row partitions that keep partial rows upright without foam spacers."
+      ]
+    },
+    {
+      "bullets": [
+        "BCW 800-Count Box: Interior measures 95 x 70 mm, requiring cards and 66 x 91 mm sleeves to sit horizontally.",
+        "BCW 1600 Shoe Box: Taller 79 x 105 mm rows fit 3 x 4-inch toploaders upright (~300–350 per box).",
+        "BCW 3200 & 5000 Cardboard Boxes: Offer 73 x 95 mm rows—66 x 91 mm sleeves fit upright, while 101.6 mm toploaders block the lid.",
+        "BCW 3200 Collectible Card Bin: Clears standard sleeves, deck boxes, and 3 x 4-inch toploaders upright."
+      ],
+      "heading": "Row Width, Height, and Toploader Clearances",
+      "id": "row-width-height-and-toploader-clearances",
+      "paragraphs": [
+        "Linear length fails if outer sleeves or rigid holders hit the lid. Standard trading cards measure 2.5 x 3.5 inches (63.5 x 88.9 mm), standard matte deck sleeves expand to 66 x 91 mm, and 35-point toploaders reach 76.2 x 101.6 mm (3 x 4 inches).",
+        "Check each box's row geometry before loading sleeved or toploaded inventory:"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A standard four-row BCW 3200 box holds approximately 2,550 Magic or Pokémon cards in 100-micron single matte sleeves (0.55 mm each), or about 2,050 cards when double-sleeved with inner perfect-fit sleeves (0.68 mm each). Leaving a mandatory 15 mm finger gap per 356 mm row gives you enough linear room for roughly 24 single-sleeved 100-card Commander decks alongside thin polypropylene dividers.",
+      "question": "How many sleeved Magic or Pokémon cards fit in a BCW 3200 box?"
+    },
+    {
+      "answer": "Standard 3 x 4-inch (76.2 x 101.6 mm) toploaders do not fit upright in cardboard BCW 800, 3200, or Super Monster 5000 boxes because their 70 mm to 95 mm interior heights are too short for the lid to close. For upright toploader storage, choose the BCW 1600 Shoe Box (105 mm height), which holds around 300 to 350 standard 35-point toploaders, or the rigid BCW 3200 Collectible Card Bin.",
+      "question": "Do 3x4 toploaders fit upright in BCW 800, 1600, 3200, and 5000 boxes?"
+    },
+    {
+      "answer": "Across its five 448 mm (17.63-inch) rows, a BCW Super Monster Box 5000 provides 2,240 mm of linear storage track. That accommodates roughly 40 single-sleeved 100-card Commander decks (55 mm each) or 30 to 32 double-sleeved decks (68 mm each) while preserving finger clearance and divider space. Keep in mind that a fully loaded cardboard 5000 box approaches 18 pounds, so support the base when moving it.",
+      "question": "How many 100-card Commander decks fit in a BCW Super Monster Box 5000?"
+    },
+    {
+      "answer": "For high-value decks or humid storage rooms, the BCW 3200 Collectible Card Bin outperforms corrugated cardboard. Its acid-free polypropylene shell resists moisture, eliminates corner crushing when stacked, and uses latching lids plus movable row partitions to keep partial rows upright. Cardboard BCW boxes remain far cheaper per card for bulk commons, making a hybrid setup—cardboard for bulk, plastic bins for staples—the most practical archival strategy.",
+      "question": "Is the BCW 3200 Collectible Card Bin better than cardboard boxes for archival storage?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-deck-boxes-with-dice-and-token-tray",
+    "best-deck-boxes-for-double-sleeved-sealable-decks",
+    "fitting-double-sleeved-commander-deck-into-100-vs-100-xl-box",
+    "mtg-cube-sleeving-and-storage-blueprint-360-540-720",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "BCW 3200 Collectible Card Bin",
+    "BCW Super Monster Box 5000"
+  ]
+}

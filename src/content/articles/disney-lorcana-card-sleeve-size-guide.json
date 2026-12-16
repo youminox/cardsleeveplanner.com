@@ -1,0 +1,163 @@
+{
+  "id": 61,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "disney-lorcana-card-sleeve-size-guide",
+  "primaryKeyword": "disney lorcana card sleeve size",
+  "secondaryKeywords": [
+    "disney lorcana card sleeve size chart",
+    "disney lorcana card sleeve size guide",
+    "63×88 mm · lorcana fit",
+    "tcg card sleeves archival"
+  ],
+  "title": "Disney Lorcana Card Sleeve Size & Enchanted Foil Guide",
+  "metaDescription": "Standard 63×88 mm Lorcana deck sizing, playset binder layouts, and protecting cold-foil Enchanted hits without dulling shimmer.",
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-17",
+  "publishedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "wordCount": 1281,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm · Lorcana Fit",
+  "directAnswer": "The official Disney Lorcana card sleeve size fits standard 63 × 88 mm (2.5 × 3.5 inch) trading cards on 12-point cardstock. Pair 64 × 89 mm perfect-fit inner sleeves with 66 × 91 mm outer deck sleeves for tournament play. Store Enchanted foils double-sleeved inside 35pt rigid toploaders or an archival PVC-free polypropylene 12-pocket binder.",
+  "keyTakeaways": [
+    "Card Spec: Every Lorcana card uses a 63×88 mm · Lorcana fit footprint at ~0.31 mm (12pt) thickness.",
+    "Double-Sleeving: Combine 64 × 89 mm inner sleeves with 66 × 91 mm outer sleeves to seal edges against humidity.",
+    "Pack Math: One 100-count sleeve box covers a 60-card Constructed deck with 40 spares; a master set needs three inner packs.",
+    "Archival Foil Rule: Store cold-foil Enchanted cards in PVC-free, acid-free TCG card sleeves inside a zippered 12-pocket binder or 35pt toploader."
+  ],
+  "comparisonTable": {
+    "caption": "Disney Lorcana Card Sleeve Size Chart: Dimensions, Tolerances & Pack Math",
+    "headers": [
+      "Protection Layer",
+      "Dimensions (mm)",
+      "Inches / Gauge",
+      "Lorcana Use Case",
+      "Deck / Set Pack Math"
+    ],
+    "rows": [
+      [
+        "Raw Lorcana Card",
+        "63 × 88 mm",
+        "2.48 × 3.46 in · 12pt",
+        "Unsleeved baseline (Core & Enchanted)",
+        "60 cards/deck; 204 base + 12–18 Enchanted/set"
+      ],
+      [
+        "Inner Perfect-Fit",
+        "64 × 89 mm",
+        "2.52 × 3.50 in · 40–50 µm",
+        "Moisture seal & binder inner layer",
+        "1 pack (100 ct)/deck; 3 packs/master set"
+      ],
+      [
+        "Standard Deck Sleeve",
+        "66 × 91 mm",
+        "2.60 × 3.58 in · 100–120 µm",
+        "Shuffle shield (Ultra PRO Eclipse Gloss)",
+        "1 pack (100 ct)/deck; 9 packs/4× playset (816)"
+      ],
+      [
+        "Character Oversleeve",
+        "69 × 94 mm",
+        "2.72 × 3.70 in · 80–100 µm",
+        "Shields peeling Ravensburger art sleeves",
+        "1 pack (60–80 ct)/deck; adds ~15 mm stack"
+      ],
+      [
+        "Rigid Toploader",
+        "76 × 101 mm",
+        "3.0 × 4.0 in · 35pt cavity",
+        "Single Enchanted foils & grading prep",
+        "1 pack (25 ct) covers all set Enchanteds"
+      ],
+      [
+        "12-Pocket Zip Binder",
+        "70 × 97 mm",
+        "2.75 × 3.82 in · 480 pockets",
+        "4-across playsets (Vault X Exo-Tec 12-Pocket)",
+        "Holds 120 playsets or two 216-card sets"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Inner sleeves (64 × 89 mm): Load upside down from the top edge so the outer sleeve seals the opening against spills.",
+        "Standard sleeves (66 × 91 mm): Tournament baseline; pick opaque backs so Inkwell flips and double-sided tokens never show through.",
+        "Oversleeves (69 × 94 mm): Essential if you use licensed Disney art sleeves, whose printed edges split quickly under mash shuffling."
+      ],
+      "heading": "Disney Lorcana Card Dimensions & 63×88 mm Fit",
+      "id": "lorcana-card-dimensions-and-sleeve-fit",
+      "paragraphs": [
+        "Ravensburger prints Disney Lorcana on 12-point (~0.31 mm) cardstock cut to 63 × 88 mm (2.48 × 3.46 inches). Because this matches Magic: The Gathering and Pokémon rather than 59 × 86 mm Japanese-size games like Yu-Gi-Oh!, every specification in this Disney Lorcana card sleeve size guide uses standard TCG sizing. Buying \"Small\" or \"Japanese\" sleeves will pinch and crease card edges.",
+        "Achieving a clean 63×88 mm · Lorcana fit relies on three concentric layers. A 64 × 89 mm inner sleeve leaves 0.5 mm per side to grip the card without bowing, while a 66 × 91 mm outer sleeve provides clearance so corners never bind during shuffling. A third 69 × 94 mm oversleeve shields fragile printed art sleeves."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Always place an Enchanted or foil Legendary inside a soft polypropylene inner or standard sleeve before sliding it into a 35pt rigid toploader. Bare cardstock dragged against rigid PVC openings picks up hairline surface scratches across borderless cold foil.",
+        "title": "Pro Tip: Never Raw-Load Enchanted Foils into Toploaders"
+      },
+      "heading": "Enchanted Foil Archival Protection & Curl Prevention",
+      "id": "enchanted-foil-archival-protection",
+      "paragraphs": [
+        "Lorcana Enchanted cards feature borderless artwork pressed with a metallic cold-foil laminate. Unlike uncoated paper pulp, metallic film does not expand or contract with ambient humidity. When storage room moisture fluctuates, the cardstock backing shifts while the foil face stays rigid, producing vertical \"Pringle\" curling.",
+        "Long-term archival TCG card sleeves must use inert, acid-free, PVC-free polypropylene across every layer. Cheap vinyl sleeves outgas plasticizers that haze cold-foil luster and stick to glossy ink over multi-year storage. Double-sleeving Enchanted pulls in a 64 × 89 mm inner and 66 × 91 mm outer sleeve slows moisture exchange, while zippered binder pockets or 35pt rigid toploaders hold cards flat."
+      ]
+    },
+    {
+      "bullets": [
+        "60-card Constructed deck: 1 pack (100 ct) outer sleeves + 1 pack (100 ct) inner sleeves.",
+        "Master set (216–222 cards): 3 packs (300 ct) inner sleeves inside one 480-pocket binder.",
+        "Base 4× playset (816 cards): 9 packs (900 ct) uniform sleeves across two 480-pocket albums."
+      ],
+      "heading": "Sleeve Pack Math & Starter Box Insert Realities",
+      "id": "sleeve-pack-math-and-box-insert-realities",
+      "paragraphs": [
+        "Smart pack math keeps sleeve batches uniform and avoids mismatched dye lots mid-build. One 100-count box of 66 × 91 mm sleeves covers a 60-card Constructed deck with 40 spares for split corners or league swaps. Core booster sets contain 204 base cards plus 12 to 18 Enchanted foils—216 to 222 cards per master set, or 816 cards for a full four-copy base playset.",
+        "Factory box tolerances create immediate storage bottlenecks. Retail Starter Deck tuckboxes measure roughly 65 × 90 × 22 mm, built strictly for 60 unsleeved cards (~19 mm tall). Single-sleeved decks expand to ~33 mm and double-sleeved stacks reach ~41 mm, rendering starter tuckboxes unusable. The Illumineer's Trove box fits ~250 single-sleeved upright cards across two lanes, though rigid 80+ or 100+ aftermarket deck boxes travel much better."
+      ]
+    },
+    {
+      "heading": "Choosing Tournament Sleeves & 12-Pocket Binders",
+      "id": "choosing-archival-sleeves-and-binders",
+      "paragraphs": [
+        "Front finish directly changes how foil cards read across a table. Heavy matte fronts cut overhead glare but mute the rainbow shimmer on Cold Foils and Enchanted cards. For crisp foil clarity without sacrificing shuffle speed, Ultra PRO Eclipse Gloss pairs a crystal-clear glossy front with a textured, non-stick matte back and an opaque black inner layer.",
+        "For set archiving, skip three-ring D-ring binders whose metal rings dent inner-column cards if pages sag. A fixed-page, side-loading Vault X Exo-Tec 12-Pocket zippered binder holds 480 double-sleeved cards across 20 four-column pages—letting you display a full four-card Lorcana playset on every row while sealing out dust and humidity swings."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Disney Lorcana, Magic: The Gathering, and Pokémon all share the 63 × 88 mm (2.5 × 3.5 inch) standard TCG footprint, meaning any 66 × 91 mm outer sleeve or 64 × 89 mm perfect-fit inner sleeve works identically across all three games. Avoid 59 × 86 mm Japanese or Small sleeves built for Yu-Gi-Oh! or Cardfight!! Vanguard, as Lorcana cards are 4 mm wider and will buckle if forced.",
+      "question": "Do Magic: The Gathering or Pokémon sleeves fit Disney Lorcana cards?"
+    },
+    {
+      "answer": "Single-sleeving with a 66 × 91 mm deck sleeve is enough for casual kitchen-table play and budget decks. However, double-sleeving with a 64 × 89 mm inner sleeve is strongly recommended for decks containing high-value Enchanted cards, foil legendary staples, or frequent tournament shuffling. Double-sleeving blocks spilled drinks at the top edge, reduces internal dust scratches, and adds only ~8 mm to a 60-card stack.",
+      "question": "Should I double-sleeve Disney Lorcana cards or single-sleeve them?"
+    },
+    {
+      "answer": "Foil curling occurs when paper cardstock absorbs or loses moisture faster than the metallic foil top layer. Double-sleeve each Enchanted card in acid-free, PVC-free polypropylene to slow moisture transfer, then store it flat inside a snug, side-loading Vault X Exo-Tec 12-Pocket binder or a 35pt rigid toploader. Placing a small silica gel desiccant pack inside your storage box also helps stabilize ambient humidity around 45–50%.",
+      "question": "How do I stop Lorcana Enchanted and Cold Foil cards from curling?"
+    },
+    {
+      "answer": "Official Ravensburger art sleeves look great out of the box, but their printed outer laminate tends to peel at the corners and stick after a few rounds of mash shuffling. Under tournament rules, noticeably nicked sleeves can count as marked cards. If you want to use character art sleeves competitively, wrap them inside 69 × 94 mm clear matte oversleeves, or switch to durable solid-color sleeves like Ultra PRO Eclipse Gloss.",
+      "question": "Are official Ravensburger Disney Lorcana art sleeves good enough for tournament play?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Eclipse Gloss",
+    "Vault X Exo-Tec 12-Pocket"
+  ]
+}

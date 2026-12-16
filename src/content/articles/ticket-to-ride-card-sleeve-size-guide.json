@@ -1,0 +1,175 @@
+{
+  "id": 92,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "ticket-to-ride-card-sleeve-size-guide",
+  "primaryKeyword": "ticket to ride card sleeve size",
+  "secondaryKeywords": [
+    "ticket to ride card sleeve size chart",
+    "ticket to ride card sleeve size guide",
+    "44×68 vs 57.5×89 mm",
+    "board game sleeves archival"
+  ],
+  "title": "Ticket to Ride Card Sleeve Size (USA, Europe, 1910 & 1912)",
+  "metaDescription": "Avoid buying the wrong size: Base USA uses 44×68 mm Mini Euro cards while Europe, Nordic, and USA 1910 use 57.5×89 mm Standard American.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "wordCount": 1230,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "44×68 vs 57.5×89 mm",
+  "directAnswer": "Ticket to Ride card sleeve size depends on the edition. The original 2004 USA base game uses 44×68 mm Mini Euro cards (141 total), fitting 45×68 mm sleeves. Ticket to Ride: Europe, USA 1910, and Europa 1912 all use larger 56×87 mm cards, requiring 57.5×89 mm Standard USA sleeves at 60–100 microns for durable archival protection.",
+  "keyTakeaways": [
+    "Two card formats: Original USA (2004) uses 44×68 mm (1.73\" × 2.68\") cards; Europe, USA 1910, and Europa 1912 use 56×87 mm (2.20\" × 3.43\") cards.",
+    "Exact Amazon models: Sleeve Kings Mini Euro 45x68mm fits unexpanded USA; Sleeve Kings Standard USA 57.5x89mm fits Europe, 1910, and 1912.",
+    "Two-pack rule: At 110 sleeves per pack, two packs cover USA (141), Europe (157), USA 1910 (181), or Europe + 1912 (212 active cards).",
+    "Insert clearance: 60-micron (2.36 mil) polypropylene keeps a 110-card deck near 46 mm tall, fitting factory trays better than 100-micron sleeves."
+  ],
+  "comparisonTable": {
+    "caption": "Ticket to Ride Card Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Edition / Expansion",
+      "Card Size",
+      "Card Count",
+      "Sleeve Spec",
+      "Sleeve Kings (110/pk)"
+    ],
+    "rows": [
+      [
+        "USA Base (2004)",
+        "44×68 mm (1.73\" × 2.68\")",
+        "141 (110 Train, 30 Ticket, 1 Bonus)",
+        "45×68 mm Mini Euro",
+        "2 packs (79 spares)"
+      ],
+      [
+        "Europe Base (2005)",
+        "56×87 mm (2.20\" × 3.43\")",
+        "157–158 (110 Train, 46 Ticket, 1–2 Bonus)",
+        "57.5×89 mm Standard USA",
+        "2 packs (62+ spares)"
+      ],
+      [
+        "USA 1910 Expansion",
+        "56×87 mm (2.20\" × 3.43\")",
+        "181 (110 Train, 69 Ticket, 2 Bonus)",
+        "57.5×89 mm Standard USA",
+        "2 packs (39 spares)"
+      ],
+      [
+        "Europa 1912 (Standalone)",
+        "56×87 mm (2.20\" × 3.43\")",
+        "101 (46 Replacements, 55 New)",
+        "57.5×89 mm Standard USA",
+        "1 pack (9 spares)"
+      ],
+      [
+        "Europe + 1912 (Active)",
+        "56×87 mm (2.20\" × 3.43\")",
+        "212 (110 Train, 101 Ticket, 1 Bonus)",
+        "57.5×89 mm Standard USA",
+        "2 packs (8 spares)"
+      ],
+      [
+        "Europe + 1912 (All)",
+        "56×87 mm (2.20\" × 3.43\")",
+        "258 (With 46 old tickets)",
+        "57.5×89 mm Standard USA",
+        "3 packs (72 spares)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Unexpanded 2004 USA: Sleeve Kings Mini Euro 45x68mm.",
+        "Europe, USA 1910, and Europa 1912: Sleeve Kings Standard USA 57.5x89mm.",
+        "Skip Standard Euro (59×92 mm) and Poker (63.5×88 mm) sleeves—they fit too loosely."
+      ],
+      "heading": "44×68 vs 57.5×89 mm: The Two Ticket to Ride Formats",
+      "id": "44x68-vs-57-5x89-mm-formats",
+      "paragraphs": [
+        "Knowing the 44×68 vs 57.5×89 mm split prevents misorders. Days of Wonder shipped Ticket to Ride (USA, 2004) with miniature 44×68 mm (1.73\" × 2.68\") cards to save table space, but those narrow Train Car cards shuffle poorly and develop rapid edge whitening on black borders.",
+        "Starting with Ticket to Ride: Europe, the line moved to full-size 56×87 mm (2.20\" × 3.43\") cards, matching USA 1910 and Europa 1912. Pair 56×87 mm cards with 57.5×89 mm sleeves so the 1.5 mm width and 2 mm height margin prevents corner bowing and seam splits."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Europa 1912 reprints all 46 original Europe tickets for uniform backs. Bag the 46 superseded tickets unsleeved so two packs (220 sleeves) of Sleeve Kings Standard USA 57.5x89mm cover all 212 active cards with 8 spares.",
+        "title": "Pack-Saving Tip for Europe + 1912"
+      },
+      "heading": "Card Counts & Pack Math for USA, Europe, 1910 & 1912",
+      "id": "edition-card-counts-and-pack-math",
+      "paragraphs": [
+        "The 2004 USA game includes 141 cards (110 Train Car, 30 Destination Tickets, 1 Longest Path bonus). Europe holds 157 playable cards (110 Train Car, 46 Tickets, 1 European Express bonus, plus 1 optional summary). At 110 sleeves per pack, two packs cover either base set cleanly.",
+        "Expansion math splits sharply. USA 1910 delivers 181 full-size 56×87 mm cards (110 Train Car, 69 Tickets, 2 bonuses), retiring the tiny 44×68 mm deck completely. Europa 1912 adds 101 Destination Tickets (46 reprinted base routes plus 55 new tickets), giving an active Europe + 1912 set 212 cards."
+      ]
+    },
+    {
+      "heading": "Board Game Sleeves Archival Specs: 60 vs. 100 Microns",
+      "id": "board-game-sleeves-archival-specs",
+      "paragraphs": [
+        "Proper board game sleeves archival care starts with acid-free, PVC-free polypropylene. Vinyl sleeves leach plasticizers under stack weight, making dark Locomotive borders sticky over years of storage. Polypropylene stays chemically inert while blocking skin oils, drink rings, and shuffle nicks.",
+        "Thickness also governs deck stability. An unsleeved 110-card Train Car deck sits at 33 mm (1.30\"). Adding 60-micron (2.36 mil) sleeves like Sleeve Kings Mini Euro 45x68mm or Sleeve Kings Standard USA 57.5x89mm raises it to ~46 mm (1.82\"). Bulky 100-micron sleeves hit ~55 mm (2.17\"), creating slick towers that topple mid-game."
+      ]
+    },
+    {
+      "bullets": [
+        "Split the 110 Train Car cards into two 55-card tray stacks.",
+        "Press fresh decks under a heavy book overnight to flatten trapped air."
+      ],
+      "heading": "Factory Box Insert Fit & Storage Realities",
+      "id": "factory-box-insert-fit",
+      "paragraphs": [
+        "Original Days of Wonder plastic trays leave tight tolerances. In the 2004 USA tray, 45×68 mm sleeves press snugly against the dividers, forcing you to split Train Car cards across two wells. In Europe, 60-micron Sleeve Kings Standard USA 57.5x89mm sleeves fit the dual card slots once trapped air is pressed out.",
+        "Conversely, 100-micron sleeves overflow Europe's tray depth, and USA 1910's 181 full-size cards will not fit the 2004 USA tray at all. Most collectors discard that insert after buying 1910 in favor of deck boxes or a wood organizer."
+      ]
+    },
+    {
+      "bullets": [
+        "USA (2004) only: 2× Sleeve Kings Mini Euro 45x68mm.",
+        "USA + 1910 or Europe base: 2× Sleeve Kings Standard USA 57.5x89mm.",
+        "Europe + 1912 active: 2× Sleeve Kings Standard USA 57.5x89mm (3× for all 258 cards)."
+      ],
+      "heading": "Ticket to Ride Card Sleeve Size Guide: Buying Checklist",
+      "id": "ticket-to-ride-sleeve-checklist",
+      "paragraphs": [
+        "Before ordering, confirm whether your USA copy will stay unexpanded or receive USA 1910. Sleeving 141 mini 44×68 mm cards only to replace them with 56×87 mm cards wastes two packs. Following this ticket to ride card sleeve size guide ensures a single, accurate purchase.",
+        "Buy every pack for a given set from one brand and batch. Even a 0.5 mm cut difference between brands creates subtle height steps when mixing 55 new Europa 1912 tickets with base Europe routes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "The 2004 Ticket to Ride USA base game uses 44×68 mm cards, fitting two packs of Sleeve Kings Mini Euro 45x68mm (141 cards). However, adding the USA 1910 expansion replaces every card with 181 full-size 56×87 mm cards, requiring two packs of Sleeve Kings Standard USA 57.5x89mm. If you plan to buy 1910 soon, skip sleeving the mini deck altogether.",
+      "question": "Do I need 44×68 mm or 57.5×89 mm sleeves for Ticket to Ride USA?"
+    },
+    {
+      "answer": "No. Ticket to Ride: Europe cards measure 56×87 mm, so Standard Euro sleeves (59×92 mm) leave 3 mm of extra width and 5 mm of top overhang, while Poker sleeves (63.5×88 mm) leave over 7 mm of side slop. Oversized film traps air, snags during riffle shuffles, and jams molded box trays. Stick strictly to 57.5×89 mm Standard USA sleeves.",
+      "question": "Will Standard Euro (59×92 mm) or Poker (63.5×88 mm) sleeves fit Ticket to Ride: Europe?"
+    },
+    {
+      "answer": "Ticket to Ride: Europe includes 157 playable cards (110 Train Car, 46 Tickets, 1 bonus), and Europa 1912 adds 101 tickets—46 of which replace the original Europe routes. Your active deck totals 212 cards, so two 110-count packs of Sleeve Kings Standard USA 57.5x89mm (220 sleeves) cover everything with 8 spares. Buy three packs only to sleeve all 258 printed cards.",
+      "question": "How many sleeves are needed for Ticket to Ride: Europe plus Europa 1912?"
+    },
+    {
+      "answer": "In Ticket to Ride: Europe, 60-micron sleeves like Sleeve Kings Standard USA 57.5x89mm fit the molded tray if you compress trapped air and split the 110 Train Car cards into two piles, whereas 100-micron sleeves overflow. In the 2004 USA box, 45×68 mm sleeves sit tightly, and adding full-size USA 1910 cards requires removing the factory plastic insert completely.",
+      "question": "Do sleeved Ticket to Ride cards fit inside the original box inserts?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Mini Euro 45x68mm",
+    "Sleeve Kings Standard USA 57.5x89mm"
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": 216,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "dune-imperium-uprising-sleeve-size-guide",
+  "primaryKeyword": "dune imperium card sleeve size",
+  "secondaryKeywords": [
+    "dune imperium card sleeve size chart",
+    "dune imperium card sleeve size guide",
+    "63.5×88 + 44×68 mm",
+    "board game sleeves archival"
+  ],
+  "title": "Dune: Imperium & Uprising Card Sleeve Size & Count Guide",
+  "metaDescription": "Exact 63.5×88 mm Imperium deck counts and 44×68 mm Mini Euro Intrigue/Conflict counts for Base, Rise of Ix, Immortality, and Uprising.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-21",
+  "publishedAt": "2027-05-21",
+  "updatedAt": "2027-05-21",
+  "wordCount": 1354,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63.5×88 + 44×68 mm",
+  "directAnswer": "Both Dune: Imperium and Dune: Imperium – Uprising use two formats: 63.5×88 mm (2.5\" × 3.5\" Standard Card Game) for Imperium, starting, and reserve decks, plus 44×68 mm (1.73\" × 2.68\" Mini European) for Intrigue, Conflict, and House Hagal cards. Base Dune: Imperium holds 208 cards (135 standard, 73 mini); Uprising holds roughly 240 cards (155 standard, 85 mini).",
+  "keyTakeaways": [
+    "Standard decks take 63.5×88 mm sleeves—a single Gamegenic Matte Gray 200ct value pack covers either Base or Uprising cleanly.",
+    "Small decks take 44×68 mm Mini European sleeves—two 50ct packs of Gamegenic Matte Ruby Code 46x71mm cover either core box.",
+    "Adding Rise of Ix and Immortality pushes totals to 222 standard and 123 mini cards, requiring a second Gray 200ct and third Ruby 50ct pack.",
+    "Use 90–100 micron PVC-free matte polypropylene to stop dark border wear while keeping tall Imperium stacks stable on the table."
+  ],
+  "comparisonTable": {
+    "caption": "Dune: Imperium & Uprising Card Sleeve Size Chart and Pack Math",
+    "headers": [
+      "Edition / Expansion",
+      "Standard (63.5×88 mm / 2.5×3.5 in)",
+      "Mini Euro (44×68 mm / 1.73×2.68 in)",
+      "Total Cards",
+      "Packs (Gray 200ct / Ruby 50ct)",
+      "100µm Compressed Stack"
+    ],
+    "rows": [
+      [
+        "Dune: Imperium (Base)",
+        "135 (Starting, Imperium, Reserve)",
+        "73 (Intrigue, Conflict, Hagal)",
+        "208 (+1 promo)",
+        "1× Gray 200ct, 2× Ruby 50ct",
+        "~58 mm std / ~31 mm mini"
+      ],
+      [
+        "Rise of Ix Expansion",
+        "35 (Imperium Row)",
+        "30 (Intrigue, Conflict, Hagal)",
+        "65 (+1 promo)",
+        "Add to core or 1× Gray + 1× Ruby",
+        "+15 mm std / +13 mm mini"
+      ],
+      [
+        "Immortality Expansion",
+        "52 (Starting, Imperium, Tleilaxu)",
+        "20 (Intrigue, Hagal)",
+        "72 (+1 promo)",
+        "Add to core or 1× Gray + 1× Ruby",
+        "+22 mm std / +9 mm mini"
+      ],
+      [
+        "Base + Ix + Immortality",
+        "222 (+3 promos)",
+        "123 (combined mini decks)",
+        "345 (+3 promos)",
+        "2× Gray 200ct, 3× Ruby 50ct",
+        "~95 mm std / ~53 mm mini"
+      ],
+      [
+        "Dune: Imperium – Uprising",
+        "155 (Starting, Imperium, Reserve)",
+        "85 (Intrigue, Conflict, Hagal, Obj.)",
+        "240 (+promos)",
+        "1× Gray 200ct, 2× Ruby 50ct",
+        "~66 mm std / ~36 mm mini"
+      ],
+      [
+        "Uprising + Ix + Immortality",
+        "242 (+promos)",
+        "135 (combined mini decks)",
+        "377 (+promos)",
+        "2× Gray 200ct, 3× Ruby 50ct",
+        "~103 mm std / ~58 mm mini"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Exact Dune: Imperium Card Sleeve Size Breakdown (63.5×88 + 44×68 mm)",
+      "id": "card-sizes-breakdown",
+      "paragraphs": [
+        "Every edition in this system splits its components across two standardized formats, making any dune imperium card sleeve size guide straightforward once you separate deck types. All player-hand and market cards measure 63.5×88 mm (2.5\" × 3.5\"), known across North American and European manufacturers as Standard Card Game size—the exact footprint used by Magic: The Gathering and Pokémon.",
+        "Meanwhile, all smaller tactical decks measure 44×68 mm (1.73\" × 2.68\"), known as Mini European size. Do not confuse this format with Mini American (41×63 mm): Mini American sleeves are 3 mm narrower and 5 mm shorter, which warps Intrigue cards and leaves top edges exposed. Use this dune imperium card sleeve size chart breakdown by deck type:",
+        "The thicker punchboard Leader boards, Rise of Ix Tech tiles, and Uprising Choam Contract tiles sit flat on the table and do not require sleeves.",
+        "- **63.5×88 mm (Standard Card Game):** Starting 10-card player decks, the Imperium Row deck, Reserve cards (Arrakis Liaison, Foldspace, Prepare the Way, The Spice Must Flow), and Immortality's Tleilaxu deck.\\n- **44×68 mm (Mini European):** Intrigue deck, Conflict I–III cards, House Hagal solo/two-player cards, and Uprising's Objective cards."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When combining Base, Rise of Ix, and Immortality into a 130+ card Imperium Row deck, sleeve the entire pool from one brand and production batch. Even a 0.3 mm cut variance between runs creates detectable ridges during face-down draws.",
+        "title": "Collector Batch-Consistency Rule"
+      },
+      "heading": "Pack Math for Base Boxes, Rise of Ix, Immortality, and Uprising",
+      "id": "sleeve-pack-math",
+      "paragraphs": [
+        "Ordering by exact card counts prevents coming up ten sleeves short mid-project. For either standalone core box—Base Dune: Imperium (135 standard cards) or Dune: Imperium – Uprising (~155 standard cards)—one Gamegenic Matte Gray 200ct value pack sleeves every 63.5×88 mm card with 45 to 65 spares remaining for promos and split seams.",
+        "For the 44×68 mm Mini European decks, Gamegenic Matte Ruby Code 46x71mm sleeves ship in 50-count packs with a 46×71 mm outer cut for clean 1–1.5 mm margin clearance. Base holds 73 mini cards and Uprising holds roughly 85, so two 50ct Ruby packs (100 sleeves) cover either core game comfortably.",
+        "Adding expansions crosses both pack ceilings. Base plus Rise of Ix and Immortality totals 222 standard and 123 mini cards (plus up to three promos), requiring a second Gamegenic Matte Gray 200ct pack and a third Ruby 50ct pack. Those leftover Gray sleeves also let you sleeve Uprising's unique core cards if you share expansions across both boxes."
+      ]
+    },
+    {
+      "heading": "Archival Material Specs: Micron Gauge, Matte Glare Control, and Shuffling",
+      "id": "archival-thickness-and-finish",
+      "paragraphs": [
+        "Because players mash-shuffle 10-card starting decks repeatedly while a tall Imperium deck sits beneath overhead room lights, board game sleeves archival specifications directly impact longevity and playability. Choose 100% acid-free, PVC-free polypropylene rated at 90–100 microns (3.5–4 mil). Cheap PVC sleeves leach plasticizers over time, fogging dark Arrakis card backs and sticking together in humid rooms.",
+        "Thin 40–50 micron penny sleeves save space but kink easily when shuffling small hands and allow black card borders to chip along the top opening. By contrast, 100-micron matte sleeves—such as Gamegenic Matte Gray 200ct (66×91 mm outer dimensions) and Gamegenic Matte Ruby Code 46x71mm—provide crisp corner protection and surface friction so tall stacks stay upright:",
+        "- **Dual-matte glare reduction:** Matte surfaces diffuse overhead lamp reflections across dark card frames and keep the 100+ card Imperium Row from sliding across the board.\\n- **Clear backs over opaque colors:** Every deck type already has distinct thematic artwork on its reverse, so clear matte polypropylene preserves original card backs without hiding deck identity."
+      ]
+    },
+    {
+      "heading": "Factory Box Insert Realities and Deck Box Alternatives",
+      "id": "box-insert-and-storage-fit",
+      "paragraphs": [
+        "Adding 100-micron sleeves roughly doubles raw stack height: an unsleeved 32 mm Imperium deck expands to ~60 mm once pressed, and initial trapped air adds another 15–20% until weighted down for 48 hours. In the original 2020 Dune: Imperium box, the folded cardboard insert wells fit unsleeved cards tightly and pinch 66×91 mm outer sleeves, causing lid lift once expansions enter the box.",
+        "Uprising offers slightly wider tray spacing, yet sleeved Base or Uprising collections paired with Rise of Ix and Immortality still overflow stock compartments. Pull the factory cardboard insert and store the Imperium Row in a 100+ card boulder deck box alongside small tuckboxes or a divided organizer for the 44×68 mm Intrigue and Conflict stacks."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Dune: Imperium Intrigue, Conflict, and House Hagal cards measure 44×68 mm (Mini European), not 41×63 mm (Mini American). Forcing a 44 mm wide card into a 41 mm sleeve bows the cardstock vertically and splits the side welds immediately. Even if a card slides partway in, roughly 5 mm of the top edge stays exposed. Always choose sleeves built for 44×68 mm cards, such as Gamegenic Matte Ruby Code 46x71mm.",
+      "question": "Can I use 41×63 mm Mini American sleeves for Dune: Imperium Intrigue and Conflict cards?"
+    },
+    {
+      "answer": "Yes. Both standalone boxes and every expansion—including Rise of Ix and Immortality—use the identical 63.5×88 mm Standard Card Game and 44×68 mm Mini European sizes. Only total card counts change: Base Dune: Imperium contains 208 cards, while Uprising contains roughly 240 cards due to six-player starting components and Objective cards. You can move sleeved expansion decks straight between either core box.",
+      "question": "Do Dune: Imperium and Dune: Imperium – Uprising use the same sleeve sizes?"
+    },
+    {
+      "answer": "Combining Base, Rise of Ix, and Immortality totals 222 standard cards (63.5×88 mm) and 123 mini cards (44×68 mm), plus up to three promotional cards. Buy two packs of Gamegenic Matte Gray 200ct (400 sleeves, leaving spares for Uprising or split corners) and three 50-count packs of Gamegenic Matte Ruby Code 46x71mm (150 sleeves) to protect every deck cleanly.",
+      "question": "How many Gamegenic packs cover Base Dune: Imperium plus Rise of Ix and Immortality?"
+    },
+    {
+      "answer": "Only partly for the base game alone, and not at all once expansions are sleeved in 100-micron polypropylene. The 2020 base cardboard insert wells pinch 66×91 mm outer sleeves and create noticeable lid lift. Removing the factory tray in favor of tuckboxes, small deck boxes, or a modular organizer lets Base plus Rise of Ix and Immortality fit flush inside one core box.",
+      "question": "Will sleeved Dune: Imperium cards still fit inside the original box insert?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-board-game-card-sleeves",
+    "best-catan-card-sleeves",
+    "best-wingspan-card-sleeves",
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Matte Gray 200ct",
+    "Gamegenic Matte Ruby Code 46x71mm"
+  ]
+}

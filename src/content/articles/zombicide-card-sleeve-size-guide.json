@@ -1,0 +1,178 @@
+{
+  "id": 268,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "zombicide-card-sleeve-size-guide",
+  "primaryKeyword": "zombicide card sleeve size",
+  "secondaryKeywords": [
+    "zombicide card sleeve size chart",
+    "zombicide card sleeve size guide",
+    "41×63 mm · yellow code",
+    "board game sleeves archival"
+  ],
+  "title": "Zombicide (2nd Ed & Black Plague) Card Sleeve Size Guide",
+  "metaDescription": "Exact 41×63 mm Mini American (Yellow Code) counts for Equipment, Zombie Spawn, and Abomination decks across core boxes.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-12",
+  "publishedAt": "2027-07-12",
+  "updatedAt": "2027-07-12",
+  "wordCount": 1506,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "41×63 mm · Yellow Code",
+  "directAnswer": "The standard Zombicide card sleeve size for both 2nd Edition and Black Plague is 41×63 mm (1-5/8\" × 2-1/2\"), matched to the Mini American Yellow Code standard. Zombicide 2nd Edition requires 132 sleeves for its core mini decks, while Black Plague requires 125 sleeves. Choose 60-micron sleeves for stock insert clearance or 100-micron archival polypropylene for heavy Zombie Spawn shuffling.",
+  "keyTakeaways": [
+    "Core Specification: Every Equipment and Zombie Spawn deck in Zombicide 2nd Edition and Black Plague uses the 41×63 mm · yellow code (Mini USA) footprint.",
+    "2nd Edition Pack Math: Sleeving all 132 core mini cards takes 2 packs of Sleeve Kings Mini USA 41x63mm or 3 packs of Gamegenic Matte Yellow Code.",
+    "Black Plague Totals: Sleeving the 125 core cards (71 Equipment, 54 Zombie Spawn) likewise requires 2 Sleeve Kings packs or 3 Gamegenic 50-count packs.",
+    "Stack Height Impact: Moving from bare stock to 100-micron matte sleeves increases total deck stack height by roughly 66%, affecting original vac-formed box inserts."
+  ],
+  "comparisonTable": {
+    "caption": "Zombicide Card Sleeve Size Chart: Core Editions & Expansion Pack Math (41×63 mm)",
+    "headers": [
+      "Edition / Expansion",
+      "Card Dimensions",
+      "Color Code",
+      "Mini Card Count",
+      "Sleeve Kings (110/pk)",
+      "Gamegenic Matte (50/pk)"
+    ],
+    "rows": [
+      [
+        "Zombicide: 2nd Edition (Core)",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "132 (63 Equip, 40 Spawn, 15 Pimp, 14 Abom.)",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Zombicide: Black Plague (Core)",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "125 (71 Equipment, 54 Zombie Spawn)",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Black Plague: Wulfsburg",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "30 (22 Equipment, 8 Zombie Spawn)",
+        "1 pack (110 sleeves)",
+        "1 pack (50 sleeves)"
+      ],
+      [
+        "Zombicide: Green Horde (Core)",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "133 (72 Equipment, 61 Zombie Spawn)",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Zombicide (1st Edition Core)",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "110 (62 Equipment, 42 Zombie, 6 Wounded)",
+        "1 pack (110 sleeves)",
+        "3 packs (150 sleeves)"
+      ],
+      [
+        "Zombicide: Undead or Alive",
+        "41×63 mm (1.61\" × 2.48\")",
+        "Yellow Code (Mini USA)",
+        "120 (Equipment, Bounty & Spawn)",
+        "2 packs (220 sleeves)",
+        "3 packs (150 sleeves)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Zombicide 2nd Edition (132 total): 63 Equipment cards, 40 Zombie Spawn cards, 15 Pimpweapon cards, and 14 Abomination/reference cards.",
+        "Zombicide: Black Plague (125 total): 71 Equipment, Starter, and Vault cards alongside 54 Zombie Spawn cards.",
+        "Non-sleeved components: Thick Survivor ID cards slot into plastic dashboards and should not be counted in your sleeve order."
+      ],
+      "heading": "Zombicide Card Sleeve Size Chart and Core Deck Breakdown",
+      "id": "zombicide-card-sleeve-size-chart-and-core-deck-breakdown",
+      "paragraphs": [
+        "Across CMON's modern and fantasy lines, the Zombicide card sleeve size stays completely uniform at 41×63 mm (1.61\" × 2.48\"), designated across major sleeve manufacturers under the Mini American Yellow Code standard. Using this zombicide card sleeve size guide prevents mix-ups with larger 44×68 mm Mini European sleeves, which look close on paper but leave loose, floppy side margins that catch during tabletop shuffling.",
+        "Before placing a bulk order, double-check which box components actually enter shuffled decks. Neither Zombicide 2nd Edition nor Black Plague puts Survivor ID cards into standard sleeves; those oversized cardstock tiles snap into recessed plastic dashboards for wound and skill tracking. Only the mini decks—Equipment, Zombie Spawn, Pimpweapon, Vault, and Abomination cards—require 41×63 mm · yellow code protection."
+      ]
+    },
+    {
+      "callout": {
+        "body": "To control both budget and stack height, sleeve high-shuffle Zombie Spawn and Equipment decks in 100-micron Gamegenic Matte Yellow Code sleeves, and sleeve low-churn Pimpweapon or Abomination reference cards in 60-micron Sleeve Kings Mini USA 41x63mm sleeves. Both share the 41×63 mm cut, but never mix different micron gauges inside the same shuffled deck.",
+        "title": "Pro-Tip: Splitting Gauges by Shuffle Frequency"
+      },
+      "heading": "Pack Math: Sleeve Kings Mini USA vs. Gamegenic Matte Yellow Code",
+      "id": "pack-math-sleeve-kings-vs-gamegenic-yellow-code",
+      "paragraphs": [
+        "Counting packs accurately saves money on leftover sleeves, especially if you only plan to sleeve a single core box. Sleeve Kings Mini USA 41x63mm packs include 110 sleeves at a 60-micron (2.4 mil) thickness. Two packs provide 220 sleeves—covering all 132 cards in Zombicide 2nd Edition with 88 spares, or all 125 cards in Black Plague with 95 spares. Those leftovers cover a small expansion like Wulfsburg (30 mini cards) with room to spare.",
+        "By contrast, Gamegenic Matte Yellow Code packs contain 50 sleeves at a heavier 100-micron (3.9 mil) archival gauge. Either core box requires 3 packs (150 sleeves), leaving 18 spares for 2nd Edition or 25 for Black Plague. Because Zombie Spawn decks are reshuffled multiple times per scenario, many players prefer the extra rigidity and non-glare matte finish of Gamegenic for the primary play decks despite the higher per-card cost."
+      ]
+    },
+    {
+      "bullets": [
+        "60-micron stacks: Total height for 132 cards grows from ~40 mm bare to ~55 mm (+38%), fitting most stock wells if split cleanly.",
+        "100-micron stacks: Total height for 132 cards reaches ~66 mm (+66%), often requiring deck boxes or trimmed tray dividers.",
+        "Outer width check: Standard 43×65 mm outer dimensions still clear narrow CMON tray channels horizontally."
+      ],
+      "heading": "Box Insert Fit Realities and Stack Height Math",
+      "id": "box-insert-fit-realities-and-stack-height-math",
+      "paragraphs": [
+        "Raw CMON 300–320 gsm card stock averages roughly 0.30 mm per card, meaning an unsleeved 54-card Black Plague Zombie Spawn deck stands around 16 mm tall. Adding a 60-micron sleeve adds 0.12 mm (two 0.06 mm walls) per card, raising that stack to ~23 mm. A 100-micron sleeve adds 0.20 mm per card, pushing the same 54-card deck to 27 mm and a 71-card Equipment deck past 35 mm.",
+        "Inside the box, height—not width—is what breaks stock insert compatibility. Zombicide 2nd Edition's plastic card tray handles 60-micron Sleeve Kings sleeves well when you distribute the 132 cards evenly across compartments. Black Plague's vac-formed tray offers shallower mini-card slots beneath the miniature tray; 100-micron Gamegenic Matte Yellow Code decks will overflow those wells and should be stored in zip-top bags, tucked into mini deck boxes, or housed in a custom organizer."
+      ]
+    },
+    {
+      "heading": "Board Game Sleeves Archival Standards and Shuffle Durability",
+      "id": "board-game-sleeves-archival-standards-and-shuffle-durability",
+      "paragraphs": [
+        "Long-term board game sleeves archival storage depends on material stability as much as physical thickness. Both Sleeve Kings Mini USA 41x63mm and Gamegenic Matte Yellow Code use 100% acid-free, PVC-free polypropylene. Cheap vinyl or PVC-based sleeves off-gas plasticizers over several years, turning tacky against glossy ink and lifting dark pigment off card borders in warm closet storage.",
+        "Gameplay wear hits Mini American cards harder than standard poker-sized cards because their narrow 41 mm width makes riffle shuffling awkward. Players naturally pinch the corners or mash cards awkwardly, quickly chipping the solid black borders on Zombie Spawn backs. Once an Abomination or Double Spawn card shows white edge nicking, players subconsciously anticipate bad draws—making protective sleeving essential for fair cooperative tension."
+      ]
+    },
+    {
+      "heading": "Tolerance Fit and Cross-Edition Compatibility",
+      "id": "tolerance-fit-and-cross-edition-compatibility",
+      "paragraphs": [
+        "A properly cut 41×63 mm sleeve measures roughly 43×65 mm externally, leaving ~1 mm of breathing room on each side and 1–2 mm of top clearance above the card edge. That narrow margin blocks table spills and dust while keeping cards from sliding upward during rapid mash shuffles. Avoid over-tall generic sleeves, which leave excess plastic flagging at the top edge and cause tall Zombie Spawn piles to tip over on the table.",
+        "If you combine expansions—such as mixing Wulfsburg or Deadeye Walkers into Black Plague, or adding Washington Z.C. and Abomination packs to 2nd Edition—keep the entire shuffled deck in one consistent sleeve brand and batch. Even slight 0.5 mm height differences between manufacturers create unmistakable tactile edges when cutting or drawing face-down Equipment and Zombie Spawn cards."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Both Zombicide 2nd Edition and Zombicide: Black Plague use 41×63 mm Mini American (Yellow Code) sleeves for every Equipment, Zombie Spawn, Pimpweapon, and Abomination card. Only the core quantities differ slightly—132 mini cards in 2nd Edition versus 125 in Black Plague. The larger Survivor ID cards lock directly into your plastic character dashboards during play and do not go into 41×63 mm sleeves.",
+      "question": "Do Zombicide 2nd Edition and Black Plague use the exact same sleeve size?"
+    },
+    {
+      "answer": "For either core box, buy two 110-count packs of Sleeve Kings Mini USA 41x63mm (220 sleeves total) or three 50-count packs of Gamegenic Matte Yellow Code (150 sleeves total). Choosing Sleeve Kings leaves 88 spare sleeves in 2nd Edition or 95 in Black Plague, which covers small add-ons like the 30-card Wulfsburg expansion without forcing an extra retail purchase later on.",
+      "question": "How many packs of Sleeve Kings or Gamegenic sleeves do I need for one core box?"
+    },
+    {
+      "answer": "Cards in 60-micron sleeves fit inside Zombicide 2nd Edition's plastic card tray, though tall decks may need to be split across adjacent wells. In Black Plague, 60-micron decks clear the lower tray width at 43 mm, while 100-micron matte sleeves add roughly 66% to stack height and usually require storing decks in separate tuckboxes, zip bags, or a custom foam insert.",
+      "question": "Will sleeved Zombicide cards still fit inside the original box insert?"
+    },
+    {
+      "answer": "Matte sleeves are generally better for Zombicide's dark-bordered Zombie Spawn and Equipment decks because the non-glare finish improves card text legibility under overhead lighting and prevents tall stacks from toppling mid-game. Standard clear 60-micron sleeves preserve brighter artwork contrast and keep deck thickness roughly 25% lower than 100-micron matte, making them ideal when original insert clearance matters.",
+      "question": "Are matte or glossy 41×63 mm sleeves better for Zombicide?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-board-game-card-sleeves",
+    "best-catan-card-sleeves",
+    "best-wingspan-card-sleeves",
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Mini USA 41x63mm",
+    "Gamegenic Matte Yellow Code"
+  ]
+}

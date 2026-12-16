@@ -1,0 +1,150 @@
+{
+  "id": 101,
+  "type": "informational",
+  "cluster": "toploaders-grading-protection",
+  "slug": "how-to-inspect-and-prep-cards-before-psa-submission",
+  "primaryKeyword": "how to prep cards for psa grading",
+  "secondaryKeywords": [
+    "how to prep cards for psa grading chart",
+    "how to prep cards for psa grading guide",
+    "psa prep workflow",
+    "toploaders grading protection archival"
+  ],
+  "title": "Pre-Grading Checklist: Centering, Microfiber Dusting & Packing",
+  "metaDescription": "How to inspect 55/45 centering, wipe chrome fingerprints safely, apply sticky pull-tabs correctly, and order Card Saver 1 stacks.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "wordCount": 1246,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "PSA Prep Workflow",
+  "directAnswer": "To prep standard 63.5 × 88.9 mm (12–20 pt) trading cards for PSA grading, inspect flaws under 30x magnification, verify 55/45 front centering, dry-wipe dust with an optical microfiber cloth, sleeve in a 66 × 91 mm PVC-free penny sleeve, and load into an 84.1 × 123.8 mm Cardboard Gold Card Saver 1 holder sandwiched between rigid cardboard.",
+  "keyTakeaways": [
+    "PSA Gem Mint 10 requires 55/45 or better front centering—a maximum 0.4–0.5 mm border variance on standard 63.5 mm cards.",
+    "Always inspect chrome, foil, and holo surfaces under angled LED light using a 30x loupe before paying grading fees.",
+    "Use dry optical microfiber cloths only; liquid cleaners leave chemical residue that triggers PSA altered-card rejections.",
+    "Ship in 84.1 × 123.8 mm Card Saver 1 semi-rigids inside 4-inch-wide boxes, never tight 70 mm deck boxes or rigid toploaders."
+  ],
+  "comparisonTable": {
+    "caption": "How to Prep Cards for PSA Grading Chart: Sizing, Thickness & Pack Math",
+    "headers": [
+      "Step / Component",
+      "Exact Dimensions & Gauge",
+      "PSA Requirement / Tolerance",
+      "Pack Math (20-Card Order)"
+    ],
+    "rows": [
+      [
+        "Centering & Surface Check",
+        "63.5 × 88.9 mm (12–20 pt base/chrome)",
+        "55/45 front, 75/25 back for PSA 10",
+        "1 JARLINK LED Jewelers Loupe"
+      ],
+      [
+        "Optical Microfiber Dusting",
+        "0.00 mm dry wipe (lint-free weave)",
+        "Dry only; zero sprays or polishes",
+        "1–2 dedicated clean cloths"
+      ],
+      [
+        "Inner Penny Sleeve",
+        "66 × 91 mm, 2 mil (50 microns)",
+        "Acid-free, 100% PVC-free polypropylene",
+        "1 pack (100 ct = 5 submissions)"
+      ],
+      [
+        "Cardboard Gold Card Saver 1",
+        "84.1 × 123.8 mm, 9 mil (12.7 mm lip)",
+        "Mandatory semi-rigid; no toploaders",
+        "1 pack (50 ct = 2.5 submissions)"
+      ],
+      [
+        "Cardboard Sandwich & Box",
+        "102 × 140 mm backers; ≥102 mm box width",
+        "Low-tack tape; 50 mm bubble wrap gap",
+        "~21 mm card stack + 6 mm backers"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Measure opposing borders at three points along each edge to spot crooked miscuts early.",
+        "Angle glossy cards 45 degrees under the JARLINK loupe LED to catch faint surface lines."
+      ],
+      "heading": "How to Prep Cards for PSA Grading: Magnification & Centering Math",
+      "id": "magnifying-surface-flaws-and-centering-math",
+      "paragraphs": [
+        "Learning how to prep cards for PSA grading starts with ruthless triage before touching a sleeve. PSA Gem Mint 10 standards require 55/45 or better front centering and 75/25 on the back. On a standard 63.5 × 88.9 mm card with 4.0 mm of total left-and-right border width, 55/45 allows at most 1.8 mm versus 2.2 mm—just a 0.4 mm variance that naked-eye checks routinely miss.",
+        "Once centering passes, inspect surface gloss, edges, and corners at an oblique angle under bright white LED light. A dual-lens tool like the JARLINK LED Jewelers Loupe (30x primary and 60x secondary lenses) exposes hairline print lines, factory roller tracks, micro-dimples, and foil silvering invisible under flat room lighting. Catching one 2 mm crease on Prizm or holofoil stock saves $15 to $25 in grading fees."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Matte stocks trap skin oils in open paper pores. Wipe edges lightly only when visible dust appears, and wear powder-free nitrile gloves when prepping 20 pt glossy Chrome cards.",
+        "title": "Pro Tip: Handling Matte & Chrome Stocks"
+      },
+      "heading": "Safe Microfiber Dusting Without Triggering Alteration Rejections",
+      "id": "safe-microfiber-dusting-without-alteration",
+      "paragraphs": [
+        "Factory card stock arrives coated in paper dust, cutting debris, and static lint from booster wrappers. Before inserting a card into fresh polypropylene, sweep debris gently from center toward the edges using a clean, dry optical microfiber cloth. Never scrub in circles; circular pressure grinds grit into gloss coatings and leaves permanent hairline swirl scratches.",
+        "Keep moisture, breath condensation, glass sprays, and polishes away from your prep mat. PSA graders check under UV and magnification for chemical residue, lifted gloss, and fiber swelling, returning treated cards unencapsulated as 'Altered' with no refund. Dedicated dry microfiber cloths washed without fabric softener—or disposable dry lens tissues swapped every five cards—keep your PSA prep workflow contaminant-free."
+      ]
+    },
+    {
+      "bullets": [
+        "20-card pack math: 1 pack of 100 penny sleeves (80 spare) + 1 pack of 50 Card Saver 1s (30 spare).",
+        "For 55–130 pt patch cards, use 69 × 92 mm thick sleeves and Card Saver IV holders instead.",
+        "Skip sticky pull-tabs inside pockets; adhesive migrates onto card backs in hot transit."
+      ],
+      "heading": "Archival Penny Sleeving & Cardboard Gold Card Saver 1 Fit",
+      "id": "archival-sleeving-and-card-saver-1-fit",
+      "paragraphs": [
+        "Smart collectors separate everyday toploaders, grading protection, and archival storage standards. While rigid 35 pt toploaders work well for shelf display, PSA requires flexible semi-rigid holders because graders slice their sides open cleanly without scraping card edges during removal. Standard 66 × 91 mm penny sleeves made from 2 mil (50-micron) acid-free, PVC-free polypropylene block plasticizer migration and cushion surfaces inside the stiffer outer sleeve.",
+        "The submission benchmark is the Cardboard Gold Card Saver 1, measuring 84.1 × 123.8 mm (3-5/16 × 4-7/8 inches) with a 12.7 mm (1/2 inch) lip and 9 mil gauge. That 111.1 mm pocket holds a sleeved 63.5 × 88.9 mm card securely without corner pinch. Flex the Card Saver 1 gently with two fingers before guiding your sleeved card straight down."
+      ]
+    },
+    {
+      "bullets": [
+        "Cut two rigid corrugated cardboard backers to 102 × 140 mm (4 × 5.5 inches) so the 12.7 mm Card Saver 1 lip stays recessed.",
+        "Bind the cardboard sandwich with low-tack blue painter's tape rather than tight rubber bands that pinch edges.",
+        "Pack inside a 152 × 102 × 102 mm (6 × 4 × 4 inch) outer carton with 50 mm of bubble wrap on all sides."
+      ],
+      "heading": "Submission Stack Math & Box-Insert Fit Realities",
+      "id": "stack-math-and-box-insert-fit-realities",
+      "paragraphs": [
+        "Once cards sit in Card Saver 1 holders, real-world box-insert fit realities surprise many first-time submitters. Standard deck boxes and narrow BCW storage lanes measure 70 to 76 mm wide internally—too narrow for an 84.1 mm Card Saver 1. Forcing semi-rigids into tight lanes warps the vinyl lip and bows 12–16 pt cardstock before reaching the courier.",
+        "Calculate exact stack height before picking a shipping box. Each 16 pt card in a 2 mil penny sleeve and 9 mil Card Saver 1 measures roughly 1.05 mm thick (1.15 mm for 20 pt Chrome). A 20-card submission forms a 21 to 23 mm brick, whereas a 100-card bulk order builds a 105 to 115 mm stack requiring a 4-inch-wide (102 mm) graded-card box."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. PSA strongly discourages rigid 35 pt toploaders and magnetic One-Touch cases because cards can slide out into the top seam during shipping or suffer edge chipping when pulled out by graders. Cardboard Gold Card Saver 1 holders (84.1 × 123.8 mm, 9 mil) apply light, uniform tension to lock cards in place while allowing PSA staff to cut the semi-rigid sides safely during intake without risking surface scratches.",
+      "question": "Can I submit cards to PSA in 35 pt rigid toploaders instead of Card Saver 1 holders?"
+    },
+    {
+      "answer": "No—PSA explicitly advises against sticky pull-tabs, tape flags, or Post-it strips inside semi-rigid holders. Warm mail trucks soften weak adhesives, causing residue to smear onto penny sleeves or raw card borders, and PSA graders cut Card Saver 1 edges open rather than yanking tight sleeves upward. Instead, follow a clean how to prep cards for PSA grading guide using bare 66 × 91 mm PVC-free penny sleeves inside properly sized semi-rigids.",
+      "question": "Should I attach sticky pull-tabs to penny sleeves in my PSA prep workflow?"
+    },
+    {
+      "answer": "For a standard 20-card PSA order, buy one 100-count pack of 66 × 91 mm PVC-free penny sleeves and one 50-count pack of Cardboard Gold Card Saver 1 holders. That leaves 80 spare penny sleeves and 30 spare Card Saver 1s for future submissions or immediate swaps if a holder arrives warped or develops dust specks. Stacked together with two 3 mm corrugated backers, 20 prepped cards measure roughly 28 mm thick.",
+      "question": "How many Card Saver 1 holders and penny sleeves do I need for a 20-card PSA bulk submission?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-to-remove-a-stuck-card-from-a-toploader-safely",
+    "best-35pt-toploaders-for-trading-cards",
+    "best-magnetic-one-touch-card-holders",
+    "best-thick-relic-and-patch-card-toploaders",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Cardboard Gold Card Saver 1",
+    "JARLINK LED Jewelers Loupe"
+  ]
+}

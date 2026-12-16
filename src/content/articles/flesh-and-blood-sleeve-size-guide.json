@@ -1,0 +1,174 @@
+{
+  "id": 97,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "flesh-and-blood-sleeve-size-guide",
+  "primaryKeyword": "flesh and blood card sleeve size",
+  "secondaryKeywords": [
+    "flesh and blood card sleeve size chart",
+    "flesh and blood card sleeve size guide",
+    "63×88 mm · cold foil care",
+    "tcg card sleeves archival"
+  ],
+  "title": "Flesh and Blood TCG Sleeve Size & Equipment Rules",
+  "metaDescription": "Standard 63×88 mm sleeve rules for Classic Constructed 80-card lists, Cold Foil heroes, and distinct equipment oversleeves.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "wordCount": 1228,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm · Cold Foil Care",
+  "directAnswer": "Flesh and Blood TCG cards measure standard 63×88 mm (2.48×3.46 inches), requiring 64×89 mm archival inner sleeves and 66×91 mm outer sleeves. One 100-count box of Dragon Shield Dual Matte covers an entire 81-card Classic Constructed pool with spares, while its 120-micron opaque black lining legally conceals double-faced cards and shields Cold Foils from abrasion.",
+  "keyTakeaways": [
+    "Standard Sizing: 63×88 mm cards fit 64×89 mm inner sleeves and 66×91 mm outer deck sleeves.",
+    "Zone Separation: Tournament rules allow distinct sleeves for Heroes, Weapons, and Equipment to prevent shuffle-ins.",
+    "DFC Opacity: Main-deck Invoke, Figment, and Transcend cards require fully opaque sleeves like Dragon Shield Dual Matte.",
+    "Cold Foil Armor: Pair PVC-free top-loading inner sleeves with 69×94 mm Dragon Shield Outer Sleeves on board-facing Legendary gear."
+  ],
+  "comparisonTable": {
+    "caption": "Flesh and Blood TCG Sleeve Sizing, Pack Math, and Box Fit",
+    "headers": [
+      "Setup / Format",
+      "Sleeve Layers (mm)",
+      "Pool Count",
+      "Packs Needed",
+      "Stack Height",
+      "Box Fit"
+    ],
+    "rows": [
+      [
+        "Classic Constructed (Single)",
+        "66×91 mm (2.60×3.58 in)",
+        "81 (1 Hero + 80)",
+        "1× 100-ct Dual Matte",
+        "~44 mm",
+        "80+ / 100+"
+      ],
+      [
+        "Classic Constructed (Double)",
+        "64×89 + 66×91 mm",
+        "81 (1 Hero + 80)",
+        "1× 100 Inner + 1× 100 Dual Matte",
+        "~52 mm",
+        "100+ Wide"
+      ],
+      [
+        "Blitz (Double-Sleeved)",
+        "64×89 + 66×91 mm",
+        "52 (Hero + 40 + 11)",
+        "1× 100 Inner + 1× 100 Dual Matte",
+        "~34 mm",
+        "80+ Standard"
+      ],
+      [
+        "Blitz Art Deck (Triple)",
+        "64×89 + 66×91 + 69×94 mm",
+        "52 (Hero + 40 + 11)",
+        "1× Inner + 1× Art + 1× 60 Outer",
+        "~46 mm",
+        "100+ Standard"
+      ],
+      [
+        "Hero & Cold Foil Equipment",
+        "64×89 + 66×91 + 69×94 mm",
+        "12–16 Arena Cards",
+        "1× 60-ct Outer (3–4 decks)",
+        "~14 mm",
+        "Token / Side Tray"
+      ],
+      [
+        "Limited (Draft / Sealed)",
+        "66×91 mm (Single)",
+        "30–45 + Hero",
+        "1× 50-ct or shared 100-ct",
+        "~24 mm",
+        "60+ / 80+"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Archival Inner Sleeve (64×89 mm / 2.52×3.50 in): 50 microns per face (0.10 mm total), sealing the top edge against moisture.",
+        "Primary Deck Sleeve (66×91 mm / 2.60×3.58 in): 120 microns per face (0.24 mm total) in Dragon Shield Dual Matte, providing rigid shuffle snap.",
+        "Oversleeve Guard (69×94 mm / 2.72×3.70 in): 120 microns per face (0.24 mm total) in Dragon Shield Outer Sleeves, shielding 66×91 mm art or standard sleeves."
+      ],
+      "heading": "Flesh and Blood Card Size and Sleeve Layer Tolerances",
+      "id": "flesh-and-blood-card-dimensions",
+      "paragraphs": [
+        "Every Flesh and Blood TCG card uses the standard 63×88 mm (2.48×3.46 inch) trading card cut on 0.30 mm (~12 pt) cardstock. Your primary gaming sleeve should measure 66×91 mm (2.60×3.58 inches), leaving a 3 mm top lip that shields card edges from thumbwear and scuffing during mash shuffles.",
+        "Competitive players combine up to three polypropylene layers depending on whether a card shuffles into the deck or remains in the arena:"
+      ]
+    },
+    {
+      "callout": {
+        "body": "Standard single-layer yellow, white, or pastel sleeves often fail deck checks with double-faced cards. Dragon Shield Dual Matte embeds a black interior backing behind every exterior shade, preventing card-back bleed on Transcend and Invoke lists.",
+        "title": "Dual Matte Opacity for DFCs"
+      },
+      "heading": "Equipment Zones, Hero Sleeves, and Double-Faced Cards",
+      "id": "equipment-and-dfc-tournament-rules",
+      "paragraphs": [
+        "Flesh and Blood divides your registered pool into your main deck (minimum 60 cards in Classic Constructed, 40 in Blitz) and your arena cards (Hero, Weapons, Equipment, and Tokens). Legend Story Studios tournament rules permit different sleeves on arena cards because they never enter the deck. Players intentionally use contrasting colors, clear mini-snaps, or Dragon Shield Outer Sleeves on equipment so Legendary pieces never accidentally shuffle into the pitch stack.",
+        "Double-faced cards (DFCs) in your main deck—such as Illusionist Invoke dragons, Figment angels, Demi-Heroes, and Mistveil Transcend cards—require 100% opaque sleeves during deck checks. Otherwise, you must run checklist placeholders inside your main-deck sleeves and keep clear-sleeved DFCs outside the deck."
+      ]
+    },
+    {
+      "bullets": [
+        "Avoid tight side-loading inner sleeves on Cold Foils; lateral weld seams can drag dust across exposed metallic text boxes.",
+        "Store bindered Cold Foils in side-loading polypropylene pages rather than bare toploaders to block settling dust.",
+        "Swap hazy Dragon Shield Outer Sleeves before major events so judges verify card condition cleanly."
+      ],
+      "heading": "Cold Foil Protection and Archival Storage Care",
+      "id": "cold-foil-archival-care",
+      "paragraphs": [
+        "Unlike full-sheet Rainbow Foils that curl in humid rooms, Flesh and Blood Cold Foils stamp metallic foil directly onto cardstock before ink printing. While Cold Foils resist pringling, exposed metallic surfaces scratch quickly against grit. Always choose 100% acid-free, PVC-free polypropylene sleeves; vinyl or PVC binder sheets leach plasticizers that haze metallic finishes.",
+        "For Cold Foil equipment like Fyendal's Spring Tunic or Crown of Providence that stays face-up every turn, pair a top-loading 64×89 mm inner sleeve with a 66×91 mm sleeve, then add a 69×94 mm Dragon Shield Outer Sleeve to block playmat friction and fingernail nicks."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Press newly double-sleeved Classic Constructed decks under a flat hardcover book overnight to expel trapped air before loading a 100+ box. Skip triple-sleeving 80-card CC main decks with Dragon Shield Outer Sleeves; at ~71 mm thick, they outgrow 100+ boxes and become awkward to shuffle.",
+        "title": "Degassing & Triple-Sleeving Limits"
+      },
+      "heading": "Pack Math and Deck Box Insert Tolerances",
+      "id": "pack-math-and-deck-box-fit",
+      "paragraphs": [
+        "Accurate pack math avoids mid-event sleeve mismatches. One 100-count box of Dragon Shield Dual Matte covers an 81-card Classic Constructed pool (1 Adult Hero plus 80 cards) with 19 exact-lot spares for split corners. In Blitz, one 100-count box covers a 52-card pool with 48 spares, while one 60-count pack of Dragon Shield Outer Sleeves protects an entire art-sleeved Blitz deck or four separate CC equipment suites.",
+        "Internal deck box clearance depends on air compression. An 81-card double-sleeved CC pool compresses to ~52 mm—fitting snugly inside 100+ boulders and towers—but freshly sleeved decks trap air and swell past 60 mm, crushing corners against narrow dividers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Under Flesh and Blood tournament rules, your Hero, Weapons, Equipment, and tokens never enter your main deck and may use distinct sleeve colors, clear sleeves, or rigid holders. Competitive players intentionally separate these zones using contrasting sleeves or Dragon Shield Outer Sleeves so Legendary equipment never accidentally shuffles into the pitch stack. Every card starting in your main deck or inventory, however, must match identically.",
+      "question": "Can my Hero and equipment use different sleeves than my Flesh and Blood deck?"
+    },
+    {
+      "answer": "Yes. Dragon Shield Dual Matte sleeves feature a pigmented black interior layer laminated behind the colored exterior, providing complete opacity during deck checks. That matters if you play double-faced Transcend, Invoke, or Figment cards directly in your main deck. Standard single-layer light sleeves often allow card backs to bleed through under bright tournament lights, whereas Dual Matte keeps lighter colors like Peach or Snow tournament-legal without checklist proxies.",
+      "question": "Do Dragon Shield Dual Matte sleeves hide double-faced Flesh and Blood cards?"
+    },
+    {
+      "answer": "Double-sleeving with a 64×89 mm top-loading inner sleeve inside a 66×91 mm standard sleeve works well for main-deck Cold Foils, while triple-sleeving excels on your equipment bench. Sliding a 69×94 mm Dragon Shield Outer Sleeve over your Hero, Weapons, and Legendary armor blocks table grit, fingernail nicks, and tapping wear. Reserve triple-sleeving for arena cards or 40-card Blitz art decks, since triple-sleeved 80-card decks are too thick to shuffle easily.",
+      "question": "Should I double-sleeve or triple-sleeve Cold Foil equipment cards?"
+    },
+    {
+      "answer": "One 100-count box of Dragon Shield Dual Matte sleeves covers an entire 81-card Classic Constructed pool—1 Adult Hero plus up to 80 equipment, weapon, and deck cards—leaving 19 matching spares for split corners. If you double-sleeve, pair that with one 100-count pack of 64×89 mm inner sleeves. Add one 60-count pack of Dragon Shield Outer Sleeves to triple-sleeve your Hero, Weapons, and Equipment across multiple decks.",
+      "question": "How many Dragon Shield boxes do I need for a Classic Constructed deck?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "Dragon Shield Outer Sleeves"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 181,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "card-sleeve-thickness-microns-vs-mil-explained",
+  "primaryKeyword": "card sleeve thickness microns vs mil",
+  "secondaryKeywords": [
+    "card sleeve thickness microns vs mil chart",
+    "card sleeve thickness microns vs mil guide",
+    "40–120 μm · 1.6–4.7 mil",
+    "tcg card sleeves archival"
+  ],
+  "title": "Card Sleeve Thickness Explained: Microns (μm) vs. Mil",
+  "metaDescription": "Exact conversion between 40μm, 60μm, 100μm, and 120μm sleeves and how film thickness affects shuffle feel, splitting, and stack height.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "wordCount": 1201,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "40–120 μm · 1.6–4.7 mil",
+  "directAnswer": "Card sleeve thickness is measured per single wall in microns (μm) or thousandths of an inch (mil), where 1 mil equals 25.4 μm. Sleeves span 40 to 120 μm (1.6–4.7 mil), adding 0.08 to 0.24 mm per card across both walls. Across 100 standard 63 × 88 mm cards, sleeve gauge expands stack height from about 39 mm to 56 mm.",
+  "keyTakeaways": [
+    "1 mil equals 25.4 microns (μm); standard 40–120 μm sleeves convert to 1.6–4.7 mil per wall.",
+    "A card sleeve doubles its rated wall thickness on stack height because plastic covers both faces.",
+    "Sleeve Kings 60-Micron packs include 110 sleeves, giving board gamers a 10% buffer for tight inserts.",
+    "Dragon Shield Matte 120μm sleeves maximize split resistance, pushing 100-card decks toward 55–63 mm."
+  ],
+  "comparisonTable": {
+    "caption": "Card Sleeve Thickness Microns vs. Mil Chart (100-Card Deck Stack Math)",
+    "headers": [
+      "Gauge Tier",
+      "Microns (μm)",
+      "Mil",
+      "Per Card (2 Walls)",
+      "100-Card Stack*",
+      "Example Sleeve"
+    ],
+    "rows": [
+      [
+        "Penny / Inner",
+        "40 μm",
+        "1.6 mil",
+        "0.08 mm",
+        "~39 mm",
+        "Standard 40 μm penny sleeve"
+      ],
+      [
+        "Board Game",
+        "60 μm",
+        "2.4 mil",
+        "0.12 mm",
+        "~43 mm",
+        "Sleeve Kings 60-Micron (110/pack)"
+      ],
+      [
+        "Mid-Weight",
+        "80 μm",
+        "3.1 mil",
+        "0.16 mm",
+        "~47 mm",
+        "Classic 80 μm glossy sleeve"
+      ],
+      [
+        "Heavy Matte",
+        "100 μm",
+        "3.9 mil",
+        "0.20 mm",
+        "~51 mm",
+        "100 μm matte TCG sleeve"
+      ],
+      [
+        "Tournament",
+        "120 μm",
+        "4.7 mil",
+        "0.24 mm",
+        "~55 mm",
+        "Dragon Shield Matte 120μm (100/pack)"
+      ],
+      [
+        "Double-Sleeved",
+        "40 + 120 μm",
+        "1.6 + 4.7 mil",
+        "0.32 mm",
+        "~63 mm",
+        "Perfect-fit + Dragon Shield Matte 120μm"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Formula: Multiply mil by 25.4 for microns, or divide microns by 25.4 for mil.",
+        "Card baseline: Standard 63 × 88 mm TCG stock measures ~0.31 mm (310 μm or 12 pt)."
+      ],
+      "heading": "Microns (μm) vs. Mil: How Sleeve Gauge Is Measured",
+      "id": "microns-vs-mil-measurement-basics",
+      "paragraphs": [
+        "Understanding card sleeve thickness microns vs mil starts with separating two units that sound alike but represent different scales. A micron (μm) equals 0.001 millimeters and serves as the metric benchmark across European and Asian sleeve factories. A mil equals 0.001 inches—commonly used on North American industrial film specs—and converts at exactly 25.4 microns per mil.",
+        "Retail labels state single-wall thickness, meaning one sheet of plastic before two layers are welded into a pocket. Sleeving a card in 100 μm plastic puts 100 μm over both the face and back, adding 200 μm (0.20 mm) per card. Checking our card sleeve thickness microns vs mil chart prevents miscalculating box capacity when upgrading from 40–120 μm · 1.6–4.7 mil options."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Before buying bulk sleeves for a 300-card board game, measure the retail insert well in millimeters. At 60 μm, 100 cards expand from 31 mm to ~43 mm; at 120 μm, that same stack hits ~55 mm and rarely fits molded game trays.",
+        "title": "Pack Math & Insert Check"
+      },
+      "heading": "Thickness Tiers: Penny, Board Game, and Tournament Sleeves",
+      "id": "card-sleeve-thickness-tiers-explained",
+      "paragraphs": [
+        "At 40 μm (1.6 mil), penny sleeves and tight inner sleeves block fingerprints and binder abrasion but buckle during mash shuffles. Stepping up to 60 μm (2.4 mil) crosses the threshold for frequent tabletop play: Sleeve Kings 60-Micron packs add 50% more plastic per wall than penny sleeves and include 110 sleeves per pack, giving board gamers a built-in 10% buffer for split welds or promo cards.",
+        "Competitive TCG players generally prefer 100–120 μm (3.9–4.7 mil) outer sleeves for aggressive tournament shuffling. Heavy models like Dragon Shield Matte 120μm pair 4.7-mil polypropylene with a textured matte back that stops corner dog-earing, improves shuffle grip, and blocks light bleed on double-faced cards. While 100-count packs fit exact Commander decks, consider keeping a spare pack handy for sudden corner creases."
+      ]
+    },
+    {
+      "bullets": [
+        "60-card deck in 60 μm sleeves: ~26 mm pressed height (fits slim snap cases).",
+        "60-card deck in 120 μm sleeves: ~33 mm pressed height (fits standard 80+ deck boxes).",
+        "100-card double-sleeved (40 + 120 μm): ~63–70 mm (requires an oversized 100+ Commander box)."
+      ],
+      "heading": "Stack Height Math and Double-Sleeving Realities",
+      "id": "stack-height-and-double-sleeving-math",
+      "paragraphs": [
+        "Card sleeve thickness compounds quickly across 60-card and 100-card decks. One hundred unsleeved 12-point TCG cards stack roughly 31 mm high. Sleeving them in 60 μm plastic (0.12 mm per card) produces a 43 mm stack, whereas 120 μm sleeves (0.24 mm per card) raise the pressed stack to 55 mm—already squeezing past standard 50 mm dividers.",
+        "Fresh sleeves also trap microscopic air cushions that inflate height by 15% to 25% until pressed overnight under a heavy book. Double-sleeving a 100-card Commander deck with a 40 μm inner sleeve inside Dragon Shield Matte 120μm adds 0.32 mm of film per card, pushing pressed height to ~63 mm and unpressed height near 70 mm."
+      ]
+    },
+    {
+      "heading": "Archival Chemistry and Choosing the Right Gauge",
+      "id": "archival-safety-and-format-selection",
+      "paragraphs": [
+        "When evaluating tcg card sleeves archival longevity, plastic formulation matters far more than raw micron count. Thick vinyl sleeves containing polyvinyl chloride (PVC) or migrating plasticizers slowly turn tacky and lift foil ink regardless of gauge. For permanent preservation, verify every sleeve—from 40 μm inner layers to 120 μm outer shells—is 100% PVC-free, acid-free cast polypropylene (CPP) or biaxially oriented polypropylene (BOPP).",
+        "Choosing the right gauge in this card sleeve thickness microns vs mil guide comes down to handling frequency and storage geometry. Use 40 μm archival inner sleeves for tight nine-pocket binder pages or grading prep, 60 μm sleeves like Sleeve Kings 60-Micron for multi-deck board games, and 100–120 μm matte sleeves for weekly tournament shuffling."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "A 120-micron rating almost always measures a single wall of plastic, not the combined front and back. When a card sits inside a 120 μm sleeve such as Dragon Shield Matte 120μm, it is covered by 120 μm on the face and 120 μm on the back, adding 240 μm (0.24 mm or 9.4 mil) per card. Always double the package's micron rating when calculating total deck height.",
+      "question": "Does a 120-micron card sleeve measure 120 μm total or per side?"
+    },
+    {
+      "answer": "Yes, 60-micron (2.4 mil) sleeves are durable enough for regular board game sessions and casual TCG play. Compared with 40-micron penny sleeves, 60-micron polypropylene offers noticeably stiffer edges and far stronger side welds that resist splitting during gentle mash shuffles. For example, Sleeve Kings 60-Micron packs hold up well across multi-hour campaigns while keeping 100-card stack height near 43 mm. Only competitive players who aggressively riffle- or mash-shuffle weekly typically require 100–120 μm sleeves.",
+      "question": "Are 60-micron sleeves thick enough for regular shuffling?"
+    },
+    {
+      "answer": "Double-sleeving adds four plastic walls per card: two from the inner perfect-fit sleeve (typically 40–50 μm) and two from the outer sleeve (100–120 μm). Using a 40 μm inner sleeve inside a 120 μm outer sleeve adds 320 μm (0.32 mm) of film per card, bringing 100 standard 0.31 mm cards to about 63 mm pressed—or nearly 70 mm right after sleeving. Plan on an oversized 100+ deck box with at least 68 mm of internal depth.",
+      "question": "How much height does double-sleeving add to a 100-card Commander deck?"
+    },
+    {
+      "answer": "Thicker sleeves protect better against dents, edge dings, and bending, but thickness alone does not guarantee archival safety. Chemical stability is what prevents ink transfer and foil clouding over time. Always verify that any sleeve—whether a 40 μm penny sleeve or a 120 μm tournament sleeve—is 100% PVC-free and acid-free polypropylene or polyester. For long-term binder or box storage, a clean 40–60 μm archival inner sleeve inside a rigid toploader or binder page offers equal chemical safety without bulk.",
+      "question": "Are thicker card sleeves better for long-term archival storage?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Matte 120μm",
+    "Sleeve Kings 60-Micron"
+  ]
+}

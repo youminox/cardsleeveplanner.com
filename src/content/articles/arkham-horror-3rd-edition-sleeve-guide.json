@@ -1,0 +1,177 @@
+{
+  "id": 289,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "arkham-horror-3rd-edition-sleeve-guide",
+  "primaryKeyword": "arkham horror 3rd edition sleeve size",
+  "secondaryKeywords": [
+    "arkham horror 3rd edition sleeve size chart",
+    "arkham horror 3rd edition sleeve size guide",
+    "449 base cards · 2 sizes",
+    "board game sleeves archival"
+  ],
+  "title": "Arkham Horror 3rd Edition Card Sleeve Size & Count Guide",
+  "metaDescription": "229 Standard American (57.5×89 Green) + 220 Mini American (41×63 Yellow) counts for Base plus Dead of Night and Under Dark Waves.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-08-02",
+  "publishedAt": "2027-08-02",
+  "updatedAt": "2027-08-02",
+  "wordCount": 1486,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "449 Base Cards · 2 Sizes",
+  "directAnswer": "Arkham Horror 3rd Edition contains 449 base cards in 2 sizes: 264 Standard USA cards (57.5x89mm / 2.26x3.50 in) and 185 Mini USA cards (41x63mm / 1.61x2.48 in). Using 110-count 60-micron packs—like Sleeve Kings Standard USA 57.5x89mm and Sleeve Kings Mini USA 41x63mm—requires 3 Standard USA packs and 2 Mini USA packs (5 packs total).",
+  "keyTakeaways": [
+    "449 base cards · 2 sizes: 264 Standard USA (57.5 × 89 mm) and 185 Mini USA (41 × 63 mm) cards.",
+    "Optimal pack math: 5 total packs of Sleeve Kings (3 Standard USA + 2 Mini USA at 110 sleeves/pack) leave 101 spares.",
+    "Avoid 56 × 87 mm \"Standard USA\" sleeves; FFG's 57 mm wide cards bow unless housed in true 57.5 × 89 mm (or 59 × 91 mm) sleeves.",
+    "60-micron archival polypropylene adds ~63 mm of linear deck height across 449 cards, whereas 100-micron sleeves add ~108 mm and force an insert swap."
+  ],
+  "comparisonTable": {
+    "caption": "Arkham Horror 3rd Edition Sleeve Size Chart, Pack Math & Stack Height (449 Base Cards · 2 Sizes)",
+    "headers": [
+      "Card Category / Spec",
+      "Dimensions (mm / in)",
+      "Base Count",
+      "60µm Packs (110/pk)",
+      "100µm Packs (50/pk)",
+      "Fit & Storage Notes"
+    ],
+    "rows": [
+      [
+        "Standard USA Decks (Events, Encounters, Headlines, Monsters, Anomalies, Archive, Reference)",
+        "57.5 × 89 mm (2.26\" × 3.50\")",
+        "264 cards",
+        "3 packs (330 sleeves)",
+        "6 packs (300 sleeves)",
+        "Use Sleeve Kings Standard USA 57.5x89mm; avoids 56 mm seam pinch"
+      ],
+      [
+        "Mini USA Decks (Assets, Items, Spells, Allies, Conditions, Starting, Special)",
+        "41 × 63 mm (1.61\" × 2.48\")",
+        "185 cards",
+        "2 packs (220 sleeves)",
+        "4 packs (200 sleeves)",
+        "Use Sleeve Kings Mini USA 41x63mm; tighter fit than 44 × 68 mm Mini Euro"
+      ],
+      [
+        "Total Base Game Coverage",
+        "2 Sizes Combined",
+        "449 cards",
+        "5 packs (550 sleeves)",
+        "10 packs (500 sleeves)",
+        "101 spare sleeves (110/pk) vs. 51 spares (50/pk)"
+      ],
+      [
+        "Unsleeved Stack Height (~0.31 mm stock)",
+        "—",
+        "449 cards",
+        "~139 mm linear",
+        "~139 mm linear",
+        "Fits stock folded cardboard trench insert with room for tokens"
+      ],
+      [
+        "Sleeved Stack Height (60µm Medium Gauge)",
+        "+0.14 mm / card",
+        "449 cards",
+        "~202 mm linear",
+        "—",
+        "+45% height; fits base box using slim tuck boxes or foamcore"
+      ],
+      [
+        "Sleeved Stack Height (100µm Heavy Gauge)",
+        "+0.24 mm / card",
+        "449 cards",
+        "—",
+        "~247 mm linear",
+        "+78% height; exceeds base insert and requires expansion or tray box"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Standard USA (57.5 × 89 mm / 2.26\" × 3.50\"): 264 cards covering Events, Neighborhood Encounters, Headlines, Monsters, Anomalies, Archive (Codex), and Player Reference cards.",
+        "Mini USA (41 × 63 mm / 1.61\" × 2.48\"): 185 cards covering Items, Spells, Allies, Conditions, Starting equipment, and Special asset cards.",
+        "Unsleeved cardboard components: 12 Investigator sheets, 4 Scenario sheets, and 5 double-sided Neighborhood tiles do not take card sleeves."
+      ],
+      "heading": "Arkham Horror 3rd Edition Sleeve Size Chart & Card Breakdown",
+      "id": "arkham-horror-3rd-edition-sleeve-size-chart-and-breakdown",
+      "paragraphs": [
+        "Planning protection for Fantasy Flight Games' third edition starts with a clear inventory: 449 base cards · 2 sizes. Every shuffled gameplay deck and reference deck splits cleanly between Standard USA (57.5 × 89 mm) and Mini USA (41 × 63 mm), while Investigator and Scenario sheets sit on heavy die-cut cardboard outside your sleeve budget.",
+        "The primary arkham horror 3rd edition sleeve size pitfall happens in the Standard USA category. Several brands sell \"Standard USA\" sleeves cut to 56 × 87 mm, which is 1 mm narrower than Fantasy Flight's 57 mm card stock. Forcing these cards into 56 mm sleeves pinches the edges and warps the deck; choosing true 57.5 × 89 mm sleeves—such as Sleeve Kings Standard USA 57.5x89mm—keeps corners flat and weld seams stress-free."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Label and bag your 101 leftover sleeves from the 5-pack Sleeve Kings bundle. Every official Arkham Horror 3rd Edition expansion (Dead of Night, Under Dark Waves, and Secrets of the Order) uses the exact same 57.5 × 89 mm and 41 × 63 mm cuts, letting those 66 Standard and 35 Mini spares immediately subsidize your next box.",
+        "title": "Collector Pro-Tip: Carry Your Spares Into Expansions"
+      },
+      "heading": "Exact Pack Math: 110-Count vs. 50-Count Sleeve Economics",
+      "id": "exact-pack-math-110-count-vs-50-count-sleeve-economics",
+      "paragraphs": [
+        "Pack count dictates both cost per card and spare-sleeve headroom. Using 110-count packs—specifically Sleeve Kings Standard USA 57.5x89mm (SKS-8808) for the 264 larger cards and Sleeve Kings Mini USA 41x63mm (SKS-8801) for the 185 smaller cards—requires 3 Standard packs (330 sleeves) and 2 Mini packs (220 sleeves). Five packs total cover all 449 cards and leave 101 spares.",
+        "By comparison, traditional 50-count premium packs require 6 Standard packs (300 sleeves) and 4 Mini packs (200 sleeves)—10 packs total for roughly half the spare buffer. Because Neighborhood Encounter and Mythos Event decks undergo heavy shuffling during three-hour scenarios, keeping 66 Standard spares on hand prevents mid-campaign color mismatches if a seam splits."
+      ]
+    },
+    {
+      "bullets": [
+        "Choose 60 microns when sleeving the full 449-card pool, keeping cards in the base box, and minimizing stack slide on the table.",
+        "Choose 100 microns only if you strongly prefer stiff, heavy-wall card feel and already plan to house the game in an aftermarket wooden organizer."
+      ],
+      "heading": "Board Game Sleeves Archival Guide: 60 Microns vs. 100 Microns",
+      "id": "board-game-sleeves-archival-guide-60-microns-vs-100-microns",
+      "paragraphs": [
+        "From a board game sleeves archival standpoint, material chemistry matters more than raw thickness. Always verify 100% virgin polypropylene that is acid-free and PVC-free; cheap vinyl sleeves leach plasticizers over time, clouding and sticking to Arkham Horror's deep black and crimson ink borders. Both 60-micron and 100-micron polypropylene films protect ink and edges for decades.",
+        "At the table, however, 60-micron medium-gauge sleeves outperform 100-micron heavy sleeves for Arkham Horror 3rd Edition. Fresh 100-micron sleeves trap air pockets that turn 40-card Neighborhood Encounter and Event decks into slick, leaning stacks that topple when drawn. Sixty-micron film compresses faster, mash-shuffles cleanly, and reduces overhead glare on dark flavor text."
+      ]
+    },
+    {
+      "heading": "Box Insert Fit Realities & Expansion Storage",
+      "id": "box-insert-fit-realities-and-expansion-storage",
+      "paragraphs": [
+        "Fantasy Flight's 295 × 295 × 70 mm base box ships with a folded cardboard trench insert running down the center. Unsleeved, the 449 cards measure roughly 139 mm in combined linear thickness and sit comfortably inside that trench alongside the token bag, dice, and cardboard standees.",
+        "Once sleeved, insert geometry changes fast. Sixty-micron sleeves add ~0.14 mm per card, expanding total stack height by ~45% to ~202 mm; removing the cardboard insert and switching to two-row tuck boxes or foamcore dividers keeps everything inside the original box with zero lid lift. Heavy 100-micron sleeves add ~0.24 mm per card (~247 mm total stack height), leaving too little clearance for the 5 neighborhood tiles and rulebooks without moving cards into an expansion box."
+      ]
+    },
+    {
+      "heading": "Sizing Pitfalls: Avoiding Mini Euro & Narrow USA Mismatches",
+      "id": "sizing-pitfalls-avoiding-mini-euro-and-narrow-usa-mismatches",
+      "paragraphs": [
+        "Two common ordering mistakes show up repeatedly in any arkham horror 3rd edition sleeve size guide. First, never substitute 44 × 68 mm Mini European sleeves for 41 × 63 mm Mini USA sleeves; the extra 3 mm of width and 5 mm of height let small Item and Spell cards slide diagonally inside the sleeve during mash shuffles. Second, double-check that Standard USA packs list 57.5 × 89 mm (or 59 × 91 mm outer) rather than 56 × 87 mm.",
+        "Finally, avoid skipping the double-sided Archive (Codex) cards or Player Reference cards to save half a pack. Archive cards are flipped every scenario turn during narrative branching, and Reference cards absorb constant table contact; sleeving all 449 cards in crystal-clear polypropylene keeps every deck uniform and ready for replay."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "You need 449 sleeves for the base game: 264 Standard USA (57.5 × 89 mm) and 185 Mini USA (41 × 63 mm). Buying 110-count packs such as Sleeve Kings Standard USA 57.5x89mm and Sleeve Kings Mini USA 41x63mm takes 3 Standard packs and 2 Mini packs (5 packs total). That delivers 550 sleeves upfront, leaving 101 spares for split corners or future expansion decks.",
+      "question": "How many total sleeves do I need for Arkham Horror 3rd Edition?"
+    },
+    {
+      "answer": "Yes, if you remove the stock cardboard trench insert and choose 60-micron sleeves. At 60 microns, the 449 base cards expand by roughly 45% (from ~139 mm to ~202 mm of linear stack height), fitting comfortably inside the original box using slim deck boxes or foamcore dividers with zero lid lift. Heavy 100-micron sleeves expand the stack to ~247 mm, forcing overflow storage once tiles and tokens are added.",
+      "question": "Will sleeved cards fit inside the Arkham Horror 3rd Edition base box?"
+    },
+    {
+      "answer": "Yes. All three official expansions—Dead of Night, Under Dark Waves, and Secrets of the Order—use the exact same two dimensions: 57.5 × 89 mm (Standard USA) for Events, Encounters, Headlines, Monsters, Anomalies, and Archive cards, and 41 × 63 mm (Mini USA) for Assets, Spells, Items, Allies, Conditions, and Starting equipment. Any leftover spares from your base-game Sleeve Kings packs carry straight over.",
+      "question": "Do Arkham Horror 3rd Edition expansions use the same sleeve sizes?"
+    },
+    {
+      "answer": "Yes, using crystal-clear archival polypropylene sleeves. Archive cards are double-sided and flipped repeatedly as scenarios branch, while Player Reference cards stay on the table throughout three-hour sessions where snacks, dice, and hand oils wear down dark black borders. Never put Archive or double-sided cards into opaque-backed sleeves, or you will block setup instructions and narrative text printed on the reverse side.",
+      "question": "Should I sleeve double-sided Archive and Reference cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "codenames-card-sleeve-size-guide",
+    "forest-shuffle-and-harmonies-sleeve-guide",
+    "radlands-and-mindbug-sleeve-size-guide",
+    "power-grid-and-concordia-sleeve-guide",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Sleeve Kings Mini USA 41x63mm"
+  ]
+}

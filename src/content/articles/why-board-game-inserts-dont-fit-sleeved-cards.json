@@ -1,0 +1,165 @@
+{
+  "id": 37,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "why-board-game-inserts-dont-fit-sleeved-cards",
+  "primaryKeyword": "board game inserts for sleeved cards",
+  "secondaryKeywords": [
+    "board game inserts for sleeved cards chart",
+    "board game inserts for sleeved cards guide",
+    "stack height & insert math",
+    "board game sleeves archival"
+  ],
+  "title": "Why Board Game Inserts Don't Fit Sleeved Cards (& Fixes)",
+  "metaDescription": "How 60μm vs. 100μm sleeve thickness expands deck height by 38% to 75%, plus foam-core and box-insert solutions for tight trays.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1208,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Stack Height & Insert Math",
+  "directAnswer": "Most stock board game inserts fail to fit sleeved cards because vac-form plastic wells leave only 1.5 mm to 2.0 mm of perimeter clearance and exact raw deck depth. Standard 100-micron sleeves add 0.20 mm per 12 pt card, swelling a 100-card stack from 31 mm to 51 mm before trapped air, whereas 60-micron sleeves add 0.12 mm per card (43 mm total).",
+  "keyTakeaways": [
+    "Sleeve ratings double per card: 60-micron sleeves add 0.12 mm total, while 100-micron sleeves add 0.20 mm.",
+    "Side welds and top overhangs add 2.5 mm to 4.0 mm to card width and height, jamming narrow trays.",
+    "Compressing newly sleeved stacks under weight for 24 to 48 hours removes trapped air and shrinks stack height.",
+    "Swapping bulky plastic trays for modular token boxes and foamcore lanes restores flush lid closure."
+  ],
+  "comparisonTable": {
+    "caption": "Board Game Inserts for Sleeved Cards Chart: Stack Height & Insert Math (0.31 mm Cardstock)",
+    "headers": [
+      "Sleeve Gauge (Per Wall)",
+      "Added Depth",
+      "100 Cards (Compressed)",
+      "300 Cards (Compressed)",
+      "Width/Height Gain",
+      "Insert Fit Reality"
+    ],
+    "rows": [
+      [
+        "Unsleeved (310 gsm)",
+        "0.00 mm",
+        "31.0 mm (1.22 in)",
+        "93.0 mm (3.66 in)",
+        "+0.0 mm",
+        "Factory baseline"
+      ],
+      [
+        "40-Micron Penny",
+        "+0.08 mm",
+        "39.0 mm (1.54 in)",
+        "117.0 mm (4.61 in)",
+        "+2.5 to 3.5 mm",
+        "Loose wells only; splits easily"
+      ],
+      [
+        "60-Micron Medium",
+        "+0.12 mm",
+        "43.0 mm (1.69 in)",
+        "129.0 mm (5.08 in)",
+        "+2.5 to 3.0 mm",
+        "Fits deep wells; tight width"
+      ],
+      [
+        "100-Micron Matte",
+        "+0.20 mm",
+        "51.0 mm (2.01 in)",
+        "153.0 mm (6.02 in)",
+        "+3.0 to 4.0 mm",
+        "Fails most vac-form trays"
+      ],
+      [
+        "Double (60 + 100 µm)",
+        "+0.32 mm",
+        "63.0 mm (2.48 in)",
+        "189.0 mm (7.44 in)",
+        "+3.5 to 4.5 mm",
+        "Requires custom storage"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Formula: `(0.31 mm + (2 × sleeve mm)) × card count` gives compressed stack height.",
+        "Reserve 10% to 15% extra height for newly sleeved decks filled with air pockets."
+      ],
+      "heading": "Stack Height & Insert Math: Why Micron Ratings Double",
+      "id": "stack-height-and-insert-math",
+      "paragraphs": [
+        "When planning board game inserts for sleeved cards, the biggest sizing error is reading a sleeve's micron rating as a single layer. A 100-micron sleeve wraps 0.10 mm polypropylene across both the front and back faces, adding 0.20 mm to every card. Since standard 300 gsm to 330 gsm board game cardstock measures roughly 0.31 mm (12 pt), a 100-micron sleeve boosts single-card thickness to 0.51 mm—a 64.5% vertical gain before trapped air.",
+        "Across a 54-card deck, that 0.20 mm gain adds a modest 10.8 mm. Across 300 to 500 cards in deckbuilders or expansion-heavy games, the stack height & insert math breaks stock trays completely. A 400-card unsleeved pool measures 124 mm (4.88 inches), while 100-micron sleeves push that stack to 204 mm (8.03 inches)—creating 80 mm of vertical overflow that forces lids upward."
+      ]
+    },
+    {
+      "heading": "Vac-Form Tolerances, Welded Seams, and Perimeter Fit",
+      "id": "vac-form-tolerances-and-perimeter-fit",
+      "paragraphs": [
+        "Even when a tray offers extra depth, horizontal tolerances routinely block sleeved decks. Publishers mold vac-form inserts to raw die-cut sizes—such as 63.5 x 88 mm Poker or 59 x 92 mm Standard European cards—leaving only 1.5 mm to 2.0 mm of total finger clearance. Heat-welded side seams plus a 2 mm top lip add 2.5 mm to 4.0 mm to card width and height.",
+        "Pressing sleeved cards into a narrow plastic channel causes immediate board game sleeves archival wear. Tapered tray ribs pinch welded seams, curling card corners upward and warping bottom edges. In thin-walled inserts, jammed decks also bow the tray floor upward, leaving permanent lid lift."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Freshly sleeved cards trap micro-pockets of air that inflate stack height by 15% to 20%. Before discarding a tight insert, divide sleeved decks into equal stacks, weight them under heavy hardcover books for 24 to 48 hours, and re-measure. Pressing out air drops a 100-card stack by 4 mm to 6 mm.",
+        "title": "Archival Tip: Compress Trapped Air Before Measuring Box Fit"
+      },
+      "heading": "Matching Sleeve Thickness to Tight Factory Inserts",
+      "id": "sleeve-gauge-selection-and-pack-math",
+      "paragraphs": [
+        "Sleeve wall thickness is your best lever when preserving a stock insert. Ultra-thin 40-micron penny sleeves add just 0.08 mm per card, yet their flimsy walls crease and split during shuffling. Thick 100-micron matte sleeves protect corners and shuffle cleanly, though their 0.20 mm footprint overwhelms most molded trays.",
+        "Mid-weight 60-micron polypropylene offers the ideal middle ground for cramped boxes. Using Sleeve Kings 60-Micron 110ct packs adds 0.12 mm per card—cutting stack growth by 40% versus 100-micron sleeves while resisting splits. Their 110-sleeve pack math also covers awkward 108-card or 216-card board game decks without forcing an extra pack purchase for a few leftover cards."
+      ]
+    },
+    {
+      "bullets": [
+        "Folded 300 gsm cardstock dividers or tuckboxes cut wasted interior wall thickness down to 0.5 mm.",
+        "5 mm foamcore lanes glued with PVA support 66 x 91 mm sleeved cards without corner pinch.",
+        "Storing cards sideways on their long edge drops vertical clearance needed from 92 mm to 67 mm."
+      ],
+      "heading": "Practical Fixes When Sleeved Decks Overflow",
+      "id": "non-destructive-insert-modifications",
+      "paragraphs": [
+        "When a board game inserts for sleeved cards guide confirms your tray lacks the volume for sleeved decks, small adjustments can recover space without ruining box integrity. Splitting tall draw piles across two shallow wells or relocating bagged tokens beneath the game board often frees 15 mm to 25 mm of depth.",
+        "If an insert misses by 2 mm on width, avoid trimming brittle PET plastic with a blade, which leaves sharp burrs that score sleeves. Instead, pull the vac-form tray out intact for resale storage and build slim replacements tailored to your sleeved dimensions."
+      ]
+    },
+    {
+      "heading": "Clearing Card Lanes with Modular Token Organizers",
+      "id": "modular-organizers-and-token-consolidation",
+      "paragraphs": [
+        "Factory inserts routinely waste half the box footprint on oversized, sculpted token wells. Removing that rigid plastic and consolidating chits, dice, and wooden cubes into a single organizer opens uninterrupted lanes for sleeved decks. A compact tray like the Gamegenic Token Silo fits nine removable compartments into a slim hard-shell footprint, leaving generous room beside it for sleeved cards.",
+        "Before rebuilding a box interior, consult a board game inserts for sleeved cards chart and subtract board, manual, and player-mat thickness from internal box height. Pairing dedicated card lanes with one removable token tray cuts table setup time and eliminates lid lift permanently."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Sleeving a 100-card deck printed on standard 0.31 mm cardstock increases compressed stack height from 31 mm to roughly 43 mm with 60-micron sleeves (0.12 mm added per card) or 51 mm with 100-micron matte sleeves (0.20 mm added per card). Newly sleeved stacks also trap air along the seams, temporarily adding another 4 mm to 6 mm until compressed under books for 24 to 48 hours.",
+      "question": "How much height does sleeving add to a 100-card board game deck?"
+    },
+    {
+      "answer": "You can trim vac-form inserts with flush cutters or a rotary tool, though cutting thin PET or PVC plastic often leaves jagged edges that scratch sleeve faces and splits structural ribs. If you only need 1 mm of width, heating is unreliable too. Removing the tray intact and replacing it with 5 mm foamcore lanes or cardstock tuckboxes is safer for your cards and preserves resale value.",
+      "question": "Can you cut a plastic vac-form insert to fit sleeved cards?"
+    },
+    {
+      "answer": "Yes, 60-micron polypropylene sleeves—such as Sleeve Kings 60-Micron 110ct packs—provide reliable seam strength for regular board game shuffling while adding only 0.12 mm per card. Unlike 40-micron penny sleeves that split and curl quickly, 60-micron walls hold their shape in deckbuilders and allow up to 40% more cards to fit inside tight factory wells compared to heavy 100-micron matte sleeves.",
+      "question": "Are 60-micron sleeves strong enough for frequent shuffling in tight boxes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-standard-card-game-sleeves-635x88",
+    "gamegenic-and-fantasy-flight-sleeve-color-codes-chart",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings 60-Micron 110ct",
+    "Gamegenic Token Silo"
+  ]
+}

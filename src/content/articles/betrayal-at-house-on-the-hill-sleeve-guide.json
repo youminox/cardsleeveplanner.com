@@ -1,0 +1,159 @@
+{
+  "id": 266,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "betrayal-at-house-on-the-hill-sleeve-guide",
+  "primaryKeyword": "betrayal at house on the hill sleeve size",
+  "secondaryKeywords": [
+    "betrayal at house on the hill sleeve size chart",
+    "betrayal at house on the hill sleeve size guide",
+    "2nd ed vs 3rd ed warning",
+    "board game sleeves archival"
+  ],
+  "title": "Betrayal at House on the Hill Card Sleeve Size (2nd vs 3rd Ed)",
+  "metaDescription": "Critical edition difference: 3rd Edition uses 57.5×89 mm Standard American cards while 2nd Edition uses tall 57×110 mm cards.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-07-10",
+  "publishedAt": "2027-07-10",
+  "updatedAt": "2027-07-10",
+  "wordCount": 1255,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "2nd Ed vs 3rd Ed Warning",
+  "directAnswer": "Betrayal at House on the Hill uses two incompatible sleeve sizes by edition. The 2nd Edition (80 cards) and Widow's Walk expansion (30 cards) require 57.5 x 89 mm sleeves like Sleeve Kings Standard USA 57.5x89mm or Mayday Games 57.5x89mm. The 3rd Edition (74 cards) switches to 63.5 x 88 mm Standard Poker sleeves in 60- to 100-micron polypropylene.",
+  "keyTakeaways": [
+    "2nd Edition (2010) and Widow's Walk use 57.5 x 89 mm cards; 3rd Edition (2022) uses 63.5 x 88 mm cards.",
+    "2nd Edition holds 80 cards (110 with Widow's Walk), matching one 110-count Sleeve Kings pack.",
+    "3rd Edition contains 74 cards, fitting comfortably inside one 100-count standard TCG sleeve pack.",
+    "60-micron (2.4 mil) archival polypropylene balances split resistance with stock box insert clearance."
+  ],
+  "comparisonTable": {
+    "caption": "Betrayal at House on the Hill Card Counts, Dimensions, and Pack Math",
+    "headers": [
+      "Edition / Set",
+      "Card Count",
+      "Sleeve Size (mm / in)",
+      "Target Gauge",
+      "Packs Needed (50 / 100 / 110 ct)"
+    ],
+    "rows": [
+      [
+        "1st & 2nd Edition Base (2004/2010)",
+        "80 (45 Event, 22 Item, 13 Omen)",
+        "57.5 x 89 mm (2.26 x 3.50 in)",
+        "60 microns (2.4 mil)",
+        "2x 50ct / 1x 100ct / 1x 110ct"
+      ],
+      [
+        "Widow's Walk Expansion (2016)",
+        "30 (11 Event, 11 Item, 8 Omen)",
+        "57.5 x 89 mm (2.26 x 3.50 in)",
+        "60 microns (2.4 mil)",
+        "1x 50ct / 1x 100ct / 1x 110ct"
+      ],
+      [
+        "2nd Ed + Widow's Walk Combined",
+        "110 cards total",
+        "57.5 x 89 mm (2.26 x 3.50 in)",
+        "60 microns (2.4 mil)",
+        "3x 50ct / 2x 100ct / 1x 110ct"
+      ],
+      [
+        "3rd Edition Base (2022)",
+        "74 (Events, Items, Omens, Scenarios)",
+        "63.5 x 88 mm (2.50 x 3.50 in)",
+        "60-100 microns (2.4-4 mil)",
+        "2x 50ct / 1x 100ct / 1x 110ct"
+      ],
+      [
+        "2nd Ed Stack Height (80 cards)",
+        "80 cards",
+        "57.5 x 89 mm",
+        "~34 mm (60 um) / ~40 mm (100 um)",
+        "60 um fits stock tray best"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Ignore generic 'Betrayal' sleeve bundles built solely for the 2010 2nd Edition. Check your box front: the 2022 3rd Edition features pre-painted miniatures and requires 63.5 x 88 mm sleeves, not 57.5 x 89 mm.",
+        "title": "2nd Ed vs. 3rd Ed Warning"
+      },
+      "heading": "2nd Edition vs. 3rd Edition: The Critical Sizing Split",
+      "id": "second-edition-vs-third-edition-sizing-split",
+      "paragraphs": [
+        "Check your box print run before buying sleeves. The 2004 1st Edition, 2010 2nd Edition, and 2016 Widow's Walk expansion all use narrower 57.5 x 89 mm (2.26 x 3.50 inch) cards, commonly sold as Chimera or Standard USA 57.5x89mm sleeves. In 2022, Avalon Hill's 3rd Edition widened every card to 63.5 x 88 mm (2.50 x 3.50 inches), matching standard TCG sizing.",
+        "Mixing up these cuts ruins protection. Forcing a 63.5 mm wide 3rd Edition card into a 57.5 mm sleeve bends the cardstock immediately. Conversely, slipping a 2nd Edition card into a 63.5 x 88 mm sleeve leaves 6 mm of horizontal slack while exposing 1 mm of the 89 mm card above the top lip."
+      ]
+    },
+    {
+      "bullets": [
+        "2nd Edition Base (80 cards): 1 x 110-ct Sleeve Kings or 1 x 100-ct Mayday Standard.",
+        "2nd Edition + Widow's Walk (110 cards): 1 x 110-ct Sleeve Kings or 2 x 100-ct Mayday Standard.",
+        "3rd Edition Base (74 cards): 1 x 100-ct Standard Card Game (63.5 x 88 mm) pack."
+      ],
+      "heading": "Exact Card Counts and Sleeve Pack Math",
+      "id": "exact-card-counts-and-pack-math",
+      "paragraphs": [
+        "The 2nd Edition base box contains 80 sleeveable cards: 45 Events, 22 Items, and 13 Omens (die-cut character pentagons and room tiles stay unsleeved). Widow's Walk adds 30 more 57.5 x 89 mm cards—11 Events, 11 Items, and 8 Omens—totaling 110 cards. The 3rd Edition trims its playable and scenario deck to 74 cards.",
+        "Pack math favors checking counts upfront. One 110-count pack of Sleeve Kings Standard USA 57.5x89mm covers an entire 2nd Edition plus Widow's Walk set. With Mayday Games 57.5x89mm, one 100-count standard pack sleeves the 80-card base game (20 spares), while Widow's Walk requires a second pack or three 50-count premium packs. For 3rd Edition, one 100-count 63.5 x 88 mm pack leaves 26 spares."
+      ]
+    },
+    {
+      "heading": "Sleeve Thickness, Stack Height, and Box Insert Fit",
+      "id": "thickness-stack-height-and-insert-fit",
+      "paragraphs": [
+        "Gauge dictates shuffle feel and stack height. Standard 40-micron (1.6 mil) sleeves add ~6.4 mm across 80 cards, keeping stacks low while splitting faster at corners. Mid-weight 60-micron (2.4 mil) sleeves add ~9.6 mm (roughly 34 mm total for 80 cards), delivering crisp mash-shuffling without unstable Event piles.",
+        "Factory trays react poorly to thick 100-micron (4 mil) sleeves, which swell an 80-card stack near 40 mm. The 2nd Edition's folded cardboard trench fits 40- and 60-micron sleeves easily, while 100-micron decks often require splitting slots. The 3rd Edition's plastic tray uses tighter card wells where 60-micron sleeves fit snugly, whereas 100-micron matte sleeves frequently bind."
+      ]
+    },
+    {
+      "heading": "Archival Polypropylene Standards and Brand Fit Notes",
+      "id": "archival-material-and-brand-fit-notes",
+      "paragraphs": [
+        "Betrayal's dark charcoal and crimson card backs show white edge-wear after just a few sessions. For archival safety, choose acid-free, PVC-free virgin cast polypropylene (CPP). Cheap PVC sleeves leach plasticizers over time, peeling ink from heavily saturated cards.",
+        "For 2nd Edition sets, Sleeve Kings Standard USA 57.5x89mm offers 60-micron walls and a consistent ~59.5 x 91 mm outer cut with minimal overhang. Mayday Games 57.5x89mm provides a 40-micron standard option for tight trays and a 90-micron premium line for heavy play, though collectors occasionally see ±0.5 mm height variance across batches."
+      ]
+    },
+    {
+      "heading": "Table Handling and Expansion Consistency",
+      "id": "shuffling-and-table-handling-tips",
+      "paragraphs": [
+        "Because players shuffle Omen, Event, and Item decks before every game and mid-haunt, mash-shuffle gently from bottom corners instead of riffle-shuffling. Mash-shuffling avoids cardboard bowing and split seams. Under bright dining lights, matte-front 63.5 x 88 mm sleeves cut glare on 3rd Edition cards.",
+        "When merging Widow's Walk into 2nd Edition, sleeve all 110 cards from one batch. Even a 0.5 mm cut shift reveals whether the next Omen comes from the base game or expansion, spoiling haunt tension. Keep 10 spare sleeves beneath the insert for quick replacements."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No, they are not interchangeable. The 1st and 2nd Editions (plus Widow's Walk) use narrower 57.5 x 89 mm cards, whereas the 2022 3rd Edition switched to 63.5 x 88 mm Standard Poker cards. Sleeves for 2nd Edition will not fit 3rd Edition cards at all, and 3rd Edition sleeves leave 6 mm of loose horizontal slack on 2nd Edition cards while exposing 1 mm at the top.",
+      "question": "Are Betrayal at House on the Hill 2nd Edition and 3rd Edition sleeves interchangeable?"
+    },
+    {
+      "answer": "A 2nd Edition base copy contains 80 cards (45 Event, 22 Item, 13 Omen), and the Widow's Walk expansion adds 30 cards (11 Event, 11 Item, 8 Omen) for 110 cards total. One 110-count pack of Sleeve Kings Standard USA 57.5x89mm covers the entire set, while 100-count Mayday Games 57.5x89mm packs require buying two packs to cover the final 10 cards plus spares.",
+      "question": "How many sleeves do I need for Betrayal at House on the Hill plus Widow's Walk?"
+    },
+    {
+      "answer": "In the 2nd Edition cardboard insert, 40-micron and 60-micron sleeves fit cleanly if you divide the 80 or 110 cards neatly across the central wells; 100-micron sleeves thicken the stack enough that some players remove the cardboard divider. In the 3rd Edition plastic tray, 60-micron sleeves are a snug fit, whereas thick 100-micron matte sleeves often exceed the molded card-well width and require alternative storage.",
+      "question": "Will sleeved cards still fit inside the original Betrayal box insert?"
+    },
+    {
+      "answer": "For most collectors, 60-micron (2.4 mil) archival polypropylene—such as Sleeve Kings Standard USA 57.5x89mm—is the best all-around choice. It resists corner splitting during frequent haunt shuffles without bloating deck height or sliding off the table. Choose 40-micron sleeves only if you need the tightest possible tray fit, and reserve 100-micron sleeves for heavy weekly play where you store decks outside the stock plastic insert.",
+      "question": "Should I use 40-micron, 60-micron, or 100-micron sleeves for Betrayal?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "ark-nova-card-sleeve-size-and-count",
+    "gloomhaven-card-sleeve-size-and-count",
+    "best-7-wonders-and-dixit-oversized-sleeves",
+    "frosthaven-card-sleeve-size-and-count",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA 57.5x89mm",
+    "Mayday Games 57.5x89mm"
+  ]
+}

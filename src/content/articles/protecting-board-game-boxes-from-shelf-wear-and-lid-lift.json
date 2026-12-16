@@ -1,0 +1,171 @@
+{
+  "id": 150,
+  "type": "informational",
+  "cluster": "playmats-displays-care",
+  "slug": "protecting-board-game-boxes-from-shelf-wear-and-lid-lift",
+  "primaryKeyword": "prevent board game box shelf wear",
+  "secondaryKeywords": [
+    "prevent board game box shelf wear chart",
+    "prevent board game box shelf wear guide",
+    "game box longevity",
+    "playmats displays care archival"
+  ],
+  "title": "Preventing Board Game Box Shelf Wear, Dish & Lid Lift",
+  "metaDescription": "Managing sleeved card volume inside cardboard game boxes, vertical vs. horizontal Kallax stacking, and corner-split prevention.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "wordCount": 1308,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Game Box Longevity",
+  "directAnswer": "To prevent board game box shelf wear, dish, and lid lift, store 295 × 295 mm boxes vertically, keep lid lift under 3 mm using 60-micron sleeves (Sleeve Kings 60-Micron 110ct adds 0.12 mm per card versus 0.20 mm for 100-micron), brace lid centers internally with rigid organizers like a Gamegenic Token Silo, and wrap lids in 2-mil polypropylene.",
+  "keyTakeaways": [
+    "Store 295 × 295 × 70 mm Euro boxes vertically in 335 mm cubbies to eliminate gravity-induced lid dishing.",
+    "Choose 60-micron sleeves (Sleeve Kings 60-Micron 110ct) over 100-micron brands, saving 17.6 mm of height per 220 cards.",
+    "Brace loose vertical components with rigid organizers like the Gamegenic Token Silo to stop internal bulging and lid lift.",
+    "Line abrasive shelves with 2 mm felt and hold 40–50% relative humidity for lasting game box longevity."
+  ],
+  "comparisonTable": {
+    "caption": "Prevent Board Game Box Shelf Wear Chart: Sleeve Stack Math, Box Clearances, and Archival Tolerances",
+    "headers": [
+      "Configuration / Component",
+      "Metric Spec (mm)",
+      "Imperial Spec (in)",
+      "110-Card Stack Height",
+      "Pack Math & Box Fit Impact"
+    ],
+    "rows": [
+      [
+        "Unsleeved 310 gsm Cardstock",
+        "0.30 mm / card",
+        "0.0118 in",
+        "33.0 mm (1.30 in)",
+        "Baseline height; zero insert changes needed"
+      ],
+      [
+        "Sleeve Kings 60-Micron 110ct",
+        "0.42 mm (+0.12 mm)",
+        "0.0165 in",
+        "46.2 mm (1.82 in)",
+        "2 packs = 92.4 mm; fits 48–50 mm card wells"
+      ],
+      [
+        "Standard 100-Micron Sleeves",
+        "0.50 mm (+0.20 mm)",
+        "0.0197 in",
+        "55.0 mm (2.17 in)",
+        "220 cards = 110.0 mm; adds 8–15 mm lid lift"
+      ],
+      [
+        "Standard Euro Box (TTR-size)",
+        "295 × 295 × 70 mm",
+        "11.61 × 11.61 × 2.76 in",
+        "64 mm internal depth",
+        "Fits 4-across vertically in 335 mm cubbies"
+      ],
+      [
+        "Gamegenic Token Silo (Closed)",
+        "204 × 154 × 56 mm",
+        "8.03 × 6.06 × 2.20 in",
+        "Fits 64 mm+ boxes",
+        "Replaces dead airspace with rigid lid bracing"
+      ],
+      [
+        "2-Mil Polypropylene Box Wrap",
+        "0.051 mm (50 micron)",
+        "0.0020 in",
+        "+0.2 mm outer width",
+        "Blocks shelf abrasion without PVC plasticizers"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Anatomy of Box Dish, Shelf Wear, and Lid Lift",
+      "id": "anatomy-of-box-dish-shelf-wear-and-lid-lift",
+      "paragraphs": [
+        "Board game boxes fail along three predictable stress points: center lid dishing, corner shelf wear, and expansion-driven lid lift. A filled 295 × 295 × 70 mm Euro box weighs 1.4 to 3.2 kg inside 1.5 to 2.0 mm greyboard. Stacking four boxes horizontally places up to 9 kg onto the unsupported center of the lowest lid, bowing the top inward and creasing matte paper.",
+        "Shelf wear occurs when rough particleboard abrades lower box edges during pulls. Once friction strips surface lamination from the bottom gussets, ambient moisture enters raw greyboard and softens the corners. Lid lift worsens both defects: when a lid rides 8 to 15 mm proud over bloated inserts, compression shifts onto fragile corner seams. Follow this practical archival guide to prevent board game box shelf wear across every tier of your shelf."
+      ]
+    },
+    {
+      "bullets": [
+        "Line raw particleboard or melamine shelves with 2 mm wool felt or clear polypropylene liners to cut sliding friction.",
+        "Leave 10 to 15 mm of lateral finger clearance between vertical boxes so lids never scrape adjacent corners.",
+        "Orient vertical box bottoms toward the outer cubby wall so loose lids cannot catch and tear during pulls."
+      ],
+      "heading": "Vertical vs. Horizontal Storage and Cubby Clearances",
+      "id": "vertical-vs-horizontal-storage-and-cubby-math",
+      "paragraphs": [
+        "Vertical storage inside 335 × 335 × 390 mm (13.19 × 13.19 × 15.35 in) IKEA Kallax cubbies removes top-down weight from box lids. Four standard 70 mm Euro boxes take 280 mm of cubby width, leaving 55 mm of clearance so you can grip boxes by their side panels rather than dragging lower edges across bare laminate.",
+        "Oversized 395 × 295 mm coffin boxes or miniature-heavy titles sometimes require horizontal stacking. Limit horizontal stacks to three boxes, place the heaviest base game on the bottom, and keep punched sprues beneath vacuum inserts so inner trays support the lid from below."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When 92.4 mm of sleeved cards exceeds a shallow 50 mm publisher well, split the deck into two 46.2 mm piles or pull flimsy vacuum inserts. Laying two horizontal card lanes along the box floor eliminates lid lift instantly.",
+        "title": "Pro Tip: Splitting Tall Sleeved Decks"
+      },
+      "heading": "Sleeve Thickness Pack Math and Lid Lift Control",
+      "id": "sleeve-thickness-pack-math-and-lid-lift-control",
+      "paragraphs": [
+        "Card sleeving causes more unintended lid lift than expansions. An unsleeved 310 gsm card averages 0.30 mm thick, putting a 220-card deck at 66.0 mm. Wrapping those cards in 100-micron (4-mil) sleeves adds 0.20 mm per card (0.10 mm per face), expanding the stack to 110.0 mm—a 67% jump that overflows 45 to 50 mm card wells.",
+        "Mid-weight 60-micron sleeves solve the fit crunch without dropping to flimsy 40-micron penny sleeves. Using Sleeve Kings 60-Micron 110ct packs adds 0.12 mm per card (0.42 mm total), keeping 220 cards at 92.4 mm across exactly two 110ct packs. You save 17.6 mm of vertical height over 100-micron sleeves, maintaining a flush lid seal."
+      ]
+    },
+    {
+      "bullets": [
+        "Lay folded game boards and rulebooks atop trays as a flat retention plate against vertical shifting.",
+        "Fill residual gaps under 20 mm with closed-cell archival EVA foam blocks instead of crumpled paper.",
+        "Never wrap latex rubber bands around boxes or cards; rubber hardens, snaps, and stains matte paper."
+      ],
+      "heading": "Internal Bracing and Component Lock for Vertical Shelves",
+      "id": "internal-bracing-with-rigid-token-organizers",
+      "paragraphs": [
+        "Vertical storage stops lid dishing, yet loose cardboard tokens and dice will avalanche into the lid gap unless compressed internally. Overstuffed zip baggies trap air pockets, swelling unevenly and pushing lids open 5 to 10 mm from inside.",
+        "Swapping loose bags for rigid modular trays locks components in place while reinforcing the box cavity. A closed Gamegenic Token Silo measures 204 × 154 × 56 mm (8.03 × 6.06 × 2.20 in), dropping cleanly into standard 64 mm deep Euro boxes to brace the lid center against external pressure."
+      ]
+    },
+    {
+      "heading": "Archival Outer Wraps, Humidity, and Long-Term Care",
+      "id": "archival-outer-wraps-and-humidity-control",
+      "paragraphs": [
+        "Consistent playmats, displays, and outer wrap care protects collector titles during transport and shelf display. Slide game boxes into 2-mil (50-micron) acid-free, PVC-free polypropylene bags or secure lids with wide silicone H-bands before packing totes. Avoid adhesive tape, vinyl bands, or PVC sleeves, whose plasticizers lift ink off linen-finish wraps.",
+        "Climate stability drives long-term game box longevity. Greyboard absorbs moisture above 60% relative humidity (RH), cupping lids and warping boards, while air below 30% RH dries corner adhesives. Hold storage rooms at 40% to 50% RH and 18 to 22 °C (65 to 72 °F), and drop one 10 g silica gel packet inside basement-stored boxes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Store standard 295 × 295 × 70 mm Euro games vertically whenever shelf clearance permits. Vertical placement removes downward weight from box lids, preventing center dishing and split corners. Keep internal pieces from shifting by laying rulebooks and boards flat over components, filling dead space with rigid organizers like a Gamegenic Token Silo, and verifying lid lift stays under 3 mm.",
+      "question": "Should I store board games vertically or horizontally to prevent box damage?"
+    },
+    {
+      "answer": "Sleeving adds 0.08 to 0.24 mm per card depending on film gauge. Unsleeved 310 gsm cards average 0.30 mm each (33.0 mm per 110 cards). Sleeve Kings 60-Micron 110ct sleeves bring 110 cards to 46.2 mm, while 100-micron sleeves expand that stack to 55.0 mm. Across 220 cards, choosing 60-micron sleeves saves 17.6 mm of vertical height, preventing lid lift.",
+      "question": "How much does sleeving cards increase lid lift?"
+    },
+    {
+      "answer": "Skip latex rubber bands, which slice into greyboard edges and leave gummy sulfur marks as they decay, and never apply adhesive tape to printed paper wraps. Instead, stretch a wide silicone H-band around the box perimeter or slide the game into a 2-mil acid-free polypropylene bag. Both hold lids shut vertically without pinching corners or migrating plasticizers.",
+      "question": "How do I keep box lids closed vertically without damaging artwork?"
+    },
+    {
+      "answer": "Mild lid dishing can be corrected by placing an acid-free 300 gsm card sheet inside the lid, setting the lid face-down on a flat table, and stacking 3 to 4 kg of even weight across the back for 48 to 72 hours at 45% RH. Never use steam or wet cloths, which blister matte lamination and weaken corner glue.",
+      "question": "Can a dished or warped board game box lid be flattened safely?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-card-playmats-extend-the-lifespan-of-matte-sleeves",
+    "best-starter-card-protection-bundles-for-beginners",
+    "silica-gel-vs-boveda-two-way-packs-for-card-storage",
+    "quiver-time-card-case-vs-enhance-tcg-backpack",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings 60-Micron 110ct",
+    "Gamegenic Token Silo"
+  ]
+}

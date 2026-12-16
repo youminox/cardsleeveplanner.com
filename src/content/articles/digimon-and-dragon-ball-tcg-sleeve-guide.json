@@ -1,0 +1,175 @@
+{
+  "id": 109,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "digimon-and-dragon-ball-tcg-sleeve-guide",
+  "primaryKeyword": "digimon card game sleeve size",
+  "secondaryKeywords": [
+    "digimon card game sleeve size chart",
+    "digimon card game sleeve size guide",
+    "63×88 mm · bandai tcgs",
+    "tcg card sleeves archival"
+  ],
+  "title": "Digimon & Dragon Ball Super TCG Sleeve Sizing Guide",
+  "metaDescription": "63×88 mm Bandai TCG sleeve specifications, mandatory Digi-Egg and Energy Marker color separation, and double-sleeving legality.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "wordCount": 1359,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "63×88 mm · Bandai TCGs",
+  "directAnswer": "Both the Digimon Card Game sleeve size and Dragon Ball Super TCG size are standard 63 × 88 mm (2.48 × 3.46 in). Pair 66 × 91 mm outer sleeves (100–120 microns) with 64 × 89 mm inners for archival play. One 100-count box sleeves a 50-card Digimon or 60-card DBS main deck, while Digi-Eggs, Leaders, and Z-Decks require distinct sleeves.",
+  "keyTakeaways": [
+    "Standard Footprint: Digimon and Dragon Ball Super cards measure 63 × 88 mm (63×88 mm · Bandai TCGs), matching Magic rather than 59 × 86 mm Japanese-size games.",
+    "Thicker Cardstock: Bandai's ~0.34 mm cardstock stacks ~12% taller than standard TCGs, favoring 100+ deck boxes when double-sleeved.",
+    "Zone Separation: Digi-Eggs (5 cards) and Z-Decks (up to 7 cards) need contrasting sleeves; double-sided Leaders require clear sleeves.",
+    "Archival Polypropylene: Use acid-free, PVC-free sleeves like Dragon Shield Matte Standard or Ultimate Guard Katana Standard."
+  ],
+  "comparisonTable": {
+    "caption": "Digimon & Dragon Ball Super TCG Sleeve Size Chart & Pack Math",
+    "headers": [
+      "Deck Zone",
+      "Card Size",
+      "Sleeve Size",
+      "Card Count",
+      "Double-Sleeved Stack",
+      "100-Count Pack Math"
+    ],
+    "rows": [
+      [
+        "Digimon Main Deck",
+        "63 × 88 mm (2.48 × 3.46 in)",
+        "66 × 91 mm + 64 × 89 mm inner",
+        "50 cards",
+        "~36–39 mm",
+        "1 box sleeves 1 deck + 50 spares"
+      ],
+      [
+        "Digimon Digi-Eggs",
+        "63 × 88 mm (2.48 × 3.46 in)",
+        "66 × 91 mm (contrasting color)",
+        "0–5 cards",
+        "~3.5–4 mm",
+        "Use 5 spares from a 2nd color"
+      ],
+      [
+        "DBS Fusion World Main",
+        "63 × 88 mm (2.48 × 3.46 in)",
+        "66 × 91 mm + 64 × 89 mm inner",
+        "50–60 cards",
+        "~38–46 mm",
+        "1 box covers deck + 40–50 spares"
+      ],
+      [
+        "DBS Masters + Z-Deck",
+        "63 × 88 mm (2.48 × 3.46 in)",
+        "66 × 91 mm (2 distinct colors)",
+        "50–60 + 0–7",
+        "~43–52 mm",
+        "1 primary box + 7 contrasting sleeves"
+      ],
+      [
+        "Leader / Art Oversleeve",
+        "63 × 88 mm / 66 × 91 mm",
+        "Clear 66 × 91 mm / 69 × 94 mm",
+        "1 / 50–60",
+        "~1 mm / ~50 mm",
+        "1 clear sleeve; 60-pack oversleeves"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Card dimensions: 63.0 × 88.0 mm (2.48 × 3.46 in) with 3 mm rounded corners",
+        "Inner sleeve: 64 × 89 mm top-loading or side-loading perfect fit",
+        "Outer sleeve: 66 × 91 mm matte polypropylene for tournament play",
+        "Oversleeve: 69 × 94 mm clear guard for Bandai official art sleeves"
+      ],
+      "heading": "Why Bandai Uses 63 × 88 mm Standard Card Dimensions",
+      "id": "bandai-63x88-standard-card-dimensions",
+      "paragraphs": [
+        "Players coming from Yu-Gi-Oh! or Cardfight!! Vanguard frequently buy 59 × 86 mm small-format sleeves by mistake, only to find their Digimon or Dragon Ball Super cards will not enter the opening. Despite being a Japanese publisher, Bandai prints the Digimon Card Game, Dragon Ball Super Masters, and Fusion World at the 63 × 88 mm (2.48 × 3.46 in) standard dimension.",
+        "This 63×88 mm · Bandai TCGs footprint matches Magic: The Gathering and Pokémon, giving collectors full access to tournament-grade 66 × 91 mm outer sleeves. For this digimon card game sleeve size guide, pair 64 × 89 mm inner sleeves with 66 × 91 mm outers so the top lip clears the card edge by at least 2 mm."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Build two Digimon decks with two 100-count boxes of Dragon Shield Matte Standard in contrasting colors. Each 50-card main deck leaves 50 spares, letting you swap five leftover sleeves across colors to sleeve both Digi-Egg decks at zero extra cost.",
+        "title": "Two-Deck Pack-Math Shortcut"
+      },
+      "heading": "Deck Counts, Zone Separation, and Real Pack Math",
+      "id": "digimon-and-dbs-sleeve-pack-math",
+      "paragraphs": [
+        "A single 100-count box easily covers the main deck in any Bandai format, yet organized play rules require separating auxiliary zones. In Digimon, your 50-card main deck shares a dark card back, while up to five Digi-Egg cards feature white backs and must wear contrasting sleeves so they never mix into the main deck.",
+        "Dragon Ball Super uses similar split-zone pack math. Fusion World requires 50 to 60 main deck cards plus a double-sided Leader that flips upon Awakening—requiring a clear 66 × 91 mm sleeve or mini-snap case. Masters players add up to seven Z-Deck cards, which also need a distinct sleeve color from the main deck."
+      ]
+    },
+    {
+      "bullets": [
+        "Single-sleeved 55-card Digimon deck: ~31–33 mm stack (fits 80+ boxes)",
+        "Double-sleeved 55-card Digimon deck: ~38–42 mm stack (best in 100+ boxes)",
+        "Double-sleeved 68-card DBS Masters setup: ~47–52 mm stack (requires 100+ box)"
+      ],
+      "heading": "Bandai Cardstock Thickness and Box-Insert Fit Realities",
+      "id": "cardstock-thickness-and-box-insert-fit",
+      "paragraphs": [
+        "Bandai prints Digimon and Dragon Ball Super cards on stiffer cardstock measuring roughly 0.33 to 0.35 mm (~13.5 pt) with heavy UV gloss and textured foiling on Secret Rares. Double-sleeved inside 64 × 89 mm inners and 120-micron outers, each card expands to roughly 0.70 mm thick.",
+        "That thickness affects box fit. Factory starter-deck cartons and gift-box inserts are die-cut for unsleeved 63 × 88 mm cards and pinch corners if you force 66 × 91 mm sleeves inside. Likewise, an 80-card plastic deck box (~50 mm depth) gets overly tight with a double-sleeved 60-card DBS deck plus Z-Deck; step up to a 100+ box (~70 mm depth) for clean clearance."
+      ]
+    },
+    {
+      "callout": {
+        "body": "When pairing 64 × 89 mm inner sleeves with Ultimate Guard Katana Standard, slide a spare bulk card alongside the inner-sleeved card during insertion so the tighter mouth never catches the inner lip.",
+        "title": "Smooth Double-Sleeving in Katanas"
+      },
+      "heading": "Comparing Benchmark Sleeves: Katana vs. Dragon Shield",
+      "id": "katana-vs-dragon-shield-bandai-sleeves",
+      "paragraphs": [
+        "Among 66 × 91 mm sleeves, Dragon Shield Matte Standard and Ultimate Guard Katana Standard set the tournament benchmark. Dragon Shield Matte Standard runs ~120 microns thick with a slightly taller 91.5–92 mm cut, providing extra top-edge clearance over 64 × 89 mm inner sleeves and high corner stiffness during mash shuffling.",
+        "Ultimate Guard Katana Standard measures ~100 microns thick with a crisp 91 mm height. Because Katanas are thinner with ultra-slick edges, a double-sleeved 60-card DBS deck feels slimmer in hand and fits 80-card boulders more easily. Stick to darker opaque backs for tournaments so double-faced or foil backs never show through."
+      ]
+    },
+    {
+      "heading": "Archival Storage for Alt-Arts, SPRs, and Textured Foils",
+      "id": "archival-storage-for-textured-bandai-foils",
+      "paragraphs": [
+        "Digimon Alternate Arts and Dragon Ball Super Special Rares (SPRs) feature etched foil textures that scuff easily against gritty playmats or loose binder pockets. For dependable tcg card sleeves archival protection, confirm every sleeve is 100% acid-free, PVC-free polypropylene—avoiding vinyl or PVC penny sleeves that leach plasticizers onto UV coatings.",
+        "For binder sets, place high-value pulls inside 64 × 89 mm perfect-fit inners before loading side-loading 9-pocket polypropylene pages in a zippered ringless binder. Store spare decks flat in climate-stable boxes so humidity swings do not warp Bandai's rigid cardstock."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Digimon Card Game cards measure 63 × 88 mm (2.48 × 3.46 inches), matching the standard footprint used by Magic: The Gathering and Pokémon. To sleeve them properly, choose 66 × 91 mm standard outer sleeves—like Dragon Shield Matte Standard or Ultimate Guard Katana Standard—and 64 × 89 mm perfect-fit inners for double-sleeving. Avoid 59 × 86 mm Japanese-size sleeves, which are too narrow for Bandai cards.",
+      "question": "What is the exact digimon card game sleeve size in millimeters and inches?"
+    },
+    {
+      "answer": "Yes. Both Dragon Ball Super Card Game Masters and Fusion World are printed at the same 63 × 88 mm standard dimensions as Digimon. You can share 66 × 91 mm outer sleeves and 64 × 89 mm inner sleeves across both games without fit issues. Place double-sided Leader cards in clear outer sleeves or mini-snap cases so you can flip them easily when Awakening.",
+      "question": "Do Dragon Ball Super Fusion World and Masters use the same sleeve size?"
+    },
+    {
+      "answer": "Yes, if you shuffle them regularly. Official 66 × 91 mm Bandai character sleeves have glossy printed backs that scuff, split, and stick during mash shuffling. Sliding them into 69 × 94 mm clear matte oversleeves preserves the artwork and restores smooth shuffle feel. Because oversleeving pushes a 55-card Digimon deck near 50 mm thick, store it in a 100+ capacity deck box.",
+      "question": "Should I put oversleeves on official Bandai character art sleeves?"
+    },
+    {
+      "answer": "Bandai prints Digimon and Dragon Ball Super cards on stiffer cardstock around 0.33 to 0.35 mm thick, compared to ~0.305 mm for standard Magic cards. Across 55 to 68 cards, that extra stock compounds when paired with 120-micron Dragon Shield Matte Standard sleeves and inner sleeves. Press your double-sleeved deck under a flat book overnight to purge trapped air before boxing.",
+      "question": "Why do double-sleeved Bandai decks feel thicker than Magic decks?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultimate Guard Katana Standard",
+    "Dragon Shield Matte Standard"
+  ]
+}

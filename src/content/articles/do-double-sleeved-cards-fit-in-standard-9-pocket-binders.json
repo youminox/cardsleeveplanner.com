@@ -1,0 +1,170 @@
+{
+  "id": 87,
+  "type": "informational",
+  "cluster": "card-binders-portfolios",
+  "slug": "do-double-sleeved-cards-fit-in-standard-9-pocket-binders",
+  "primaryKeyword": "do double sleeved cards fit in card binders",
+  "secondaryKeywords": [
+    "do double sleeved cards fit in card binders chart",
+    "do double sleeved cards fit in card binders guide",
+    "double-sleeve binder fit",
+    "card binders portfolios archival"
+  ],
+  "title": "Do Double-Sleeved Cards Fit in 9-Pocket & 12-Pocket Binders?",
+  "metaDescription": "Measuring pocket width (68–70 mm) and spine gusset bulge when storing 360+ double-sleeved cards in Vault X, Zipfolio, and Ultra PRO.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "wordCount": 1203,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Double-Sleeve Binder Fit",
+  "directAnswer": "Yes, double-sleeved standard cards (63.5 × 88.9 mm) fit inside most 9-pocket and 12-pocket side-loading binders, which use 68–70 × 94–97 mm pockets. However, a double-sleeved card reaches ~0.64 mm (25 pt) thick—more than double an unsleeved 12 pt card. Filling all 360 or 480 slots often bows the spine and strains zippers unless air is pressed out first.",
+  "keyTakeaways": [
+    "Double-sleeved standard cards measure ~66 × 91 mm and fit 68–70 mm side-loading pockets cleanly.",
+    "Twenty double-sided pages stack 40 cards deep, adding ~13.6 mm of extra bulk over unsleeved sets.",
+    "Vault X Exo-Tec 9-Pocket binders handle full double-sleeved loads better than tighter Ultimate Guard Zipfolio 360 albums.",
+    "Press freshly double-sleeved cards under a flat book for 12–24 hours to remove trapped air."
+  ],
+  "comparisonTable": {
+    "caption": "Double-Sleeve Binder Fit & Stack Thickness Chart (20 Pages)",
+    "headers": [
+      "Sleeve Setup",
+      "Outer Size",
+      "Card Thickness",
+      "40-Layer Stack",
+      "Vault X Exo-Tec",
+      "Zipfolio 360"
+    ],
+    "rows": [
+      [
+        "Unsleeved (12 pt)",
+        "63.5 × 88.9 mm (2.50 × 3.50 in)",
+        "0.30 mm",
+        "12.0 mm + ~6 mm pages",
+        "Loose",
+        "Loose"
+      ],
+      [
+        "Inner Only (40 µm)",
+        "64.0 × 89.0 mm (2.52 × 3.50 in)",
+        "0.38 mm",
+        "15.2 mm + ~6 mm pages",
+        "Clean fit",
+        "Clean fit"
+      ],
+      [
+        "Single Matte (120 µm)",
+        "66.0 × 91.0 mm (2.60 × 3.58 in)",
+        "0.52 mm",
+        "20.8 mm + ~6 mm pages",
+        "Ideal fit",
+        "Ideal fit"
+      ],
+      [
+        "Double: Inner + 100 µm",
+        "66.0 × 91.0 mm (2.60 × 3.58 in)",
+        "0.60 mm",
+        "24.0 mm + ~6 mm pages",
+        "Full load OK",
+        "Snug when full"
+      ],
+      [
+        "Double: Inner + 120 µm",
+        "66.5 × 91.5 mm (2.62 × 3.60 in)",
+        "0.64 mm",
+        "25.6 mm + ~6 mm pages",
+        "Degas air first",
+        "Tight zipper"
+      ],
+      [
+        "Double: Sealable + 120 µm",
+        "66.5 × 92.0 mm (2.62 × 3.62 in)",
+        "0.72 mm",
+        "28.8 mm + ~6 mm pages",
+        "Slight bow",
+        "Strains zipper"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "callout": {
+        "body": "Freshly double-sleeved cards trap air between inner and outer layers, inflating thickness from 0.64 mm to nearly 0.90 mm. Press sleeved stacks under a flat hardcover book for 12–24 hours before loading your binder.",
+        "title": "Pro Tip: Burp Trapped Air Before Filing"
+      },
+      "heading": "Pocket Dimensions and Double-Sleeve Fit Math",
+      "id": "pocket-dimensions-and-double-sleeve-fit-math",
+      "paragraphs": [
+        "Collectors often wonder whether double-sleeved cards fit in card binders because an outer matte sleeve feels noticeably stiffer than a raw card. Standard trading cards for Magic: The Gathering, Pokémon, One Piece, and Disney Lorcana measure 63.5 × 88.9 mm (2.50 × 3.50 inches). A typical inner perfect-fit sleeve measures 64 × 89 mm, while standard outer sleeves like Dragon Shield Matte or Ultimate Guard Katana measure 66 × 91 mm (2.60 × 3.58 inches).",
+        "Fixed-page 9-pocket and 12-pocket portfolios are engineered around that 66 × 91 mm footprint. Side-loading pockets on archival binders typically span 68–70 mm wide by 94–97 mm tall, giving 2 to 4 mm of side clearance so seams do not split during insertion. Fit problems rarely come from pocket width or height—they come from Z-axis stack thickness across 20 double-sided pages."
+      ]
+    },
+    {
+      "bullets": [
+        "Leave the spine column empty or single-sleeved for heavy foil playsets.",
+        "Store full double-sleeved binders upright like books, never stacked flat.",
+        "Skip cheap 3-ring top-loading sheets, whose narrow pockets split and rings dent cards."
+      ],
+      "heading": "9-Pocket vs. 12-Pocket Spine Capacity and Page Bowing",
+      "id": "9-pocket-vs-12-pocket-spine-capacity-and-page-bowing",
+      "paragraphs": [
+        "Both 360-card 9-pocket albums and 480-card 12-pocket playset binders generally contain 20 double-sided polypropylene pages. Because cards sit back-to-back in each pocket, a full binder stacks 40 card layers deep. Single-sleeved 120-micron cards (0.52 mm) create a 20.8 mm card stack, whereas double-sleeved cards at 0.64 mm reach 25.6 mm—plus roughly 6 mm of pocket plastic and backing web.",
+        "That ~31.6 mm total depth pushes the gusset limit of standard zippered binders. Without extra spine slack, pages fan open at the zipper edge and curve near the binding weld. Over time, inner-column cards closest to the spine can develop gentle vertical bow, especially in 12-pocket folios where wider four-column sheets flex more easily."
+      ]
+    },
+    {
+      "heading": "Real-World Fit: Vault X Exo-Tec 9-Pocket vs. Ultimate Guard Zipfolio 360",
+      "id": "vault-x-exo-tec-vs-ultimate-guard-zipfolio-360",
+      "paragraphs": [
+        "Not every 360-card binder handles double-sleeved bulk equally. The Vault X Exo-Tec 9-Pocket features ~68 × 97 mm (2.7 × 3.8 inch) pockets, padded eXo-Tec covers, and slightly deeper spine clearance. A full 360-card load in standard inner sleeves plus 100- or 120-micron outer sleeves zips shut cleanly once degassed, though sealable inner sleeves still create mild page dome.",
+        "The Ultimate Guard Zipfolio 360 pairs durable Xenoskin covers with slightly snugger ~68 × 94–95 mm pockets and a trimmer spine profile. Single-sleeved cards lie flat and crisp for travel. Once all 360 pockets hold thick double-sleeved cards—particularly 120-micron Dragon Shield Mattes—the Zipfolio zipper pulls taut and top or bottom rows meet tighter resistance."
+      ]
+    },
+    {
+      "bullets": [
+        "360-card 9-pocket binder: 4 × 100 inner packs + 4 × 100 outer packs (40 spares each).",
+        "480-card 12-pocket binder: 5 × 100 inner packs + 5 × 100 outer packs (20 spares each).",
+        "Japanese-size cards (59 × 86 mm): use matching Japanese inner and outer sleeves to minimize pocket shift."
+      ],
+      "heading": "Sleeve Pack Math and Deck Box Insert Realities",
+      "id": "sleeve-pack-math-and-deck-box-insert-realities",
+      "paragraphs": [
+        "Ordering sleeves for a double-sleeved binder is straightforward once you match pack counts to page capacity. Major inner sleeves and outer matte sleeves ship in 100-count packs. Because 9-pocket and 12-pocket albums hold 360 or 480 cards, buying in full packs leaves handy spares for damaged sleeves.",
+        "Moving double-sleeved cards between binders and storage boxes brings stricter insert tolerances. Retail Pokémon Elite Trainer Boxes offer ~70 × 96 mm tray slots that accept double-sleeved stacks, whereas narrow booster-bundle cardboard trays and older 80-card plastic boxes pinch outer corners. A 100-card double-sleeved Commander deck measures 65–72 mm thick, requiring true 100+ capacity deck boxes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Double-sleeved cards rarely tear side-loading pockets from quality brands, because 68–70 mm pockets leave 2–4 mm of side clearance around 66 mm outer sleeves. The real risk is spine over-compression. Filling all 360 or 480 slots with thick 120-micron outer sleeves and sealable inners strains the zipper teeth and forces pages to bow, which can put gentle warp pressure on inner-column cards over long-term storage.",
+      "question": "Can double-sleeved cards damage a 9-pocket or 12-pocket binder?"
+    },
+    {
+      "answer": "For long-term binder archiving, single-sleeving in a PVC-free inner or outer matte sleeve is usually preferable unless you frequently pull cards out for tournament play. A single 100-micron matte sleeve protects against edge wear, humidity, and binder-pocket friction while keeping stack thickness around 0.52 mm. Double-sleeving makes the most sense for high-value trade binders or deck-staple playset folios where cards move directly into playable decks.",
+      "question": "Should you double-sleeve cards stored permanently in an archival binder?"
+    },
+    {
+      "answer": "Thinner 80- to 100-micron outer sleeves—such as Ultimate Guard Katanas, Ultra PRO Eclipse, or clear penny-adjacent binder sleeves paired with 40-micron inner sleeves—fit 9-pocket and 12-pocket binders with the least spine bulge. Thick 120-micron Dragon Shield Mattes remain popular for durability, but combining them with sealable inner sleeves pushes a 360-card binder near its maximum gusset limit and leaves very little zipper slack.",
+      "question": "Which outer sleeves work best for double-sleeved binder pages?"
+    },
+    {
+      "answer": "Strap-closure binders—including elastic-band 9-pocket and 12-pocket folios—can hold double-sleeved cards physically inside their pockets, yet they create a worse long-term fit problem than zippered models. Because elastic straps pull tightly across the front cover edges while the spine remains rigid, a thick 25–29 mm double-sleeved stack causes the covers to pinch inward and bend the outer-column cards along the strap line.",
+      "question": "Do double-sleeved cards fit in strap-closure binders without a zipper?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "should-you-sleeve-cards-before-putting-them-in-a-binder",
+    "how-to-organize-a-pokemon-master-set-binder",
+    "best-graded-card-slab-binders-psa-cgc",
+    "how-to-store-filled-card-binders-vertical-vs-flat",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Vault X Exo-Tec 9-Pocket",
+    "Ultimate Guard Zipfolio 360"
+  ]
+}

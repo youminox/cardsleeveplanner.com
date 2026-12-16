@@ -1,0 +1,182 @@
+{
+  "id": 128,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "frosthaven-card-sleeve-size-and-count",
+  "primaryKeyword": "frosthaven card sleeve size",
+  "secondaryKeywords": [
+    "frosthaven card sleeve size chart",
+    "frosthaven card sleeve size guide",
+    "2,374 cards · 2 sizes",
+    "board game sleeves archival"
+  ],
+  "title": "Frosthaven Card Sleeve Size & Pack Budget Breakdown",
+  "metaDescription": "How to sleeve Frosthaven's 924 Standard and 1,450 Mini Euro cards efficiently without spending over $120 or overflowing the trays.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "wordCount": 1512,
+  "readTimeMinutes": 7,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "2,374 Cards · 2 Sizes",
+  "directAnswer": "Frosthaven card sleeve size planning covers 2,374 cards across two dimensions: 876 Standard cards at 63.5 x 88 mm (2.5 x 3.46 inches) and 1,498 Mini Euro cards at 44 x 68 mm (1.73 x 2.68 inches). To sleeve the full box using 60-micron archival polypropylene, budget 8 packs of Sleeve Kings Standard 63.5x88mm and 14 packs of Sleeve Kings Mini Euro 45x68mm.",
+  "keyTakeaways": [
+    "Spec Highlight: 2,374 cards · 2 sizes total—876 Standard (63.5 x 88 mm) and 1,498 Mini Euro (44 x 68 mm).",
+    "Full-box 60-micron coverage takes 22 packs (110 sleeves/pack): 8x Sleeve Kings Standard 63.5x88mm and 14x Sleeve Kings Mini Euro 45x68mm.",
+    "100-micron premium sleeves add ~475 mm of total stack height, overflowing stock plastic trays and splitting paper character tuck boxes.",
+    "Active-campaign sleeving cuts pack count by ~65% while protecting every shuffled deck at the table."
+  ],
+  "comparisonTable": {
+    "caption": "Frosthaven Card Sleeve Size Chart: Dimensions, Pack Math & Stack Thickness",
+    "headers": [
+      "Card Format / Deck Group",
+      "Card Count",
+      "Dimensions (mm / in)",
+      "60-Micron Packs (110/pk)",
+      "100-Micron Packs (100/pk)",
+      "Added Stack Height (60µm vs. 100µm)"
+    ],
+    "rows": [
+      [
+        "Standard: Character Abilities & Events",
+        "876",
+        "63.5 x 88 mm (2.50\" x 3.46\")",
+        "8 packs (880 sleeves)",
+        "9 packs (900 sleeves)",
+        "+105 mm vs. +175 mm"
+      ],
+      [
+        "Mini Euro: Modifiers, Monsters & Items",
+        "1,498",
+        "44 x 68 mm (1.73\" x 2.68\")",
+        "14 packs (1,540 sleeves)",
+        "15 packs (1,500 sleeves)",
+        "+180 mm vs. +300 mm"
+      ],
+      [
+        "Full Base Game Total (All Decks)",
+        "2,374",
+        "2 Sizes Combined",
+        "22 packs (2,420 sleeves)",
+        "24 packs (2,400 sleeves)",
+        "+285 mm vs. +475 mm"
+      ],
+      [
+        "Active-Play Smart Bundle (4 Players)",
+        "~720",
+        "300 Standard / 420 Mini Euro",
+        "3 Standard + 4 Mini Euro",
+        "3 Standard + 5 Mini Euro",
+        "+86 mm vs. +144 mm"
+      ],
+      [
+        "Solo Scenarios Expansion (Optional)",
+        "17",
+        "44 x 68 mm (Mini Euro Items)",
+        "Covered by base spares",
+        "Covered by base spares",
+        "+2 mm vs. +3.4 mm"
+      ],
+      [
+        "Recommended Sleeve Cut Spec",
+        "—",
+        "63.5x88mm / 45x68mm fit",
+        "0.5–1.5 mm side margin",
+        "1.0–2.0 mm side margin",
+        "Zero bowing on 320 gsm stock"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Standard (63.5 x 88 mm / 2.50\" x 3.46\"): 876 cards covering all 17 character class ability decks plus Summer Outpost, Winter Outpost, Summer Road, Winter Road, and Boat event decks.",
+        "Mini Euro (44 x 68 mm / 1.73\" x 2.68\"): 1,498 cards covering player, ally, and monster attack modifiers, monster ability decks, items, battle goals, loot cards, personal quests, and random dungeons."
+      ],
+      "heading": "Frosthaven Card Sleeve Size Chart and Deck Breakdown",
+      "id": "frosthaven-card-sleeve-size-chart-and-deck-breakdown",
+      "paragraphs": [
+        "Every Frosthaven card sleeve size guide starts with one critical relief: Cephalofair Games standardized the entire 2,374-card base box onto two formats. Across 2,374 cards · 2 sizes, you only need Standard Poker/Card Game sleeves for large cards and Mini Euro sleeves for small decks. Unlike sprawling deck-builders with custom tarot or square formats, Frosthaven uses uniform 320 gsm card stock throughout.",
+        "Pay close attention to Mini Euro cut tolerances when reading a Frosthaven card sleeve size chart. Because Frosthaven's small cards measure 44 x 68 mm, sleeves cut at 44 x 67 mm can leave the top edge exposed or bow the cardstock laterally. A 45 x 68 mm sleeve cut—such as Sleeve Kings Mini Euro 45x68mm—provides 1 mm of horizontal clearance so cards slide in smoothly without edge curl."
+      ]
+    },
+    {
+      "bullets": [
+        "Full Archival (All 2,374 Cards): 8 packs of 110-count Standard (880 sleeves) + 14 packs of 110-count Mini Euro (1,540 sleeves) = 22 packs total. Using 100-count packs requires 9 Standard + 15 Mini Euro (24 packs).",
+        "Active-Campaign Smart Bundle (~720 Cards): 3 packs Standard (330 sleeves) + 4 packs Mini Euro (440 sleeves) = 7 packs total, saving roughly 68% on sleeve costs.",
+        "High-Wear Priority Decks: Always sleeve Attack Modifiers, Loot, Battle Goals, and active Level 1/X Character Abilities before Session 1; these decks handle 90% of table shuffling."
+      ],
+      "heading": "Full-Box vs. Active-Campaign Pack Math",
+      "id": "full-box-vs-active-campaign-pack-math",
+      "paragraphs": [
+        "Buying sleeves for Frosthaven forces an early decision between 100% archival completion and active-play efficiency. Full-box sleeving demands 2,374 sleeves, leaving roughly 60% of your purchase sitting untouched inside sealed class boxes and unopened event decks during the first year of play. For 110-count packs, 8 Standard packs yield just 4 spare sleeves—meaning zero margin for manufacturing defects if you sleeve everything up front.",
+        "Active-campaign sleeving solves both budget and storage friction without compromising table protection. You sleeve your four active characters' starting hands, all attack modifier decks, loot, battle goals, and the monster ability decks required for your current scenario, then transfer sleeves only as classes retire or new monsters appear."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Fresh polypropylene sleeves trap micro-pockets of air that inflate deck height by 15–20%. After sleeving attack modifiers or character abilities, stack them in 50-card bricks under two heavy hardcover books for 24 hours to evacuate trapped air before returning them to Frosthaven's trays.",
+        "title": "Pro-Tip: Compress Fresh Decks Before Tray Storage"
+      },
+      "heading": "Box Insert Fit and Stack Thickness Realities",
+      "id": "box-insert-fit-and-stack-thickness-realities",
+      "paragraphs": [
+        "Frosthaven's stock cardboard character tuck boxes and vacuum-formed plastic wells were engineered around unsleeved cards averaging 0.31 mm thick. Adding 60-micron sleeves (0.12 mm per card across two walls) adds 285 mm of linear stack thickness across all 2,374 cards; jumping to 100-micron premium sleeves (0.20 mm per card) adds 475 mm—nearly 19 inches of extra material that will not sit flush inside stock compartments.",
+        "In practice, Sleeve Kings Standard 63.5x88mm (60 microns) fit inside individual character tuck boxes only if you leave locked higher-level ability cards unsleeved until earned. Similarly, the Mini Euro plastic wells comfortably hold 60-micron sleeved modifiers and loot, whereas 100-micron sleeves force you to offload event decks or item shops into an external deck box, 16-pocket binder pages, or an aftermarket wooden organizer."
+      ]
+    },
+    {
+      "heading": "Archival Material Standards for Heavy Campaigns",
+      "id": "archival-material-standards-for-heavy-campaigns",
+      "paragraphs": [
+        "A full Frosthaven campaign frequently runs 70 to 100 scenarios across two to four years, making board game sleeves archival chemistry essential rather than optional. Avoid cheap PVC or vinyl sleeves, which leach plasticizers as they age, turning cloudy and pulling ink off Frosthaven's dark-bordered attack modifiers and event backs. Look explicitly for 100% cast polypropylene (CPP) labeled PVC-free and acid-free.",
+        "For gauge and finish, 60-micron clear polypropylene strikes the optimal mechanical balance. Ultra-thin 40-micron penny sleeves split along the seams during frequent Bless/Curse shuffling, while stiff 100-micron glossy sleeves make 12-card monster ability decks top-heavy and prone to sliding across the table. Clear, non-matte fronts also preserve Frosthaven's fine iconography and dark dungeon contrast under dining-room lighting."
+      ]
+    },
+    {
+      "bullets": [
+        "Order 8x Sleeve Kings Standard 63.5x88mm and 14x Sleeve Kings Mini Euro 45x68mm for complete coverage, or 3x Standard and 4x Mini Euro for an active-play setup.",
+        "Sleeve the Player and Monster Attack Modifier decks, Loot deck, and Battle Goals before organizing the first outpost phase.",
+        "Store unlocked Shop Items in 16-pocket Mini Euro binder sheets rather than loose trays to speed up town-phase browsing and free box volume."
+      ],
+      "heading": "Recommended Sleeve Models and Budget Checklist",
+      "id": "recommended-sleeve-models-and-budget-checklist",
+      "paragraphs": [
+        "Choosing packs sized at 110 sleeves minimizes leftover waste across Frosthaven's specific card counts. Pairing Sleeve Kings Standard 63.5x88mm with Sleeve Kings Mini Euro 45x68mm aligns closely with the 876 Standard and 1,498 Mini Euro totals, delivering consistent seam welds, identical wall thickness, and uniform clarity across every deck on the table.",
+        "Even if you plan to sleeve every card eventually, stage the work in batches rather than opening all 22 packs before Scenario 1. Sleeve your active party and shared modifier pools first, then keep spare packs inside a dedicated storage bin to sleeve new unlocks, personal quests, and monster decks as your outpost expands."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "The Frosthaven card sleeve size requirement splits cleanly into two formats: Standard Card Game (63.5 x 88 mm, or 2.50 x 3.46 inches) for the 876 character ability and outpost/road/boat event cards, and Mini Euro (44 x 68 mm, or 1.73 x 2.68 inches) for the 1,498 attack modifiers, monster ability decks, items, battle goals, loot cards, and personal quests. No oversized or square sleeves are needed for cards.",
+      "question": "What is the exact Frosthaven card sleeve size for every deck?"
+    },
+    {
+      "answer": "Not comfortably if you sleeve every locked card at once. While 60-micron sleeves fit active decks inside the stock trays, sleeving all 2,374 cards adds roughly 285 mm of linear height at 60 microns and 475 mm at 100 microns. Tight character tuck boxes and Mini Euro wells will overflow unless you leave locked content unsleeved, move unlocked items to a binder, or upgrade to a third-party wooden organizer.",
+      "question": "Will all 2,374 sleeved cards fit back into the original Frosthaven box insert?"
+    },
+    {
+      "answer": "For 100% full-box coverage, buy 8 packs of Sleeve Kings Standard 63.5x88mm (880 sleeves for 876 cards) and 14 packs of Sleeve Kings Mini Euro 45x68mm (1,540 sleeves for 1,498 cards), totaling 22 packs. If you prefer active-campaign sleeving—protecting only unlocked heroes, active monster decks, modifiers, and loot—3 Standard packs and 4 Mini Euro packs cover a typical four-player table.",
+      "question": "How many packs of Sleeve Kings do I need for Frosthaven?"
+    },
+    {
+      "answer": "Most Frosthaven collectors choose 60-micron sleeves over 100-micron premium sleeves. At 2,374 cards, 60-micron polypropylene provides tear resistance for heavy shuffling while adding 40% less thickness than 100-micron film. Thick 100-micron sleeves make tall monster ability stacks slide apart on the table and guarantee tray overflow inside the box, whereas 60-micron sleeves keep stacks stable and preserve reasonable insert fit.",
+      "question": "Should I sleeve Frosthaven with 60-micron or 100-micron sleeves?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "why-board-game-inserts-dont-fit-sleeved-cards",
+    "how-much-thickness-sleeving-adds-to-board-game-decks",
+    "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+    "should-you-sleeve-every-board-game-cost-benefit-framework",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard 63.5x88mm",
+    "Sleeve Kings Mini Euro 45x68mm"
+  ]
+}

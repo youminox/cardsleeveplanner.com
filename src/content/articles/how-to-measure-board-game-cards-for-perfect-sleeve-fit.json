@@ -1,0 +1,176 @@
+{
+  "id": 39,
+  "type": "informational",
+  "cluster": "board-game-sleeves",
+  "slug": "how-to-measure-board-game-cards-for-perfect-sleeve-fit",
+  "primaryKeyword": "how to measure cards for sleeves",
+  "secondaryKeywords": [
+    "how to measure cards for sleeves chart",
+    "how to measure cards for sleeves guide",
+    "0.5 mm sizing method",
+    "board game sleeves archival"
+  ],
+  "title": "How to Measure Board Game Cards for Exact Sleeve Fit",
+  "metaDescription": "Why measuring to 0.5 mm matters, adding 2–3 mm external sleeve clearance, and avoiding confusion between Standard American and Euro cuts.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1288,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "0.5 mm Sizing Method",
+  "directAnswer": "To measure board game cards for sleeves, apply the 0.5 mm sizing method using a steel metric ruler or caliper: record width and height across three cards to the nearest 0.5 mm, then pick PVC-free polypropylene sleeves with 2 mm extra outer width and 2-3 mm extra height. Standard formats span 41x63 mm to 63.5x88 mm in 60-100 micron gauges.",
+  "keyTakeaways": [
+    "Measure width and height to the nearest 0.5 mm; rounding to whole millimeters confuses adjacent standards like 56x87 mm and 57.5x89 mm.",
+    "Select sleeves with ~2 mm extra outer width so side heat-welds leave 0.5-1.0 mm internal clearance without bowing cards.",
+    "Match pack math to deck size: Sleeve Kings Standard USA includes 110 sleeves (60 um), while Gamegenic Prime Sleeves ship in 50-count packs (100 um).",
+    "Verify box insert depth early—60-micron sleeves add ~40% stack height, while 100-micron sleeves add ~65%."
+  ],
+  "comparisonTable": {
+    "caption": "Board Game Card Sizing Chart: Exact Metric Dimensions, Stack Math, and Pack Sizing",
+    "headers": [
+      "Card Format",
+      "Card Size (mm)",
+      "Inch Equivalent",
+      "Outer Sleeve (mm)",
+      "100-Card Stack (60 um / 100 um)",
+      "Pack Math Example"
+    ],
+    "rows": [
+      [
+        "Mini USA",
+        "41 x 63 mm",
+        "1.61 x 2.48 in",
+        "43 x 65 mm",
+        "43 mm / 51 mm",
+        "1x 110-ct pack per 100 cards"
+      ],
+      [
+        "Mini European",
+        "44 x 68 mm",
+        "1.73 x 2.68 in",
+        "46 x 71 mm",
+        "43 mm / 51 mm",
+        "2x 50-ct packs per 100 cards"
+      ],
+      [
+        "Standard USA",
+        "56 x 87 mm",
+        "2.20 x 3.43 in",
+        "58 x 89 mm",
+        "44 mm / 52 mm",
+        "1x 110-ct Sleeve Kings pack = 110 cards"
+      ],
+      [
+        "Standard American",
+        "57.5 x 89 mm",
+        "2.26 x 3.50 in",
+        "59 x 91 mm",
+        "44 mm / 52 mm",
+        "3x 50-ct packs for 120-150 cards"
+      ],
+      [
+        "Standard European",
+        "59 x 92 mm",
+        "2.32 x 3.62 in",
+        "61-62 x 94 mm",
+        "44 mm / 52 mm",
+        "2x 50-ct packs per 100 cards"
+      ],
+      [
+        "Standard CCG/TCG",
+        "63.5 x 88 mm",
+        "2.50 x 3.46 in",
+        "66 x 91 mm",
+        "45 mm / 53 mm",
+        "3x 50-ct Gamegenic Prime = 150 cards"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Target +2.0 mm outer width (+0.5-1.0 mm internal slack after accounting for 0.5-0.75 mm heat-welds per edge).",
+        "Target +2.0 to +3.0 mm outer height so the top card edge stays recessed below the sleeve opening."
+      ],
+      "heading": "How to Measure Cards for Sleeves Using the 0.5 mm Sizing Method",
+      "id": "how-to-measure-cards-for-sleeves-using-the-0-5-mm-method",
+      "paragraphs": [
+        "Publisher rulebooks and rough inch estimates often lead to buying hundreds of sleeves that buckle or split at the seam. Major board game formats differ by just 1.0 to 1.5 mm—such as Standard USA (56 x 87 mm), Standard American/Chimera (57.5 x 89 mm), and Standard European (59 x 92 mm). The 0.5 mm sizing method measures physical cards to half-millimeter precision before matching internal sleeve clearance.",
+        "Lay a card flat against a rigid steel metric ruler or digital caliper, measuring straight edges rather than rounded corners. Sample three cards from separate decks in the box, as factory die-cutting tolerances commonly drift by +/-0.3 to +/-0.5 mm between expansions and print runs."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Verify whether American-style cards measure 56.0 mm or 57.5 mm wide. Sleeve Kings Standard USA is cut specifically for 56 x 87 mm cards; forcing wider 57.5 mm cards inside stresses side welds, whereas 59 x 91 mm sleeves fit 57.5 mm cards cleanly.",
+        "title": "Pro-Tip: Avoid the 56 x 87 mm vs. 57.5 x 89 mm Trap"
+      },
+      "heading": "Using a How to Measure Cards for Sleeves Chart Across Print Standards",
+      "id": "how-to-measure-cards-for-sleeves-chart-and-standards",
+      "paragraphs": [
+        "Once you log exact 0.5 mm dimensions, match them against regional card formats. North American and European printers use distinct sheet dies, creating tight gaps that fool the naked eye. A 57.5 x 89 mm card forced into a 56 x 87 mm sleeve bows immediately, while a 56 x 87 mm card inside a 59 x 92 mm sleeve shifts diagonally during shuffles.",
+        "Check whether sleeve brands list maximum card size or outer cut dimensions. Some packages state 'fits up to 57 x 89 mm,' while others print the outer sleeve cut (59 x 91 mm). Cross-referencing both specs on a how to measure cards for sleeves chart prevents buying sleeves with excess top flap."
+      ]
+    },
+    {
+      "heading": "Board Game Sleeves Archival Specs: Polypropylene and Micron Thickness",
+      "id": "board-game-sleeves-archival-materials-and-microns",
+      "paragraphs": [
+        "Exact fit stops mechanical corner wear, but archival safety depends on material chemistry. True board game sleeves archival protection requires 100% virgin polypropylene certified acid-free and PVC-free. Cheap vinyl or non-archival sleeves contain PVC plasticizers that migrate over years, turning sticky and lifting ink from card borders.",
+        "Wall thickness—measured in microns (um)—balances shuffle durability against deck bulk. Standard 60-micron sleeves like Sleeve Kings Standard USA resist seam splits while keeping tall decks manageable. For heavy deckbuilders, 100-micron Gamegenic Prime Sleeves double wall rigidity and offer crisp optical clarity without clouding card art."
+      ]
+    },
+    {
+      "bullets": [
+        "Measure molded insert tray width and depth before buying—66 x 91 mm outer sleeves will not fit 65 mm wells.",
+        "Compress newly sleeved stacks under a heavy book overnight to expel trapped air and reduce initial bloat by 10-15%."
+      ],
+      "heading": "Real Pack Math and Box Insert Fit Realities",
+      "id": "pack-math-and-box-insert-fit-realities",
+      "paragraphs": [
+        "Calculate exact pack counts before ordering, especially for 110-card or 165-card decks. Sleeve Kings Standard USA ships in 110-count packs that cover 110-card base games in one bag, whereas 50-count Gamegenic Prime Sleeves require three packs (150 sleeves) for a 120-card deck—leaving spares for splits or promos.",
+        "Stock box inserts often reject sleeved decks. An unsleeved 100-card deck of 300 gsm stock stands about 31 mm tall. Adding 60-micron sleeves (0.12 mm per card) expands the stack to ~43 mm (+40%), while 100-micron sleeves (0.20 mm per card) push it to ~52 mm (+65%)."
+      ]
+    },
+    {
+      "heading": "Handling Expansion Print Drift Without Marking Cards",
+      "id": "preventing-print-run-mismatches",
+      "paragraphs": [
+        "Following this how to measure cards for sleeves guide takes under three minutes per game and prevents mismatched expansions. Print runs produced at different factories sometimes vary by 0.5 mm from base-game cards, creating visible tells during hidden-information shuffles if left unchecked.",
+        "Always measure both base and expansion sets before ordering, and size the entire shared deck to the wider card measurement so every sleeve maintains identical outer geometry and seam alignment."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Board game card dies and sleeve cutters operate in metric millimeters, not imperial fractions. A 1/16-inch error equals roughly 1.6 mm—wider than the entire gap between Standard USA (56 x 87 mm), Chimera (57.5 x 89 mm), and Standard European (59 x 92 mm) cards. Measuring directly in millimeters under the 0.5 mm sizing method eliminates rounding errors and ensures your sleeves neither bow card stock nor leave loose side gaps.",
+      "question": "Why shouldn't I use inches when measuring board game cards for sleeves?"
+    },
+    {
+      "answer": "Look for an outer sleeve dimension that is roughly 2.0 mm wider and 2.0 to 3.0 mm taller than your card's 0.5 mm measurement. Because side heat-welds take up about 0.5 to 0.75 mm on each edge, a 2.0 mm outer width margin leaves roughly 0.5 to 1.0 mm of internal glide room. That buffer keeps cards flat while burying the top edge beneath the sleeve opening.",
+      "question": "How much taller and wider should a sleeve be than the card?"
+    },
+    {
+      "answer": "Choose 60-micron sleeves like Sleeve Kings Standard USA for high-card-count games (200+ cards) or tight plastic inserts, since they add about 40% stack height and pack 110 sleeves per bag. Choose 100-micron options like Gamegenic Prime Sleeves for smaller, heavily shuffled deckbuilders where superior rigidity, scuff resistance, and crisp optical clarity outweigh a 65% increase in stack thickness and 50-count pack math.",
+      "question": "Should I choose 60-micron or 100-micron sleeves for large board game decks?"
+    },
+    {
+      "answer": "Archival-safe sleeves use 100% virgin polypropylene rated acid-free and completely PVC-free. Polyvinyl chloride (PVC) relies on chemical plasticizers that off-gas and turn tacky over time, permanently bonding to glossy card coatings or fading inks in warm storage closets. Pairing PVC-free polypropylene sleeves with a snug 2 mm height margin also blocks humidity, skin oils, and dust wear without stressing card edges.",
+      "question": "What makes a card sleeve archival-safe for long-term storage?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-board-game-card-sleeves",
+    "best-catan-card-sleeves",
+    "best-wingspan-card-sleeves",
+    "sleeve-kings-vs-mayday-premium-sleeves",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Sleeve Kings Standard USA",
+    "Gamegenic Prime Sleeves"
+  ]
+}

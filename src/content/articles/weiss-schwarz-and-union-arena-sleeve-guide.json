@@ -1,0 +1,169 @@
+{
+  "id": 133,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "weiss-schwarz-and-union-arena-sleeve-guide",
+  "primaryKeyword": "weiss schwarz sleeve size",
+  "secondaryKeywords": [
+    "weiss schwarz sleeve size chart",
+    "weiss schwarz sleeve size guide",
+    "triple-sleeve · anime tcg",
+    "tcg card sleeves archival"
+  ],
+  "title": "Weiss Schwarz & Union Arena Sleeve & Triple-Sleeving Guide",
+  "metaDescription": "Protecting signed SP anime foils with 63×88 mm inner sleeves, licensed art sleeves, and 69×94 mm matte clear oversleeves.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "wordCount": 1288,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Triple-Sleeve · Anime TCG",
+  "directAnswer": "Weiss Schwarz and Union Arena cards both measure standard TCG size at 63 × 88 mm (2.48 × 3.46 inches). Triple-sleeving anime character art uses three layers: a 64 × 89 mm inner sleeve (50 microns), a 67 × 92 mm art sleeve (100 microns), and a 69 × 94 mm outer sleeve (100–120 microns) packed in 60-count sets for 50–53 card decks.",
+  "keyTakeaways": [
+    "Both Weiss Schwarz and Union Arena use standard 63 × 88 mm sizing—never buy 59 × 86 mm Japanese-size sleeves.",
+    "A triple-sleeve anime TCG stack pairs 64 × 89 mm inners, 67 × 92 mm character sleeves, and 69 × 94 mm oversleeves.",
+    "One 60-count pack of KMC Character Guard or Dragon Shield Outer Sleeves Matte Clear covers 50 Weiss Schwarz cards or 53 Union Arena cards.",
+    "Triple-sleeved decks compress to 42–49 mm thick and 69 × 94 mm wide, requiring 100+ capacity boxes at 72+ mm internal width."
+  ],
+  "comparisonTable": {
+    "caption": "Weiss Schwarz & Union Arena Sleeve Size Chart: Thickness & Pack Math",
+    "headers": [
+      "Stack Component",
+      "Dimensions (mm)",
+      "Imperial (in)",
+      "Wall Gauge",
+      "Pack Math (50–53 Cards)"
+    ],
+    "rows": [
+      [
+        "Raw Card (WS / Union Arena)",
+        "63 × 88 mm",
+        "2.48 × 3.46 in",
+        "300 µm (~12 pt)",
+        "50 WS / 53 UA (incl. 3 AP)"
+      ],
+      [
+        "Layer 1: Inner Perfect Fit",
+        "64 × 89 mm",
+        "2.52 × 3.50 in",
+        "50 µm (2.0 mil)",
+        "100-ct covers 1 deck + 47–50 spares"
+      ],
+      [
+        "Layer 2: Art Sleeve (HG)",
+        "67 × 92 mm",
+        "2.64 × 3.62 in",
+        "90–100 µm (3.5–4.0 mil)",
+        "65–75-ct covers 1 deck + 12–25 spares"
+      ],
+      [
+        "Layer 3: KMC Character Guard",
+        "69 × 94 mm",
+        "2.72 × 3.70 in",
+        "100 µm (4.0 mil)",
+        "60-ct covers 1 deck + 7–10 spares"
+      ],
+      [
+        "Layer 3: Dragon Shield Outer Matte Clear",
+        "69 × 94 mm",
+        "2.72 × 3.70 in",
+        "120 µm (4.7 mil)",
+        "60-ct covers 1 deck + 7–10 spares"
+      ],
+      [
+        "Compressed 3-Layer Deck Stack",
+        "69 × 94 mm",
+        "2.72 × 3.70 in",
+        "0.82–0.86 mm/card",
+        "42–46 mm (WS) / 45–49 mm (UA)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Raw card footprint: 63 × 88 mm (~0.30 mm card stock).",
+        "Art sleeve outer cut: 67 × 92 mm for clean foil centering."
+      ],
+      "heading": "Weiss Schwarz and Union Arena Card Dimensions",
+      "id": "weiss-schwarz-and-union-arena-card-dimensions",
+      "paragraphs": [
+        "Players crossing over from Yu-Gi-Oh! or Cardfight!! Vanguard often buy 59 × 86 mm Small sleeves by habit. Both Bushiroad's Weiss Schwarz and Bandai's Union Arena print on full 63 × 88 mm (2.48 × 3.46 inch) standard TCG cardstock. Any accurate Weiss Schwarz sleeve size guide starts with matching that 63 × 88 mm core rather than Japanese mini formats.",
+        "Licensed anime character sleeves (Bushiroad Sleeve Collection HG and Bandai art lines) are cut to 67 × 92 mm—one millimeter wider and taller than standard 66 × 91 mm tournament sleeves. That extra clearance centers an inner-sleeved foil without corner buckling and aligns cleanly inside 69 × 94 mm oversleeves."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Official Bushiroad and Bandai regional floor rules frequently cap decks at two sleeve layers (art sleeve plus oversleeve) to ensure consistent shuffling. Verify event rules before triple-sleeving for regionals.",
+        "title": "Pro Tip: Check Tournament Layer Caps Before Regionals"
+      },
+      "heading": "Triple-Sleeve Stack Architecture and Thickness Math",
+      "id": "triple-sleeve-architecture-and-stack-math",
+      "paragraphs": [
+        "A triple-sleeve anime TCG build pairs three graduated polypropylene layers. Load a 64 × 89 mm inner sleeve (50 µm) upside down over the card, then slide it upright into a 67 × 92 mm character sleeve to seal all four edges around SP, SEC, or SR★ foils. Cap the art sleeve with a 69 × 94 mm outer sleeve loaded bottom-open to block spills.",
+        "Each sleeved card measures 0.82 to 0.86 mm thick. A 50-card Weiss Schwarz deck compresses to 42–46 mm, while a 53-card Union Arena stack reaches 45–49 mm. Fresh stacks trap air pockets up to 55 mm tall until pressed under a heavy book for 24 hours."
+      ]
+    },
+    {
+      "bullets": [
+        "Pick Dragon Shield Outer Sleeves Matte Clear for anti-static mash shuffling and thick corner durability.",
+        "Pick KMC Character Guard for slimmer 53-card stacks or decorative metallic frame borders."
+      ],
+      "heading": "KMC Character Guard vs. Dragon Shield Outer Sleeves Matte Clear",
+      "id": "kmc-character-guard-vs-dragon-shield-outer-sleeves",
+      "paragraphs": [
+        "Dragon Shield Outer Sleeves Matte Clear and KMC Character Guard both measure 69 × 94 mm, ship in 60-count packs, and protect 67 × 92 mm character art without bowing. Choosing between them comes down to shuffle texture and stack height.",
+        "Dragon Shield Outer Sleeves Matte Clear use 120-micron (4.7 mil) polypropylene with a gloss front and textured matte-clear back. That texture breaks static cling, cuts glare, and gives confident mash-shuffle grip while adding 2 mm to deck height. KMC Character Guard runs near 100 microns (4.0 mil), creating a slimmer stack with clear or printed border options, though smooth backs feel slick initially."
+      ]
+    },
+    {
+      "heading": "Pack Math and Archival Sleeve Standards",
+      "id": "pack-math-and-archival-material-standards",
+      "paragraphs": [
+        "Checking a Weiss Schwarz sleeve size chart alongside deck counts prevents coming up short before locals. Weiss Schwarz decks contain strictly 50 cards (42 main plus 8 Climax cards), so one 60-count outer pack covers the deck with 10 spares. Current Bushiroad HG art packs supply 75 sleeves, leaving 25 backups.",
+        "Union Arena requires 50 main cards plus 3 Action Point (AP) cards—53 cards minimum. One 60-count pack of KMC Character Guard or Dragon Shield Outer Sleeves Matte Clear still covers all 53 cards with 7 spares, whereas 50-count packs leave you three short. For TCG card sleeves archival safety, use 100% PVC-free, acid-free polypropylene across every layer so plasticizers never yellow fronts or weld ink onto glossy art sleeves."
+      ]
+    },
+    {
+      "heading": "Deck Box and Factory Insert Fit Realities",
+      "id": "deck-box-and-insert-fit-realities",
+      "paragraphs": [
+        "Standard 60-card and 80-card deck boxes fail triple-sleeved anime decks. Economy plastic boxes typically measure 67–68 mm wide internally and 38–44 mm deep—tight tolerances built for single-sleeved 66 × 91 mm decks. Forcing 69 × 94 mm oversleeves inside pinches corners and creates permanent wave creases along top seals.",
+        "Step up to a 100+ double-sleeved capacity deck box with at least 72–76 mm internal width, 96–98 mm height, and 55–70 mm depth. Remove factory cardboard inserts inside Weiss Schwarz Trial Deck+ or Union Arena Starter Deck boxes immediately; those cutouts cannot clear 69 × 94 mm edges."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Weiss Schwarz cards measure 63 × 88 mm (2.48 × 3.46 inches), matching standard TCG sizing. For single-sleeving, use 66 × 91 mm matte sleeves or 67 × 92 mm character sleeves. For full triple-sleeving, layer a 64 × 89 mm inner sleeve, a 67 × 92 mm art sleeve, and a 69 × 94 mm outer sleeve. Never buy 59 × 86 mm Japanese-size sleeves.",
+      "question": "What is the exact Weiss Schwarz sleeve size?"
+    },
+    {
+      "answer": "Yes. Both Bushiroad's Weiss Schwarz and Bandai's Union Arena print on 63 × 88 mm standard TCG stock, so every 64 × 89 mm inner, 67 × 92 mm character sleeve, and 69 × 94 mm oversleeve fits both games identically. The only practical difference is deck math: Weiss Schwarz requires 50 cards, whereas Union Arena needs 50 main cards plus 3 Action Point cards (53 total).",
+      "question": "Do Weiss Schwarz and Union Arena use the exact same sleeve sizes?"
+    },
+    {
+      "answer": "Before air settles, a newly triple-sleeved 50-card deck swells to 52–56 mm tall and resists fitting into narrow deck boxes. After pressing out trapped air under a flat weight for 24 hours, a 50-card Weiss Schwarz deck compresses to 42–46 mm and a 53-card Union Arena stack settles to 45–49 mm. Both fit cleanly inside 100+ capacity boxes measuring 72+ mm wide.",
+      "question": "How thick is a triple-sleeved Weiss Schwarz or Union Arena deck?"
+    },
+    {
+      "answer": "Both are 69 × 94 mm PVC-free polypropylene oversleeves sold in 60-count packs that protect 67 × 92 mm art sleeves cleanly. Choose Dragon Shield Outer Sleeves Matte Clear (120 microns) if you want textured anti-static backs and reliable mash-shuffle grip. Choose KMC Character Guard (around 100 microns) if you prefer a slightly thinner stack or decorative metallic frame borders around your character sleeves.",
+      "question": "Should I buy Dragon Shield Outer Sleeves Matte Clear or KMC Character Guard?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-perfect-fit-inner-sleeves-double-sleeving",
+    "dragon-shield-matte-vs-ultimate-guard-katana",
+    "best-penny-sleeves-for-trading-cards",
+    "complete-card-sleeve-size-chart-mm-and-inches",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Outer Sleeves Matte Clear",
+    "KMC Character Guard"
+  ]
+}

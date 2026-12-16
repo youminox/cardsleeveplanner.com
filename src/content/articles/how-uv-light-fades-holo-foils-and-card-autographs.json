@@ -1,0 +1,166 @@
+{
+  "id": 58,
+  "type": "informational",
+  "cluster": "playmats-displays-care",
+  "slug": "how-uv-light-fades-holo-foils-and-card-autographs",
+  "primaryKeyword": "does sunlight fade pokemon and sports cards",
+  "secondaryKeywords": [
+    "does sunlight fade pokemon and sports cards chart",
+    "does sunlight fade pokemon and sports cards guide",
+    "uv photodegradation guide",
+    "playmats displays care archival"
+  ],
+  "title": "How UV Light Fades Card Ink & Holos (Display Safety Guide)",
+  "metaDescription": "Understanding UVA/UVB damage through windows and LEDs, and what 98% UV-filtering acrylic cabinets actually protect.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1186,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "UV Photodegradation Guide",
+  "directAnswer": "Yes, direct and indirect sunlight permanently fade Pokémon and sports cards through UV photodegradation (280–400 nm). Ultraviolet photons break down magenta and yellow CMYK inks, bleach felt-tip autographs, and cloud holo-foil adhesives. Standard 63.5 x 88.9 mm cards inside basic 35-pt sleeves or toploaders still fade unless protected by 3–5 mm UV-filtering acrylic (98–99% UV block) away from windows.",
+  "keyTakeaways": [
+    "UV-A (315–400 nm) and UV-B (280–315 nm) break magenta and yellow CMYK ink bonds first, shifting faded cards toward washed-out cyan.",
+    "Basic 66 x 91 mm penny sleeves and PVC toploaders block negligible UV-A, letting reflected window light bleach autographs in months.",
+    "Combine 35-pt to 130-pt holders with UV enclosures like the Verani 35-Graded UV Wall Display or Evoretro Acrylic ETB Case.",
+    "Keep display lighting under 300 lux using UV-free 3000K–4000K LEDs and avoid walls exceeding 35 °C."
+  ],
+  "comparisonTable": {
+    "caption": "UV Photodegradation & Card Display Protection Chart",
+    "headers": [
+      "Display / Holder Type",
+      "Wall or Slot Gauge",
+      "UV Filtration & Lux Cap",
+      "Card / Slab Fit Spec",
+      "Primary Fade Risk"
+    ],
+    "rows": [
+      [
+        "Polypropylene Penny Sleeve",
+        "0.05–0.10 mm (2–4 mil)",
+        "<5% UV block; <50 lux",
+        "66 x 91 mm; fits 63.5 x 88.9 mm",
+        "Rapid magenta/yellow ink & auto fade"
+      ],
+      [
+        "Rigid PVC Toploader",
+        "35–130 pt (0.9–3.3 mm)",
+        "~15% UV-B only; <100 lux",
+        "76 x 101 mm outer frame",
+        "Zero UV-A shield; PVC yellowing"
+      ],
+      [
+        "UV Magnetic One-Touch",
+        "35–180 pt (0.9–4.6 mm)",
+        "90–95% UV block; <200 lux",
+        "64 x 89 mm inner well",
+        "Heat buildup in direct sun"
+      ],
+      [
+        "Graded Slab (PSA/CGC/BGS)",
+        "6.0–8.5 mm sonic shell",
+        "Varies by slab era",
+        "80–84 x 135–137 mm footprint",
+        "Auto bleaching & label fade"
+      ],
+      [
+        "Verani 35-Graded UV Wall Display",
+        "~3.0 mm acrylic door",
+        "98% UV block; <300 lux",
+        "35 slabs (5 rows x 7)",
+        "Tight BGS depth on sloped shelves"
+      ],
+      [
+        "Evoretro Acrylic ETB Case",
+        "4.0–5.0 mm UV acrylic",
+        "90–98% UV block; <300 lux",
+        "~187 x 88 x 165 mm + 3 mm",
+        "Shrink-wrap clouding in direct glare"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Magenta and yellow CMYK inks fade first, stripping reds and gold borders.",
+        "Dye-based autographs lose contrast months faster than factory offset ink.",
+        "Frame heat above 35 °C accelerates holo clouding and 12–14 pt card curl."
+      ],
+      "heading": "How UV Photodegradation Fades Card Inks, Autographs, and Holo Foils",
+      "id": "how-uv-photodegradation-fades-card-inks-and-foils",
+      "paragraphs": [
+        "Sunlight emits high-energy UV-B (280–315 nm) and UV-A (315–400 nm) photons alongside blue visible light (400–450 nm). When those photons strike 300–350 gsm cardstock (0.30–0.35 mm, or 12–14 pt), they sever chemical bonds in four-color CMYK offset inks. Organic magenta and yellow dyes decay far faster than cyan or carbon black, turning sun-bleached Pokémon holos and 1990s sports cards into washed-out blue-gray prints.",
+        "Autographed cards fade faster because felt-tip markers use alcohol-soluble dyes instead of solid pigments. Under reflected window glare (1,000–5,000 lux), a blue Sharpie signature turns faint purple within months. Holographic cards also suffer adhesive breakdown when enclosed frames heat past 35 °C, causing foil clouding and curl on standard 63.5 x 88.9 mm stock."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Standard window glass stops most UV-B below 315 nm, yet transmits up to 70% of UV-A (315–400 nm). Reflected daylight still bleaches uncovered holos and ink signatures.",
+        "title": "Residential Window Glass Isn't Enough"
+      },
+      "heading": "Why Penny Sleeves and Standard Toploaders Fail as UV Shields",
+      "id": "why-penny-sleeves-and-toploaders-fail-in-sunlight",
+      "paragraphs": [
+        "Clear 66 x 91 mm polypropylene penny sleeves and 64 x 89 mm inner sleeves stop scratches, not UV damage. Thin polypropylene transmits roughly 95% of UV-A and UV-B straight to card ink. Standard 76 x 101 mm PVC toploaders—from 35-pt (0.9 mm) to 130-pt (3.3 mm) patch slots—block minimal short-wave UV-B while yellowing in sun.",
+        "UV-inhibited magnetic holders (35-pt to 180-pt at 4.6 mm depth) block 90–95% of UV through thicker polystyrene, while PSA, CGC, and BGS slabs (80–84 x 135–137 mm) add 6.0–8.5 mm shells. Still, single holders heat rapidly near windows and benefit from an outer UV-filtering display cabinet."
+      ]
+    },
+    {
+      "bullets": [
+        "Verify shelf depth for 8.2 mm BGS slabs versus 6.2 mm PSA slabs.",
+        "Leave 2–4 mm tolerance inside acrylic ETB cases to protect shrink-wrap corners."
+      ],
+      "heading": "Display Sizing, Pack Math, and Box-Insert Fit Realities",
+      "id": "uv-display-sizing-pack-math-and-box-insert-fit",
+      "paragraphs": [
+        "Filling a 35-card graded wall often represents 600 to 1,000+ opened packs at 1–2 top hits per 36-pack box, making enclosure tolerances vital. The Verani 35-Graded UV Wall Display holds 35 slabs across five seven-card shelves behind a ~3.0 mm shatterproof door (98% UV block). PSA and CGC slabs (~6.2 mm) fit easily, whereas thicker BGS slabs (~8.2 mm) or 130-pt magnetic cases need shelf-lip clearance checks.",
+        "Sealed boxes also suffer ink fade and brittle shrink-wrap. A Pokémon Elite Trainer Box measures ~187 x 88 x 165 mm, holding 9–11 ten-card packs and 65 sleeves. Using an Evoretro Acrylic ETB Case (4.0–5.0 mm UV panels) leaves 2–4 mm clearance so corners never snag while shielding all six faces."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Test your wall with a phone lux app at noon and 4 PM. Readings above 500 lux or direct sunbeams mean you should move the frame or add 99% UV window film.",
+        "title": "Quick Noon Lux Check"
+      },
+      "heading": "Safe Room Lighting, Lux Targets, and Wall Placement",
+      "id": "safe-room-lighting-lux-targets-and-placement",
+      "paragraphs": [
+        "Photodegradation equals light intensity multiplied by exposure hours, so lowering room lux matters as much as 98% UV acrylic. Direct sun hits 30,000–80,000 lux, and bright indirect walls reach 1,000–3,000 lux. Target 150–300 lux using UV-free 3000K–4000K LEDs instead of halogen lights.",
+        "Hang displays perpendicular to windows, keep rooms below 30 °C, and rotate autographs into dark storage every 6–12 months to curb blue-light wear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Standard single-pane window glass stops most short-wave UV-B, yet allows up to 70% of UV-A (315–400 nm) and blue visible light into the room. Reflected daylight at 1,000–3,000 lux slowly breaks down magenta and yellow CMYK inks, bleaches felt-tip autographs, and yellows cheap PVC toploaders over 12 to 24 months. Always use 98% UV-blocking acrylic frames and keep display wall lighting below 300 lux.",
+      "question": "Does indirect sunlight fade Pokémon and sports cards through a window?"
+    },
+    {
+      "answer": "Graded card slabs do not guarantee full UV immunity on their own. While PSA, CGC, and BGS use sonically welded 6.0–8.5 mm rigid plastic cases that shield against physical bends and moisture, UV additive levels vary across slab eras, and none eliminate heat buildup or intense blue visible light. Placing graded slabs inside a 98% UV-blocking enclosure like the Verani 35-Graded UV Wall Display adds essential secondary protection.",
+      "question": "Do PSA, CGC, or BGS graded slabs block UV light on their own?"
+    },
+    {
+      "answer": "Standard household LED bulbs and 3000K–4000K display strips emit virtually zero UV-B or UV-A radiation, making them vastly safer than sunlight, fluorescent tubes, or halogen bulbs. However, bright cool-white LEDs still emit high-energy blue light (400–450 nm) that causes slight cumulative fading if left blazing inches from sensitive dye-based autographs for years. Keep LED accent strips dimmed under 300 lux and mounted several inches away from 35-pt holders.",
+      "question": "Can LED room lights or display strips fade holo cards and autographs?"
+    },
+    {
+      "answer": "Sealed Elite Trainer Boxes (~187 x 88 x 165 mm) lose significant collector value when sunlight fades box art or turns factory shrink-wrap brittle and yellow. Slide sealed boxes into a thick 4.0–5.0 mm UV-treated protector like the Evoretro Acrylic ETB Case, which leaves 2–4 mm of corner clearance to avoid tearing seams. Display shelves away from direct window glare and never let ambient temperatures climb above 30 °C.",
+      "question": "How should I protect sealed Pokémon ETBs and booster boxes from sunlight?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-playmat-tubes-and-carrying-canisters",
+    "best-tcg-tournament-backpacks-and-carry-bags",
+    "how-to-flatten-curled-foil-cards-humidity-science",
+    "ideal-temperature-and-humidity-for-trading-card-storage",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Verani 35-Graded UV Wall Display",
+    "Evoretro Acrylic ETB Case"
+  ]
+}

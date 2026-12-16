@@ -1,0 +1,158 @@
+{
+  "id": 198,
+  "type": "informational",
+  "cluster": "playmats-displays-care",
+  "slug": "setting-up-a-glare-free-spelltable-and-camera-desk-for-tcg",
+  "primaryKeyword": "reduce sleeve glare on spelltable",
+  "secondaryKeywords": [
+    "reduce sleeve glare on spelltable chart",
+    "reduce sleeve glare on spelltable guide",
+    "webcam ocr lighting",
+    "playmats displays care archival"
+  ],
+  "title": "Glare-Free SpellTable & Webcam Desk Setup for TCG Play",
+  "metaDescription": "Pairing diffused side lighting, dark matte playmats, and non-glare frosted sleeves so card-recognition OCR reads every card cleanly.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-05-03",
+  "publishedAt": "2027-05-03",
+  "updatedAt": "2027-05-03",
+  "wordCount": 1205,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Webcam OCR Lighting",
+  "directAnswer": "To reduce sleeve glare on SpellTable, pair matte-front 66 × 91 mm outer sleeves like Ultra PRO Eclipse Matte with dual diffused 5000K LED lights angled 35° to 45° off-axis. Mount a 1080p webcam 18 to 22 inches (457–559 mm) directly above a 24 × 14 inch (610 × 356 mm) non-reflective playmat, keeping 100-card Commander decks legible for SpellTable OCR.",
+  "keyTakeaways": [
+    "Angle diffused 5000K–5600K LEDs at 35°–45° off-axis so reflections bounce away from the webcam lens.",
+    "Use matte-front 66 × 91 mm sleeves like Ultra PRO Eclipse Matte; two 100-count packs cover a Commander deck plus spares.",
+    "Frame a 24 × 14 inch (610 × 356 mm) Paramint Stitched Playmat from 18–22 inches height for sharp SpellTable OCR.",
+    "Lock webcam exposure, focus, and white balance manually, and use 75+ mm deep boxes for double-sleeved stacks."
+  ],
+  "comparisonTable": {
+    "caption": "Reduce Sleeve Glare on SpellTable Chart: Archival & Lighting Specs",
+    "headers": [
+      "Component",
+      "Recommended Spec",
+      "Dimensions / Metric",
+      "OCR & Care Impact"
+    ],
+    "rows": [
+      [
+        "Outer Sleeves",
+        "Matte-front (Ultra PRO Eclipse Matte)",
+        "66 × 91 mm; ~100 µm/wall; 100/pack",
+        "Diffuses glare; keeps titles sharp"
+      ],
+      [
+        "Inner Sleeves",
+        "Clear tight-fit polypropylene",
+        "64 × 89 mm; ~50 µm/wall; 100/pack",
+        "Protects foils; builds ~70 mm stack"
+      ],
+      [
+        "Playmat",
+        "Paramint Stitched Playmat (woven top)",
+        "24 × 14 in (610 × 356 mm); 2 mm thick",
+        "Stops desk glare; frames 16:9 view"
+      ],
+      [
+        "Key Lighting",
+        "Dual diffused 5000K–5600K LEDs",
+        "35°–45° off-axis; CRI ≥ 90; 800–1,000 lux",
+        "Eliminates hotspots; accurate mana pips"
+      ],
+      [
+        "Webcam Mount",
+        "Rigid C-clamp boom arm",
+        "18–22 in (457–559 mm) height; 1080p/30fps",
+        "Fills 90%+ frame; prevents wobble blur"
+      ],
+      [
+        "Deck Box",
+        "Oversized 100+XL rigid box",
+        "75–82 mm internal depth",
+        "Fits 100 double-sleeved cards flat"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Avoid ring lights positioned within 15° of the webcam's vertical axis.",
+        "Add softbox diffusers over bare LEDs to soften foil card glare."
+      ],
+      "heading": "The Physics of Sleeve Glare and Webcam OCR Lighting",
+      "id": "physics-of-sleeve-glare-and-webcam-ocr-lighting",
+      "paragraphs": [
+        "SpellTable relies on optical character recognition (OCR) to read card titles and match art silhouettes across your board. Glossy polypropylene sleeves behave like flat mirrors beneath overhead ceiling lights or monitor-mounted ring lights. Because the angle of incidence equals the angle of reflection, any bulb inside the camera's reflection cone blasts white hotspots straight into the sensor, masking card names.",
+        "To achieve reliable webcam OCR lighting, turn off room ceiling fixtures and position two diffused 5000K–5600K LED panels along the left and right desk edges. Aim them downward at 35° to 45° relative to the playmat so specular reflections bounce outward past the mat borders. Target 800 to 1,000 lux with a CRI of 90 or higher so mana symbols retain true color contrast."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Many matte sleeves only texture the back while keeping a glossy front window. Confirm the front face is anti-glare matte—such as Ultra PRO Eclipse Matte—for SpellTable play.",
+        "title": "Matte-Front vs. Textured-Back Check"
+      },
+      "heading": "Anti-Glare Sleeves, Pack Math, and Box-Insert Realities",
+      "id": "anti-glare-sleeves-pack-math-and-box-fit",
+      "paragraphs": [
+        "Lighting angles solve half the problem; sleeve surface chemistry handles the rest. Glossy fronts reflect stray window light, whereas anti-glare sleeves like Ultra PRO Eclipse Matte use a micro-etched front layer to scatter light across wide angles. Measuring 66 × 91 mm, they fit 63 × 88 mm standard cards with 1.5 mm side clearance and 3 mm top margin.",
+        "Calculate sleeve pack math before ordering. Ultra PRO Eclipse Matte ships in 100-count packs, leaving zero spares for a 100-card Commander deck; buy two packs (200 sleeves) to cover one deck, tokens, and replacements, or two 60-card Constructed decks with sideboards. Double-sleeving with 64 × 89 mm inner sleeves (~50 microns/wall) expands each card to ~0.70 mm thick, creating a 68–72 mm stack that requires a 100+XL deck box with 75–82 mm interior depth instead of tight 60 mm inserts."
+      ]
+    },
+    {
+      "bullets": [
+        "Keep the webcam perpendicular (90°) to the mat to prevent keystoning on your top row.",
+        "Pick dark, low-contrast mat borders so bright white artwork never triggers underexposure."
+      ],
+      "heading": "Playmat Surface Reflectance and Camera Framing Geometry",
+      "id": "playmat-surface-and-camera-framing",
+      "paragraphs": [
+        "Bare wood or laminate desks produce broad sheen that tricks webcam auto-exposure into darkening card frames. A woven fabric playmat with a non-slip base—such as a Paramint Stitched Playmat—eliminates surface glare while defining clear camera boundaries. At 24 × 14 inches (610 × 356 mm) and 2 mm thick, a Paramint Stitched Playmat absorbs stray off-axis light and cushions double-sleeved corners during play.",
+        "Use that 24 × 14 inch (1.71:1) footprint to calibrate camera height on a 16:9 (1.78:1) sensor. Mounting a 1080p webcam 18 to 22 inches (457–559 mm) directly above the mat center fills roughly 90% to 95% of the frame with playable space, keeping text crisp across every zone."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Skip flexible goosenecks that wobble when you roll dice or shuffle. Clamp a rigid overhead boom arm to the rear desk edge so SpellTable OCR stays sharp.",
+        "title": "Rigid Boom Mounts Prevent Blur"
+      },
+      "heading": "Manual Webcam Settings and Playmats Displays Care",
+      "id": "webcam-exposure-and-archival-care",
+      "paragraphs": [
+        "Auto-exposure ruins SpellTable clarity whenever your hand crosses the camera, blowing out white text boxes and foil borders. Open your webcam software (Logi Tune, OBS, or Windows Camera) and lock manual exposure around -5 to -6 EV, disable autofocus at your exact mat distance, and set white balance manually to 5200K.",
+        "Smart playmats displays care keeps glare away long-term. Micro-etched sleeve fronts collect skin oils after 25–30 games, turning slick and reflective—wipe them gently with a dry microfiber cloth or swap worn sleeves from your spare pack. Store your Paramint Stitched Playmat flat or loosely rolled graphic-side out in an archival sleeve away from UV light to prevent edge curl."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "No. Ultra PRO Eclipse Matte sleeves diffuse harsh mirror glare without blurring card names for webcam OCR. While the micro-etched matte front softens rainbow foil shimmer in person, that diffusion helps SpellTable read foil titles and rules text cleanly under 5000K desk lights. For high-value Commander foils, double-sleeving with a clear 64 × 89 mm inner sleeve protects the card surface while preserving clear overhead readability.",
+      "question": "Do Ultra PRO Eclipse Matte sleeves make foil cards too blurry for SpellTable?"
+    },
+    {
+      "answer": "One 100-count pack of 66 × 91 mm sleeves fits a 100-card Commander deck with zero spares, leaving you exposed if a corner splits or turns slick from hand oils. Buying two 100-count packs of Ultra PRO Eclipse Matte gives you 200 sleeves—enough for one 100-card deck, sleeved tokens, and replacements, or two 60-card Constructed decks with 15-card sideboards and 50 spare sleeves.",
+      "question": "How many sleeve packs do I need for a 100-card Commander deck plus spares?"
+    },
+    {
+      "answer": "Mount a 1080p webcam 18 to 22 inches (457 to 559 mm) directly above the center of your 24 × 14 inch (610 × 356 mm) Paramint Stitched Playmat, depending on your lens field of view (typically 78° to 90° diagonal). At this height, a 16:9 sensor frames the stitched perimeter tightly without wasting pixels on surrounding desk clutter, maximizing resolution per 63 × 88 mm card.",
+      "question": "What is the ideal webcam height above a 24 × 14 inch Paramint Stitched Playmat?"
+    },
+    {
+      "answer": "Excess brightness from a single overhead or front-facing lamp triggers webcam auto-exposure blowout rather than helping OCR. When a light sits inside the camera's reflection angle, white borders clip and foil stamps flare out. Lower webcam exposure manually to -5 or -6 EV, lock autofocus, and switch to two diffused 5000K–5600K LED panels positioned 35° to 45° off-axis from the playmat.",
+      "question": "Why does SpellTable fail to scan cards when my desk lamp is bright?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "how-card-playmats-extend-the-lifespan-of-matte-sleeves",
+    "best-starter-card-protection-bundles-for-beginners",
+    "silica-gel-vs-boveda-two-way-packs-for-card-storage",
+    "quiver-time-card-case-vs-enhance-tcg-backpack",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Eclipse Matte",
+    "Paramint Stitched Playmat"
+  ]
+}

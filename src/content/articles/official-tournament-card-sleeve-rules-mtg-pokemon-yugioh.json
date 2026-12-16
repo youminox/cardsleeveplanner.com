@@ -1,0 +1,167 @@
+{
+  "id": 247,
+  "type": "informational",
+  "cluster": "tcg-card-sleeves",
+  "slug": "official-tournament-card-sleeve-rules-mtg-pokemon-yugioh",
+  "primaryKeyword": "tournament card sleeve rules",
+  "secondaryKeywords": [
+    "tournament card sleeve rules chart",
+    "tournament card sleeve rules guide",
+    "mtr / play! / konami rules",
+    "tcg card sleeves archival"
+  ],
+  "title": "Official Tournament Card Sleeve Rules (MTG, Pokémon & YGO)",
+  "metaDescription": "Marked-card checks, matte vs. reflective backs, double-sleeving legality, and when judges require an immediate mid-event resleeve.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-06-21",
+  "publishedAt": "2027-06-21",
+  "updatedAt": "2027-06-21",
+  "wordCount": 1301,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "MTR / Play! / Konami Rules",
+  "directAnswer": "Official tournament card sleeve rules require identical, opaque, non-reflective sleeves across your main deck and sideboard: 66 × 91 mm (2.60 × 3.58 in) for 60- to 100-card MTG and 60-card Pokémon decks, and 62 × 89 mm (2.44 × 3.50 in) Japanese-size sleeves for 40- to 60-card Yu-Gi-Oh! decks. Double-sleeving is capped at two sleeves per card.",
+  "keyTakeaways": [
+    "MTG MTR 3.10 mandates uniform sleeve orientation and full opacity for double-faced cards, favoring black-lined backs like Dragon Shield Dual Matte.",
+    "Play! Pokémon allows only solid-color or official Pokémon art sleeves, banning third-party art and mirrored backs.",
+    "Konami permits distinct Extra Deck sleeve colors and two-layer double-sleeving when one sleeve is completely clear.",
+    "Standard 100-packs cover 75-card builds with spares; 60-count Japanese packs require two boxes for 60-card Main plus 15-card Side decks."
+  ],
+  "comparisonTable": {
+    "caption": "Tournament Card Sleeve Rules Chart: Sizing, Legality & Pack Math",
+    "headers": [
+      "Game / Format",
+      "Card & Sleeve Size",
+      "Rulebook Requirement",
+      "Double-Sleeving",
+      "Packs Needed"
+    ],
+    "rows": [
+      [
+        "MTG Constructed (75 cards)",
+        "63 × 88 mm / 66 × 91 mm (2.60 × 3.58 in)",
+        "MTR 3.10: Identical, opaque (DFCs)",
+        "Allowed (2 max)",
+        "1 × 100-pack (25 spares)"
+      ],
+      [
+        "MTG Commander (100 cards)",
+        "63 × 88 mm / 66 × 91 mm (2.60 × 3.58 in)",
+        "Uniform library; Commander may differ",
+        "Allowed (~68 mm stack)",
+        "1 × 100-pack + spare reserve"
+      ],
+      [
+        "Pokémon Standard (60 cards)",
+        "63 × 88 mm / 66 × 91 mm (2.60 × 3.58 in)",
+        "Solid color or official Pokémon art",
+        "Allowed (1 clear layer)",
+        "1 × 100-pack (40 spares)"
+      ],
+      [
+        "YGO Main + Side (55–75 cards)",
+        "59 × 86 mm / 62 × 89 mm (2.44 × 3.50 in)",
+        "Konami IV.G: Identical, non-reflective",
+        "Allowed (1 must be clear)",
+        "1 × 60-pack (55) or 2 × 60-packs (75)"
+      ],
+      [
+        "YGO Extra Deck (15 cards)",
+        "59 × 86 mm / 62 × 89 mm (2.44 × 3.50 in)",
+        "May differ in color from Main Deck",
+        "Allowed (1 must be clear)",
+        "1 × 60-pack"
+      ],
+      [
+        "Inner Sleeves (Std / YGO)",
+        "64 × 89 mm / 60 × 87 mm",
+        "Clear PVC-free polypropylene (40–50 μm)",
+        "Layer 1 under outer sleeve",
+        "1 × 100-pack per deck"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Standard Outer: 66 × 91 mm (2.60 × 3.58 in) for MTG and Pokémon",
+        "Standard Inner: 64 × 89 mm (2.52 × 3.50 in), 40–50 μm clear fit",
+        "Japanese Outer: 62 × 89 mm (2.44 × 3.50 in) for Yu-Gi-Oh!",
+        "Japanese Inner: 60 × 87 mm (2.36 × 3.43 in) to stop lateral slip"
+      ],
+      "heading": "Standard vs. Japanese Sizing and Archival Sleeve Specs",
+      "id": "card-sizing-and-archival-sleeve-specs",
+      "paragraphs": [
+        "Every tournament card sleeve rules guide starts with card geometry, because oversized pockets cause edge shift and marked-card penalties. Magic: The Gathering and Pokémon use 63 × 88 mm (2.48 × 3.46 in) cards sized for 66 × 91 mm (2.60 × 3.58 in) outer sleeves. Yu-Gi-Oh! uses 59 × 86 mm (2.32 × 3.39 in) cards built for 62 × 89 mm (2.44 × 3.50 in) Japanese-size sleeves.",
+        "For tcg card sleeves archival preservation and clean shuffles, choose acid-free, PVC-free polypropylene rated at 100 to 120 microns (3.9 to 4.7 mil) per wall. Avoid vinyl sleeves, which leach plasticizers onto foils. Ultimate Guard Katana sleeves measure about 100 microns for a snappy shuffle, while Dragon Shield Dual Matte sleeves run 120 microns for rigid corner protection."
+      ]
+    },
+    {
+      "bullets": [
+        "Keep tokens unsleeved or in contrasting colors so they never shuffle into your library.",
+        "Commanders may sit in distinct sleeves in the command zone, but must match the deck if shuffled in."
+      ],
+      "heading": "Magic: The Gathering Rules (MTR Section 3.10)",
+      "id": "mtg-tournament-rules-mtr-3-10",
+      "paragraphs": [
+        "Under MTR Section 3.10, all sleeves across your 60-card main deck and 15-card sideboard must match in color, brand, and wear. If a sleeve bears a corner hologram or seam mark, orient every card identically so the mark lands in the same corner. Double-sleeving is legal if you can still shuffle unassisted.",
+        "Opacity triggers the most deck-check penalties in MTG when running double-faced cards without helper proxies. Single-layer pastel or white sleeves often leak dark card frames under hall lighting. Dual-layer designs like Dragon Shield Dual Matte add a black interior barrier that blocks bleed-through while keeping bright exteriors tournament-legal."
+      ]
+    },
+    {
+      "heading": "Play! Pokémon Tournament Sleeve Regulations",
+      "id": "play-pokemon-sleeve-regulations",
+      "paragraphs": [
+        "The Play! Pokémon Tournament Rules Handbook restricts artwork more tightly than MTG or Konami. Regionals and International Championships permit only solid, single-color sleeves or official Pokémon-branded art sleeves. Third-party anime designs, custom prints, and reflective or mirrored backs are prohibited because glare can expose the bottom card while shuffling.",
+        "Glossy official art sleeves split and peel fast across nine Swiss rounds, creating recognizable wear that judges rule as marked cards. To run official artwork safely, wrap it in clear matte oversleeves—or switch to textured solid backs like Ultimate Guard Katana or Dragon Shield Dual Matte before Round 1."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Never slide 59 × 86 mm Yu-Gi-Oh! cards into 66 × 91 mm Standard sleeves. The 7 mm width gap lets cards twist diagonally during shuffles, creating bent sleeve lips and uneven stacks that judges flag during deck checks.",
+        "title": "Judge-Check Pro Tip: Skip Standard Sleeves for Yu-Gi-Oh!"
+      },
+      "heading": "Konami Yu-Gi-Oh! Official Sleeve Policy",
+      "id": "konami-yugioh-sleeve-policy",
+      "paragraphs": [
+        "Konami's Tournament Policy (Section IV.G) separates Main and Side Decks from the Extra Deck. Your 40- to 60-card Main Deck and 15-card Side Deck must use identical, non-reflective sleeves with zero holographic backings. Meanwhile, your 15-card Extra Deck may use a contrasting color, making Fusion, Synchro, Xyz, and Link monsters easy to separate between games.",
+        "Following Konami's 2020 update, Yu-Gi-Oh! permits double-sleeving up to two layers per card, provided one sleeve is completely clear without borders, logos, or foil accents. Pair 60 × 87 mm clear inner sleeves with 62 × 89 mm Japanese matte outers, or wrap art sleeves inside clear Japanese oversleeves."
+      ]
+    },
+    {
+      "heading": "Pack Math, Stack Height & Deck Box Fit Realities",
+      "id": "pack-math-stack-height-and-box-fit",
+      "paragraphs": [
+        "Proper pack math keeps spare sleeves from the same production batch on hand for split corners. Standard Dragon Shield Dual Matte and Ultimate Guard Katana boxes contain 100 sleeves—covering a 75-card MTG Constructed deck (25 spares) or 60-card Pokémon deck (40 spares). Japanese-size packs, however, ship in 60-count boxes: a 40-card Main plus 15-card Side leaves only 5 spares, while a 60-card Main plus 15-card Side requires two 60-count boxes.",
+        "Sleeve gauge also dictates deck box clearance. Sixty unsleeved cards measure roughly 18 mm (0.71 in) thick. Single-sleeved at 100–120 microns, they reach 37–39 mm; double-sleeved with 50-micron inners, they expand to 43–45 mm (1.77 in). A double-sleeved 100-card Commander deck hits 67–70 mm (2.75 in), outgrowing \"80+\" boxes and requiring full 100+ cases like a Sidewinder 100+ or Boulder 100+."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes. Under MTR 3.10, double-faced cards played without checklist proxies require completely opaque sleeves. Standard single-layer light colors often fail judge opacity tests under bright venue lights, revealing card backs through the sleeve. Dragon Shield Dual Matte sleeves use a solid black inner layer behind colored exteriors, blocking bleed-through across light shades like Peach, Glacier, and Snow while keeping shuffle edges uniform.",
+      "question": "Are Dragon Shield Dual Matte sleeves tournament legal for double-faced MTG cards?"
+    },
+    {
+      "answer": "Yes, across MTG, Pokémon, and Yu-Gi-Oh!, provided you follow each organizer's two-sleeve cap. Pair 64 × 89 mm clear inner sleeves with 66 × 91 mm Standard Katanas for MTG or Pokémon, or 60 × 87 mm inners with 62 × 89 mm Japanese Katanas for Yu-Gi-Oh!. Because Katanas run roughly 100 microns thick, a double-sleeved 60-card deck measures around 43 mm—about 2 mm slimmer than thicker 120-micron sleeves.",
+      "question": "Can you double-sleeve with Ultimate Guard Katana sleeves at sanctioned events?"
+    },
+    {
+      "answer": "No. Konami policy requires your Side Deck to match your Main Deck sleeves identically, not your Extra Deck. During sideboarding between games, Main Deck monsters, Spells, and Traps move between the Main and Side Decks; mismatched sleeves would immediately reveal which cards you sided in. Keep Main and Side cards in one color, and reserve a second color strictly for your 15-card Extra Deck.",
+      "question": "Can your Yu-Gi-Oh! Side Deck use the same sleeves as your Extra Deck?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-non-glare-card-sleeves-for-spelltable",
+    "weiss-schwarz-and-union-arena-sleeve-guide",
+    "best-budget-bulk-matte-tcg-sleeves",
+    "kpop-photocard-pvc-free-sleeve-guide",
+    "best-board-game-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Dragon Shield Dual Matte",
+    "Ultimate Guard Katana"
+  ]
+}

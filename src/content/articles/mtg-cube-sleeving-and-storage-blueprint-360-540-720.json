@@ -1,0 +1,171 @@
+{
+  "id": 48,
+  "type": "informational",
+  "cluster": "deck-boxes-storage",
+  "slug": "mtg-cube-sleeving-and-storage-blueprint-360-540-720",
+  "primaryKeyword": "mtg cube sleeve and storage guide",
+  "secondaryKeywords": [
+    "mtg cube sleeve and storage guide chart",
+    "mtg cube sleeve and storage guide guide",
+    "360 / 540 / 720 cube math",
+    "deck boxes storage archival"
+  ],
+  "title": "MTG Cube Sleeving & Storage Blueprint (360, 540 & 720 Cards)",
+  "metaDescription": "Exact sleeve counts including basic land stations, spare buffers, reusable draft packs, and multi-row boxes that fit a complete Cube.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1216,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "360 / 540 / 720 Cube Math",
+  "directAnswer": "An MTG Cube requires sleeves for the draft pool plus 175–300 basic lands. Standard 66 × 91 mm sleeves stack at ~0.52 mm single-sleeved and ~0.65 mm double-sleeved with 64 × 89 mm inner sleeves. Total stacks span 280–650 mm (11.0–25.6 in), needing 4–8 TitanShield 150ct Matte packs and a Gamegenic Dungeon 1100+ Convertible.",
+  "keyTakeaways": [
+    "Include basic lands in sleeve math: 175–200 for 360 cubes, 200–250 for 540 cubes, and 250–300 for 720 cubes.",
+    "Buy 4, 6, or 8 TitanShield 150ct Matte packs together to guarantee matching dye lots and cut heights.",
+    "Budget 0.52 mm per single-sleeved card and 0.65 mm per compressed double-sleeved card.",
+    "Account for pack shells (+40–95 mm) inside a Gamegenic Dungeon 1100+ Convertible."
+  ],
+  "comparisonTable": {
+    "caption": "MTG Cube Sleeve and Storage Guide Chart: 360 / 540 / 720 Cube Math",
+    "headers": [
+      "Cube Size & Style",
+      "Draft + Lands",
+      "TitanShield 150ct Packs",
+      "Stack (mm / in)",
+      "Box Capacity"
+    ],
+    "rows": [
+      [
+        "360 Single-Sleeved",
+        "535 (360 + 175)",
+        "4 packs (600 sleeves)",
+        "278 mm (10.9 in)",
+        "550+ card case"
+      ],
+      [
+        "360 Double-Sleeved",
+        "535 (360 + 175)",
+        "4 packs + 600 inners",
+        "348 mm (13.7 in)",
+        "600+ card case"
+      ],
+      [
+        "540 Single-Sleeved",
+        "765 (540 + 225)",
+        "6 packs (900 sleeves)",
+        "398 mm (15.7 in)",
+        "800+ two-row box"
+      ],
+      [
+        "540 Double-Sleeved",
+        "765 (540 + 225)",
+        "6 packs + 800 inners",
+        "497 mm (19.6 in)",
+        "Gamegenic Dungeon 1100+"
+      ],
+      [
+        "720 Single-Sleeved",
+        "1,000 (720 + 280)",
+        "7 packs (1,050 sleeves)",
+        "520 mm (20.5 in)",
+        "Gamegenic Dungeon 1100+"
+      ],
+      [
+        "720 Double-Sleeved",
+        "1,000 (720 + 280)",
+        "8 packs + 1,100 inners",
+        "650 mm (25.6 in)",
+        "1100+ (tight w/ shells)"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "360 Cube: 360 draft cards + 175 basic lands (35 per color) = 535 matching sleeves.",
+        "540 Cube: 540 draft cards + 225 basic lands (45 per color) = 765 matching sleeves.",
+        "720 Cube: 720 draft cards + 280 basic lands (56 per color) = 1,000 matching sleeves."
+      ],
+      "heading": "360 / 540 / 720 Cube Math: Lands, Tokens, and Spares",
+      "id": "360-540-720-cube-math-lands-and-tokens",
+      "paragraphs": [
+        "A common mistake in any MTG cube sleeve and storage guide budget is ordering sleeves solely for the 360, 540, or 720 draft cards. Every basic land in your land station needs the exact same outer sleeve so players cannot spot lands while shuffling. On standard 63 × 88 mm cards, an 8-player 360 cube needs 175–200 basics (535–560 total), a 540 cube needs 225 basics (765 total), and a 720 cube needs 280–300 basics (1,000+ total).",
+        "Tokens, emblems, and double-faced cards (DFCs) need separate sleeves. Place 40–60 common tokens in a bright contrasting color so they never shuffle into decks, and pair DFCs with clear 64 × 89 mm inner sleeves and opaque matte outer sleeves."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Tuck 30 to 50 spare sleeves from your initial TitanShield 150ct Matte batch behind a divider. When a corner splits mid-draft or you update the list, every replacement sleeve matches the original cut and texture.",
+        "title": "Pro Tip: Keep 50 Same-Batch Spares Inside the Box"
+      },
+      "heading": "Sleeve Pack Math and Cut-Batch Consistency",
+      "id": "sleeve-pack-math-and-batch-consistency",
+      "paragraphs": [
+        "Standard 100-count packs leave awkward remainders on cubes. Using TitanShield 150ct Matte packs aligns neatly with 360 / 540 / 720 cube math: 4 packs (600 sleeves) cover a 360 cube with 65 spares, 6 packs (900 sleeves) cover a 540 cube with 135 spares, and 7 to 8 packs (1,050–1,200 sleeves) cover a 720 cube plus replacements.",
+        "Order your full sleeve count in one batch. Polypropylene runs vary by 0.3–0.5 mm in height and show subtle back-sheen shifts between lots, creating unintentional marked cards if you mix older and newer packs."
+      ]
+    },
+    {
+      "heading": "Single vs. Double-Sleeved Stack Thickness",
+      "id": "single-vs-double-sleeved-stack-thickness",
+      "paragraphs": [
+        "Real box planning relies on caliper math. Unsleeved MTG cards average 0.305 mm (12 pt). A standard 66 × 91 mm matte sleeve adds ~0.22 mm combined wall thickness, yielding ~0.52 mm per single-sleeved card—or 278 mm (10.9 in) for 360 cubes, 398 mm (15.7 in) for 540 cubes, and 520 mm (20.5 in) for 720 cubes.",
+        "Adding 64 × 89 mm inner sleeves raises compressed thickness to ~0.65 mm per card (348 mm, 497 mm, and 650 mm respectively). Freshly double-sleeved stacks trap air and balloon to ~0.78 mm; press stacks under flat weights for 24–48 hours to reclaim ~100 mm on a 720 cube."
+      ]
+    },
+    {
+      "bullets": [
+        "360 Double-Sleeved + 24 Shells: ~390 mm; fits one row, leaving the second for lands and tokens.",
+        "540 Double-Sleeved + 36 Shells: ~560 mm; fits both rows with ~215 mm left for tokens and dice.",
+        "720 Double-Sleeved + 48 Shells: ~735–770 mm; maxes out both rows, requiring a separate token box."
+      ],
+      "heading": "Box-Insert Fit Realities and Pack Shells",
+      "id": "box-insert-fit-realities-and-pack-shells",
+      "paragraphs": [
+        "Box capacity ratings assume compressed loose cards without dividers or pack shells. A Gamegenic Dungeon 1100+ Convertible provides roughly 775 mm of track across two ~385 mm rows and over 95 mm of width to hold deck boxes or draft shells.",
+        "Reusable 15-card draft shells (Cubeamajigs or Dragon Shield Cube Shells) add ~1.5–2.0 mm of plastic wall per pack—roughly 42 mm for 24 packs, 63 mm for 36 packs, and 84 mm for 48 packs. Inside a Dungeon 1100+ Convertible, a double-sleeved 540 cube in shells takes ~560 mm (leaving room for tokens), whereas a double-sleeved 720 cube hits ~735–770 mm and fills both rows completely."
+      ]
+    },
+    {
+      "heading": "Deck Boxes, Storage, and Archival Care",
+      "id": "archival-storage-and-long-term-care",
+      "paragraphs": [
+        "Fully sleeved cubes weigh 3.5 to 6 pounds, crushing flimsy cardboard longboxes. Rigid cases with magnetic convertible lids and soft microfiber linings—like the Gamegenic Dungeon 1100+ Convertible—keep heavy stacks square in transit without catching sleeve corners.",
+        "For long-term deck boxes storage archival health, use PVC-free, acid-free sleeves, maintain 35–50% relative humidity to curb foil curling, and inspect high-play fixing lands every 10–15 drafts for seam splits."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Count both your draft pool and basic land station. A 360 cube plus 175 lands requires 535 sleeves (4 TitanShield 150ct Matte packs with 65 spares). A 540 cube plus 225 lands needs 765 sleeves (6 packs, 135 spares). A 720 cube plus 280 lands requires 1,000 sleeves (7–8 packs for 1,050–1,200 sleeves). Sleeve 40–60 tokens in a separate contrasting sleeve color for clarity.",
+      "question": "How many sleeves do I need for a 360, 540, or 720 MTG Cube?"
+    },
+    {
+      "answer": "Yes, depending on air compression and pack shells. Compressed to ~0.65 mm per card, 1,000 double-sleeved cards (720 cube plus 280 basic lands) span ~650 mm (25.6 in), leaving ~125 mm across the Dungeon's two ~385 mm rows for tokens and dividers. Adding 48 rigid 15-card pack shells stretches length to ~735–770 mm, filling both rows completely and pushing tokens into another box.",
+      "question": "Does a 720-card double-sleeved cube fit inside a Gamegenic Dungeon 1100+ Convertible?"
+    },
+    {
+      "answer": "TitanShield 150ct Matte packs match cube breakpoints cleanly, minimizing leftover sleeves and cutting the risk of mixed manufacturing batches. While 100ct packs create awkward remainders, 150-count boxes hit 600, 900, and 1,050–1,200 sleeves cleanly with built-in spares. Their textured matte backs resist sticking during heavy shuffling and stay durable across dozens of multiplayer draft nights without excessive corner splitting or edge wear.",
+      "question": "Why choose TitanShield 150ct Matte sleeves over 100ct packs for a cube?"
+    },
+    {
+      "answer": "Freshly double-sleeved 63 × 88 mm cards trap micro-pockets of air between the 64 × 89 mm inner sleeve and outer shell, inflating thickness from ~0.65 mm to ~0.78 mm per card. Press small 75-card stacks firmly from bottom to top opening after sleeving, then store them compressed under heavy flat books or inside a snug deck box for 24–48 hours to purge trapped air.",
+      "question": "How do I keep newly double-sleeved cube cards from puffing inside storage boxes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-mtg-commander-deck-boxes",
+    "best-multi-deck-cube-storage-cases",
+    "best-bulk-trading-card-storage-boxes",
+    "best-deck-boxes-with-dice-and-token-tray",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Gamegenic Dungeon 1100+ Convertible",
+    "TitanShield 150ct Matte"
+  ]
+}

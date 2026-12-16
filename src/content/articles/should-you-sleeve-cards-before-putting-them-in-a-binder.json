@@ -1,0 +1,169 @@
+{
+  "id": 45,
+  "type": "informational",
+  "cluster": "card-binders-portfolios",
+  "slug": "should-you-sleeve-cards-before-putting-them-in-a-binder",
+  "primaryKeyword": "should you sleeve cards before putting in binder",
+  "secondaryKeywords": [
+    "should you sleeve cards before putting in binder chart",
+    "should you sleeve cards before putting in binder guide",
+    "binder surface safety",
+    "card binders portfolios archival"
+  ],
+  "title": "Should You Sleeve Cards Before Putting Them in a Binder?",
+  "metaDescription": "Why raw foil cards micro-scratch against polypropylene binder webs—and whether to use Exact Fit inners or Matte sleeves.",
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-16",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "wordCount": 1189,
+  "readTimeMinutes": 5,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Binder Surface Safety",
+  "directAnswer": "Yes, you should always sleeve cards before placing them into a binder. Unsleeved standard cards measuring 63.5 x 88.9 mm (2.5 x 3.5 in) at 12–14 pt thickness suffer edge whitening and surface scuffs from textured pocket seams. Using a 64 x 89 mm inner sleeve (40–50 microns) or a 66 x 91 mm deck sleeve inside acid-free polypropylene pages eliminates direct friction.",
+  "keyTakeaways": [
+    "Never store raw cards in binders; textured pocket backing and welded seams scuff foil and edges.",
+    "Exact-fit 64 x 89 mm inner sleeves (KMC Perfect Size Inner, Vault X Exact Fit Inner Sleeves) prevent pocket stretching.",
+    "Standard 66 x 91 mm deck sleeves add 0.20 mm per card, increasing binder spine bulge.",
+    "Pack math: buy 4 x 100-count inner sleeve packs for a 360-card binder, or 5 packs for 480 cards."
+  ],
+  "comparisonTable": {
+    "caption": "Binder Sleeve Sizing, Thickness Math, and Pocket Safety Chart",
+    "headers": [
+      "Setup",
+      "Dimensions (mm / in)",
+      "Added Thickness",
+      "Binder Surface Safety",
+      "Pocket Fit & Pack Math"
+    ],
+    "rows": [
+      [
+        "Unsleeved Card",
+        "63.5 x 88.9 mm (2.50 x 3.50 in)",
+        "0.00 mm (0.33 mm base)",
+        "Poor: direct friction on seams",
+        "Loose shift; 0 sleeves"
+      ],
+      [
+        "Exact-Fit Inner (KMC / Vault X)",
+        "64 x 89 mm (2.52 x 3.50 in)",
+        "+0.08–0.10 mm (40–50 microns)",
+        "High: seals edges when inverted",
+        "Snug in 68 x 93 mm; 400 per 360-card binder"
+      ],
+      [
+        "Matte Deck Sleeve",
+        "66 x 91 mm (2.60 x 3.58 in)",
+        "+0.20–0.24 mm (100–120 microns)",
+        "Very High: rigid dent protection",
+        "Tight fit; 4 boxes (400) per 360-card binder"
+      ],
+      [
+        "Double-Sleeved Stack",
+        "66 x 91 mm over 64 x 89 mm",
+        "+0.30–0.34 mm total",
+        "Maximum: 4-sided moisture seal",
+        "High weld stress; causes zipper bulge"
+      ],
+      [
+        "Soft Penny Sleeve",
+        "67 x 94 mm (2.64 x 3.70 in)",
+        "+0.06–0.08 mm (30–40 microns)",
+        "Moderate: top edge exposed",
+        "Overhangs pockets; folds corners"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "bullets": [
+        "Welded pocket seams catch bare card corners during insertion.",
+        "Textured backing abrades holofoil, etched, and full-art card finishes.",
+        "Side-loading openings leave 2–4 mm of raw cardboard exposed."
+      ],
+      "heading": "Why Binder Surface Safety Matters for Raw Cards",
+      "id": "why-binder-surface-safety-matters",
+      "paragraphs": [
+        "Even archival PVC-free polypropylene pages use textured center webbing and heat-welded pocket seams. Sliding an unsleeved 63.5 x 88.9 mm (2.5 x 3.5 in) card—typically 12 to 14 pt (0.30 to 0.35 mm) thick—directly against that textured backing causes micro-scratches across glossy foil layers and dark borders.",
+        "Turning pages shifts raw cards inside 68 x 93 mm or 70 x 95 mm pockets, grinding corners against seam welds. Over months, that friction produces edge whitening and binder-surface scuffs that drop Mint pulls to Near Mint while leaving exposed outer edges vulnerable to dust and humidity."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Slide cards top-down into a 64 x 89 mm inner sleeve so the opening faces the bottom, then insert into a side-loading pocket. This seals the outer pocket edge and stops sleeve slip.",
+        "title": "Pro Tip: Invert Inner Sleeves for a Dust Seal"
+      },
+      "heading": "Inner Sleeves vs. Deck Sleeves: Binder Sizing Guide",
+      "id": "inner-sleeves-vs-deck-sleeves-binder-chart",
+      "paragraphs": [
+        "Exact-fit inner sleeves measure 64 x 89 mm (2.52 x 3.50 in) using 40 to 50 micron (1.6 to 2.0 mil) polypropylene film. With less than 0.5 mm of perimeter overhang, they slip effortlessly into narrow side-loading binder pockets without stretching welded seams or rippling pocket plastic.",
+        "Standard 66 x 91 mm (2.60 x 3.58 in) matte deck sleeves use 100 to 120 micron film that prevents fingernail dings during trades, though they add bulk. Skip 67 x 94 mm (2.64 x 3.70 in) penny sleeves, which buckle inside 68 x 93 mm pockets."
+      ]
+    },
+    {
+      "bullets": [
+        "Both ship in 100-count packs sized for standard 12–14 pt Pokémon, Magic, and One Piece cards.",
+        "Neither fits 35–130 pt sports relics; use a dedicated top-loader binder for thick cards."
+      ],
+      "heading": "Vault X Exact Fit Inner Sleeves vs. KMC Perfect Size Inner",
+      "id": "vault-x-exact-fit-vs-kmc-perfect-size-inner",
+      "paragraphs": [
+        "For master-set collectors, Vault X Exact Fit Inner Sleeves and KMC Perfect Size Inner sleeves are the two benchmark 64 x 89 mm archival options. Both use acid-free, PVC-free polypropylene, preventing plasticizer migration, cloudy residue, or ink lifting over years of closed binder storage.",
+        "KMC Perfect Size Inner sleeves feature an ultra-snug cut at 40 microns, minimizing air pockets and fitting cleanly inside outer sleeves for tournament play. Vault X Exact Fit Inner Sleeves run slightly more forgiving at 50 microns, reducing edge tension on thinner cardstock inside Vault X portfolios."
+      ]
+    },
+    {
+      "bullets": [
+        "4-Pocket Binder (160 cards): Buy 2 packs of 100-count inner sleeves (40 spares).",
+        "9-Pocket Binder (360 cards): Buy 4 packs of 100-count inner sleeves (40 spares).",
+        "12-Pocket Binder (480 cards): Buy 5 packs of 100-count inner sleeves (20 spares).",
+        "Japanese Cards (59 x 86 mm): Use 60 x 87 mm mini inner sleeves."
+      ],
+      "heading": "Thickness Stack Math and Binder Pack Planning",
+      "id": "binder-thickness-stack-math-and-pack-planning",
+      "paragraphs": [
+        "One 13 pt card measures 0.33 mm, so 20 sheets in a 360-card 9-pocket binder create a 13.2 mm stack. Adding 40-micron inner sleeves adds 0.08 mm per card (+1.6 mm across 20 sheets), letting zip-up portfolios close flat.",
+        "Double-sleeving adds roughly 0.32 mm per card (+6.4 mm across 20 sheets), creating spine bulge that bends pages near zipper tracks. Use these pack counts when sleeving directly from booster box pulls:"
+      ]
+    },
+    {
+      "heading": "Pocket Fit Realities and Long-Term Binder Habits",
+      "id": "loading-and-archival-storage-best-practices",
+      "paragraphs": [
+        "Never double-up two sleeved cards inside one single-sided pocket, as shared cavity tension splits seams and nicks card edges during removal. Always use double-sided pages with dedicated pockets, and avoid forcing thick promo pack wrappers or cardboard box inserts into standard 9-pocket sheets.",
+        "For ring binders, pick D-rings over O-rings so pages lie flat rather than curving into the spine. Store filled portfolios upright like books on a dry shelf; horizontal stacking compresses lower binders and imprints seam lines onto foil surfaces."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Double-sleeving is usually unnecessary for pure binder storage and creates spine bulge in fixed-page 360-card or 480-card portfolios. Each double-sleeved card adds 0.30 to 0.34 mm of plastic thickness, straining side-loading pocket welds over time. Reserve double-sleeving for high-value playable cards you regularly pull for decks, or loose-page D-ring binders where removing extra pages relieves spine tension.",
+      "question": "Should I double-sleeve cards before putting them in a binder?"
+    },
+    {
+      "answer": "Standard soft penny sleeves measure 67 x 94 mm (2.64 x 3.70 in), exceeding the internal width and height of most 68 x 93 mm side-loading binder pockets. Pushing a loose penny sleeve into a tight pocket forces excess film to bunch up, wrinkling the sleeve and creasing corners. Switch to 64 x 89 mm exact-fit inner sleeves like Vault X or KMC instead.",
+      "question": "Can I use soft penny sleeves inside a 9-pocket card binder?"
+    },
+    {
+      "answer": "Quality acid-free, PVC-free polypropylene inner sleeves like KMC Perfect Size Inner and Vault X Exact Fit Inner Sleeves will not chemically degrade cards. However, forcing 16 to 20 pt cardstock into an overly tight sleeve can bow the card. Gently slide standard 12–14 pt cards into fresh sleeves, and replace any sleeve showing wavy edge tension.",
+      "question": "Do exact-fit inner sleeves damage cards over time?"
+    },
+    {
+      "answer": "Side-loading polypropylene pages are safer for sleeved cards than traditional top-loading sheets. Side-loading pockets prevent sleeved cards from sliding out the top if the binder is held upside down or dropped during transit. Pairing side-loading pages with a 64 x 89 mm inner sleeve inserted opening-down creates a complete four-sided barrier against dust, moisture, and accidental spills while keeping pocket seams low-stress.",
+      "question": "Are top-loading or side-loading binder pages safer for sleeved cards?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-zippered-trading-card-binders",
+    "best-toploader-binders",
+    "best-12-pocket-playset-card-binders",
+    "best-9-pocket-ringless-binders-pokemon-master-sets",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Vault X Exact Fit Inner Sleeves",
+    "KMC Perfect Size Inner"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": 83,
+  "type": "informational",
+  "cluster": "toploaders-grading-protection",
+  "slug": "team-bags-vs-graded-card-sleeves-explained",
+  "primaryKeyword": "team bags vs graded card sleeves",
+  "secondaryKeywords": [
+    "team bags vs graded card sleeves chart",
+    "team bags vs graded card sleeves guide",
+    "outer bag sizing chart",
+    "toploaders grading protection archival"
+  ],
+  "title": "Team Bags vs. Graded Card Sleeves: Sizing & Use Cases",
+  "metaDescription": "Matching exact resealable polypropylene bag widths to 35pt toploaders, 130pt One-Touch magnetic cases, and PSA/BGS slabs.",
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "wordCount": 1244,
+  "readTimeMinutes": 6,
+  "requiresImage": false,
+  "imagePath": null,
+  "imageAlt": null,
+  "specHighlight": "Outer Bag Sizing Chart",
+  "directAnswer": "Standard team bags measure 3-3/8\" x 4-1/2\" (85.7 mm x 114.3 mm) and fit up to 35 raw 20pt cards or a single 35pt–130pt toploader. Graded card sleeves measure 3-3/4\" x 5-5/8\" (95.3 mm x 142.9 mm) to accommodate rigid PSA, BGS, CGC, and SGC slabs—or thick 180pt–360pt toploaders—using identical 2-mil archival, PVC-free polypropylene.",
+  "keyTakeaways": [
+    "Team Bag Sizing: Ultra PRO Resealable Team Bags (3-3/8\" x 4-1/2\") fit 35pt–130pt toploaders, standard One-Touch holders, or up to 35 raw 20pt cards.",
+    "Graded Sleeve Sizing: Ultra PRO Graded Card Sleeves (3-3/4\" x 5-5/8\") house PSA, CGC, BGS, and SGC slabs plus 180pt–360pt relic toploaders.",
+    "Perimeter Fit Rule: Required flat width equals holder width plus thickness (W + T), pushing 360pt toploaders beyond standard team bag seams.",
+    "Archival Protection: Both outer bags use 2-mil (50-micron) PVC-free polypropylene to prevent scuffing and eliminate sticky tape over toploader openings."
+  ],
+  "comparisonTable": {
+    "caption": "Outer Bag Sizing Chart: Team Bags vs. Graded Card Sleeves & Holder Fit",
+    "headers": [
+      "Bag / Holder Format",
+      "Dimensions (In / mm)",
+      "Thickness / Gauge",
+      "Recommended Fit",
+      "100-Pack Coverage"
+    ],
+    "rows": [
+      [
+        "Ultra PRO Resealable Team Bags",
+        "3-3/8\" x 4-1/2\" (85.7 x 114.3 mm)",
+        "2-mil (50-micron) PP",
+        "1x 35pt–130pt toploader or 35 raw cards",
+        "100 toploaders / 3,500 cards"
+      ],
+      [
+        "Ultra PRO Graded Card Sleeves",
+        "3-3/4\" x 5-5/8\" (95.3 x 142.9 mm)",
+        "2-mil (50-micron) PP",
+        "1x PSA/CGC/BGS/SGC slab or 180pt–360pt holder",
+        "100 slabs / multi-toploader packs"
+      ],
+      [
+        "Standard 35pt Toploader",
+        "3\" x 4\" (76.2 x 101.6 mm)",
+        "1.6 mm stack depth",
+        "Team bag (~8 mm width slack)",
+        "1 bag pack per 4x 25-ct packs"
+      ],
+      [
+        "Thick 180pt Relic Toploader",
+        "3\" x 4\" (76.2 x 101.6 mm)",
+        "~6.0 mm stack depth",
+        "Graded sleeve (snug in team bag)",
+        "1 bag pack per 10x 10-ct packs"
+      ],
+      [
+        "PSA / CGC Acrylic Slab",
+        "3.15\"–3.23\" x 5.31\" (80–82 x 135 mm)",
+        "6.3–7.0 mm case depth",
+        "Graded sleeve (~6–9 mm slack)",
+        "1 sleeve pack per 100 slabs"
+      ],
+      [
+        "BGS / SGC Acrylic Slab",
+        "3.31\"–3.35\" x 5.28\"–5.43\" (84–85 x 134–138 mm)",
+        "7.5–8.5 mm case depth",
+        "Graded sleeve (snug ~3 mm slack)",
+        "1 sleeve pack per 100 slabs"
+      ]
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Outer Bag Dimensions and Archival Polypropylene Specs",
+      "id": "outer-bag-dimensions-and-archival-specs",
+      "paragraphs": [
+        "The core difference between team bags and graded card sleeves is physical pocket geometry, not plastic quality. Ultra PRO Resealable Team Bags measure 3-3/8\" x 4-1/2\" (85.7 mm x 114.3 mm) inside the pocket, topped by a roughly 1-inch fold-over adhesive flap. Ultra PRO Graded Card Sleeves expand to 3-3/4\" x 5-5/8\" (95.3 mm x 142.9 mm), adding 9.6 mm in width and 28.6 mm in height for rigid grading cases.",
+        "Both products use 2-mil (50-micron) PVC-free, acid-free polypropylene rather than soft polyethylene. That stiffer 2-mil gauge resists tearing at corners, stays optically clear inside storage boxes, and keeps dust away from card edges. Sealing a toploader inside an outer bag also replaces painter's tape over the opening, preventing adhesive residue if a card shifts during mailing."
+      ]
+    },
+    {
+      "callout": {
+        "body": "Forcing a 180pt–360pt toploader into a standard team bag routinely splits the heat-welded vertical seams. Stepping up to Ultra PRO Graded Card Sleeves eliminates seam blowouts and leaves full flap overlap for a dust-tight seal.",
+        "title": "Pro Tip: Protect Heat-Welded Side Seams"
+      },
+      "heading": "Thickness Stack Math and Holder Tolerances (20pt to 360pt)",
+      "id": "thickness-stack-math-and-holder-tolerances",
+      "paragraphs": [
+        "Collectors often check only a toploader's 3\" x 4\" face dimensions and overlook depth. Because a flat outer bag must wrap around all four sides of a three-dimensional holder, required bag width equals holder width plus thickness (W + T). A standard 35pt toploader (76.2 mm wide by 1.6 mm thick) needs 77.8 mm of flat width, leaving nearly 8 mm of slack inside an 85.7 mm team bag.",
+        "Thick memorabilia holders quickly consume that margin. A 130pt toploader (~4.7 mm outer thickness) requires 80.9 mm and fits team bags cleanly, whereas a 180pt holder (~6.0 mm thick) hits 82.2 mm and strains side welds. At 360pt (~11.0 mm thick), the 87.2 mm perimeter exceeds a team bag's 85.7 mm opening, making a 95.3 mm graded card sleeve mandatory—the same rule applies to chunky 180pt+ One-Touch magnetic cases."
+      ]
+    },
+    {
+      "bullets": [
+        "PSA (80 x 135 x 6.3 mm) & CGC (82 x 135 x 7.0 mm): Require 86.3–89.0 mm flat width, gliding in smoothly with 6–9 mm slack and full flap closure.",
+        "BGS (84 x 134 x 8.5 mm): Demands 92.5 mm flat width, leaving under 3 mm slack; align bottom slab corners evenly to avoid seam stress.",
+        "SGC (85 x 138 x 7.5 mm): Matches BGS in 92.5 mm perimeter width while its taller 138 mm shell leaves slightly shorter flap overlap."
+      ],
+      "heading": "Slab Compatibility Across PSA, BGS, CGC, and SGC Cases",
+      "id": "slab-compatibility-psa-bgs-cgc-and-sgc",
+      "paragraphs": [
+        "Acrylic grading slabs scuff easily when stacked bare inside storage boxes or transport cases. Wrapping slabs in 2-mil Ultra PRO Graded Card Sleeves creates a disposable scratch barrier without dulling label contrast or holographic security flips.",
+        "Using the W + T width formula, different slab brands fit with distinct tolerances inside a 95.3 mm x 142.9 mm graded sleeve:"
+      ]
+    },
+    {
+      "heading": "Pack Math, Shipping Bundles, and Storage Box Fit",
+      "id": "pack-math-shipping-bundles-and-box-fit",
+      "paragraphs": [
+        "Both outer bag formats retail in 100-count packs, making supply budgeting straightforward. One 100-pack of team bags covers four 25-count packs of 35pt toploaders or ten 10-count packs of 100pt–130pt toploaders. For team-set sorting, one team bag holds up to 35 unsleeved 20pt cards (or 15–20 penny-sleeved cards), letting one 100-pack organize 3,000–3,500 raw cards across six to ten 330-card flagship sets.",
+        "Storage box channels separate the two sizes immediately. Team-bagged 35pt toploaders slide cleanly into standard 3-1/8\"–3-1/4\" cardboard shoebox rows, whereas 3-3/4\" graded sleeves exceed standard row widths and require 4\"-wide graded slab boxes or foam vault cases. For marketplace shipping, one graded card sleeve also bundles three to four stacked 35pt toploaders into a rigid brick inside padded mailers."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "answer": "Yes, Ultra PRO Graded Card Sleeves fit both BGS and SGC slabs, though the fit is noticeably snugger than PSA or CGC cases. Because BGS (84 mm wide, 8.5 mm thick) and SGC (85 mm wide, 7.5 mm thick) slabs require roughly 92.5 mm of flat bag width inside a 95.3 mm sleeve, guide the bottom corners squarely during insertion so the rigid acrylic edges never snag the heat-welded side seams.",
+      "question": "Do Ultra PRO Graded Card Sleeves fit BGS and SGC slabs without splitting?"
+    },
+    {
+      "answer": "Using a resealable team bag is strictly safer than applying painter's tape across a toploader opening. Even low-tack blue tape can leave sticky residue on the toploader rim or transfer adhesive onto a card's top edge if it slides upward during rough postal transit. Sliding the loaded toploader opening-down into a sealed team bag keeps the card locked inside with zero adhesive near the card stock.",
+      "question": "Should I use resealable team bags instead of painter's tape on toploaders?"
+    },
+    {
+      "answer": "A standard 3-3/8\" x 4-1/2\" Ultra PRO Resealable Team Bag holds roughly 15 to 20 standard 20pt trading cards housed in penny sleeves, compared to up to 35 unsleeved 20pt cards. Each soft polypropylene penny sleeve adds slight air cushion and thickness per card, while wider sleeve lips consume horizontal slack. For thicker 55pt–100pt chrome inserts in penny sleeves, expect capacity to drop closer to 8–12 cards.",
+      "question": "How many penny-sleeved cards fit inside a single resealable team bag?"
+    },
+    {
+      "answer": "Standard 35pt toploaders inside team bags fit comfortably inside two-row cardboard shoeboxes and dedicated toploader boxes with 3-1/8\" to 3-1/4\" row widths, though single-row 800-count raw card boxes are often too narrow for toploaders altogether. Graded card sleeves at 3-3/4\" wide will not fit standard raw card rows and require 4\"-wide graded slab boxes, multi-row slab shoeboxes, or foam-cut aluminum vault cases.",
+      "question": "Will cards in team bags or graded sleeves fit standard cardboard storage boxes?"
+    }
+  ],
+  "relatedClusterSlugs": [
+    "best-thick-relic-and-patch-card-toploaders",
+    "best-semi-rigid-card-holders-for-psa-grading",
+    "best-graded-card-slab-sleeves-and-bumpers",
+    "should-you-put-a-penny-sleeve-inside-a-toploader",
+    "best-mtg-card-sleeves"
+  ],
+  "amazonBrandsModels": [
+    "Ultra PRO Resealable Team Bags",
+    "Ultra PRO Graded Card Sleeves"
+  ]
+}
