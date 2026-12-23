@@ -4,7 +4,7 @@ export const SITE_URL = "https://cardsleeveplanner.com";
 export const SITE_TAGLINE =
   "Precision Card Sleeve Size Calculator, Pack Math & Archival TCG Storage Guides";
 export const ADSENSE_CLIENT = "ca-pub-1070738569472471";
-export const OWNER_NAME = "CARLOS LINGAN BORJA";
+export const OWNER_NAME = "CARLOS EDEN LINGAN BORJA";
 export const OWNER_LOCATION = "Lima, Peru";
 export const OWNER_EMAIL = "info@charlielingan.com";
 export const LAUNCH_DATE_ISO = "2026-12-16";

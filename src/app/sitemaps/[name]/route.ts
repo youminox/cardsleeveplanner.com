@@ -26,6 +26,7 @@ export async function GET(
       { path: "/", lastmod: LAUNCH_DATE_ISO, priority: "1.0" },
       { path: "/calculator/", lastmod: LAUNCH_DATE_ISO, priority: "0.95" },
       { path: "/about/", lastmod: LAUNCH_DATE_ISO, priority: "0.6" },
+      { path: "/carlos-eden-lingan-borja/", lastmod: LAUNCH_DATE_ISO, priority: "0.7" },
       { path: "/affiliate-disclosure/", lastmod: LAUNCH_DATE_ISO, priority: "0.4" },
       { path: "/privacy-policy/", lastmod: LAUNCH_DATE_ISO, priority: "0.4" },
       { path: "/terms-of-service/", lastmod: LAUNCH_DATE_ISO, priority: "0.4" },

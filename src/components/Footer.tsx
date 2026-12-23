@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, OWNER_EMAIL, OWNER_LOCATION, OWNER_NAME, SITE_DOMAIN, SITE_NAME } from "@/lib/site";
+import { CLUSTERS, OWNER_EMAIL, SITE_DOMAIN, SITE_NAME } from "@/lib/site";
 
 export default function Footer() {
   return (
@@ -91,9 +91,16 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/60 sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} · Owned and operated by {OWNER_NAME} ({OWNER_LOCATION}) ·{" "}
+            © {new Date().getFullYear()} {SITE_DOMAIN} · This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#6B8BFF]/70 underline-offset-4 transition hover:text-[#6B8BFF]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . ·{" "}
             <a href={`mailto:${OWNER_EMAIL}`} className="underline hover:text-white">
               {OWNER_EMAIL}
             </a>
